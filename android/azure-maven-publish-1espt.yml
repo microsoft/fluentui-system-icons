@@ -42,7 +42,11 @@ extends:
             gradleWrapperFile: 'android/gradlew'
             workingDirectory: 'android'
             tasks: "assembleRelease"
-            options: "-PversionName=$(VERSION_NAME)"
+            options: >-
+              -PversionName=$(VERSION_NAME)
+              --init-script $(Build.SourcesDirectory)/android/cfs-init.gradle
+              -PcfsFeedUrl=https://pkgs.dev.azure.com/office/OC/_packaging/OC_PublicPackages/maven/v1
+              -PcfsFeedToken=$(System.AccessToken)
             publishJUnitResults: false
             javaHomeOption: "JDKVersion"
             jdkVersionOption: "$(jdkVersion)"
@@ -58,7 +62,13 @@ extends:
             javaHomeOption: 'JDKVersion'
             jdkVersionOption: "$(jdkVersion)"
             sonarQubeRunAnalysis: false
-            options: "-PGPGSigningKeyID=$(gpgSignKey) -PGPGSigningPassword=$(gpgSignPassword) -PSigningSecretKeyRingFile=$(gpgSecretFileParentPath)"
+            options: >-
+              -PGPGSigningKeyID=$(gpgSignKey)
+              -PGPGSigningPassword=$(gpgSignPassword)
+              -PSigningSecretKeyRingFile=$(gpgSecretFileParentPath)
+              --init-script $(Build.SourcesDirectory)/android/cfs-init.gradle
+              -PcfsFeedUrl=https://pkgs.dev.azure.com/office/OC/_packaging/OC_PublicPackages/maven/v1
+              -PcfsFeedToken=$(System.AccessToken)
         templateContext:
           outputs:
           - output: pipelineArtifact
