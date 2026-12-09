@@ -2406,12 +2406,12 @@
   },
   "AutopilotFaceFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "AutopilotFaceRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "AutosumFilled": {
@@ -5301,12 +5301,12 @@
   },
   "CardUiSparkleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CardUiSparkleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CaretDownFilled": {
@@ -27796,12 +27796,12 @@
   },
   "ThreatActorFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ThreatActorRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ThumbDislikeFilled": {
@@ -34646,17 +34646,17 @@
   },
   "ArrowBidirectionalLeftRight32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalLeftRight32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalLeftRight32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalUpDown12Filled": {
@@ -34701,27 +34701,27 @@
   },
   "ArrowBidirectionalUpDown28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalUpDown28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalUpDown32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalUpDown32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBidirectionalUpDown32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowBounce12Filled": {
@@ -37801,17 +37801,17 @@
   },
   "ArrowRepeatAll32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowRepeatAll32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowRepeatAll32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowRepeatAll48Filled": {
@@ -40546,62 +40546,62 @@
   },
   "AutopilotFace16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace48Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AutopilotFace48Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Autosum16Filled": {
@@ -47741,17 +47741,17 @@
   },
   "CalendarDate32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarDate32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarDate32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarDay16Filled": {
@@ -50521,12 +50521,12 @@
   },
   "CardUi16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CardUi16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CardUi20Filled": {
@@ -50611,22 +50611,22 @@
   },
   "CardUiSparkle16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CardUiSparkle16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CardUiSparkle20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CardUiSparkle20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CaretDown12Filled": {
@@ -59146,7 +59146,7 @@
   },
   "ColorLineAccent32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ColorLineAccent32Regular": {
@@ -64781,32 +64781,32 @@
   },
   "DesktopEdit28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopEdit28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopEdit32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopEdit32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopEdit48Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopEdit48Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DesktopFlow20Filled": {
@@ -86941,47 +86941,47 @@
   },
   "LineHorizontal424Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal424Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal428Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal428Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal432Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal432Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal432Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal448Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal448Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal4Search16Filled": {
@@ -87006,17 +87006,17 @@
   },
   "LineHorizontal4Search32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal4Search32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal4Search32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "LineHorizontal520Filled": {
@@ -109021,27 +109021,27 @@
   },
   "SaveEdit28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SaveEdit28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SaveEdit32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SaveEdit32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SaveEdit32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SaveImage20Filled": {
@@ -110256,32 +110256,32 @@
   },
   "SearchVisual28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SearchVisual28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SearchVisual32Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SearchVisual32Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SearchVisual48Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SearchVisual48Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Seat16Filled": {
@@ -129666,42 +129666,42 @@
   },
   "ThreatActor16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor28Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThreatActor28Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThumbDislike12Filled": {

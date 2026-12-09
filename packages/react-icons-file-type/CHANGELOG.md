@@ -1,3 +1,14 @@
+## 0.0.5 (2026-12-08)
+
+### 🚀 Features
+
+- **react-icons-file-type:** add DocuWorks file type icon ([#1301](https://github.com/microsoft/fluentui-system-icons/pull/1301))
+- **file-icons:** add wikiPage icon type ([#1156](https://github.com/microsoft/fluentui-system-icons/pull/1156))
+
+### 🩹 Fixes
+
+- **react-icons-file-type:** update default CDN URL for fabric-cdn 4.0.8 ([#1271](https://github.com/microsoft/fluentui-system-icons/pull/1271))
+
 ## 0.0.4 (2026-09-24)
 
 ### 🚀 Features
