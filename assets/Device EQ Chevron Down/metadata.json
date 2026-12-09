@@ -1,0 +1,19 @@
+{
+  "name": "Device EQ Chevron Down",
+  "size": [
+    24,
+    20
+  ],
+  "style": [
+    "Regular",
+    "Filled"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent device equalizer options.",
+  "metaphor": [
+    "device",
+    "equalizer",
+    "audio",
+    "options"
+  ]
+}

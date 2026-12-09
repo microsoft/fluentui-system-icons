@@ -1,0 +1,20 @@
+{
+  "name": "Text Replace",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent replacing text.",
+  "metaphor": [
+    "text",
+    "replace",
+    "editing"
+  ]
+}

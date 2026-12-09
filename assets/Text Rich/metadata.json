@@ -1,0 +1,20 @@
+{
+  "name": "Text Rich",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent rich text.",
+  "metaphor": [
+    "text",
+    "rich",
+    "format"
+  ]
+}

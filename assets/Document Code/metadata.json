@@ -1,0 +1,19 @@
+{
+  "name": "Document Code",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent a code document.",
+  "metaphor": [
+    "document",
+    "code",
+    "coding"
+  ]
+}

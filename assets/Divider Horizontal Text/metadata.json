@@ -1,0 +1,20 @@
+{
+  "name": "Divider Horizontal Text",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent a horizontal divider with text.",
+  "metaphor": [
+    "divider",
+    "text",
+    "separator"
+  ]
+}

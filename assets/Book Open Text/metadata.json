@@ -1,0 +1,20 @@
+{
+  "name": "Book Open Text",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent reading a book.",
+  "metaphor": [
+    "book",
+    "reading",
+    "text"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Table Column Add",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent adding a table column.",
+  "metaphor": [
+    "table",
+    "column",
+    "add"
+  ]
+}
