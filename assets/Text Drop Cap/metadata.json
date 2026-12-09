@@ -1,0 +1,20 @@
+{
+  "name": "Text Drop Cap",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent drop cap text formatting.",
+  "metaphor": [
+    "text",
+    "drop cap",
+    "format"
+  ]
+}

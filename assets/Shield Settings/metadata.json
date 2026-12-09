@@ -1,0 +1,20 @@
+{
+  "name": "Shield Settings",
+  "size": [
+    28,
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent security settings.",
+  "metaphor": [
+    "shield",
+    "security",
+    "settings"
+  ]
+}

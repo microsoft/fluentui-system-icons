@@ -1,0 +1,20 @@
+{
+  "name": "Folder Open Arrow Right",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent navigating from an open folder.",
+  "metaphor": [
+    "folder",
+    "open",
+    "navigation"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Row Three Focus Top Person",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent a three-row layout with a person in the top row.",
+  "metaphor": [
+    "layout",
+    "rows",
+    "top",
+    "person"
+  ]
+}
