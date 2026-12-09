@@ -286,12 +286,12 @@
   },
   "AlertSettingsFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "AlertSettingsRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "AlertSnoozeFilled": {
@@ -1991,12 +1991,12 @@
   },
   "ArrowSyncHorizontalDismissFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ArrowSyncHorizontalDismissRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ArrowSyncOffFilled": {
@@ -3096,22 +3096,22 @@
   },
   "BookContactsArrowDownFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookContactsArrowDownRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookContactsPeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookContactsPeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookDatabaseColor": {
@@ -3246,12 +3246,12 @@
   },
   "BookOpenTextFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookOpenTextRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "BookPulseFilled": {
@@ -4701,12 +4701,12 @@
   },
   "CalendarPeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarPeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarPersonFilled": {
@@ -4781,12 +4781,12 @@
   },
   "CalendarScheduleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarScheduleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarSearchFilled": {
@@ -4886,12 +4886,12 @@
   },
   "CalendarTwoDotsFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarTwoDotsRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarVideoFilled": {
@@ -4906,12 +4906,12 @@
   },
   "CalendarWeekFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarWeekRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CalendarWeekNumbersFilled": {
@@ -4986,12 +4986,12 @@
   },
   "CallChevronDownCircleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CallChevronDownCircleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CallConnectingFilled": {
@@ -6151,12 +6151,12 @@
   },
   "CheckmarkTextBulletFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CheckmarkTextBulletRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "CheckmarkUnderlineCircleFilled": {
@@ -6836,12 +6836,12 @@
   },
   "ClipboardPeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ClipboardPeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ClipboardPulseFilled": {
@@ -9241,12 +9241,12 @@
   },
   "DeviceEqChevronDownFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DeviceEqChevronDownRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DeviceMeetingRoomFilled": {
@@ -9461,12 +9461,12 @@
   },
   "DividerHorizontalTextFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DividerHorizontalTextRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DividerShortFilled": {
@@ -9741,12 +9741,12 @@
   },
   "DocumentCodeFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentCodeRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentCopyFilled": {
@@ -10216,12 +10216,12 @@
   },
   "DocumentOnePageArrowDownFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentOnePageArrowDownRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentOnePageColumnsFilled": {
@@ -10701,12 +10701,12 @@
   },
   "DocumentThemeFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentThemeRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentToolboxFilled": {
@@ -10721,12 +10721,12 @@
   },
   "DocumentTsFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentTsRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DocumentWidthFilled": {
@@ -10801,12 +10801,12 @@
   },
   "DoorSearchFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DoorSearchRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "DoorTagFilled": {
@@ -12431,12 +12431,12 @@
   },
   "FolderMultipleCheckmarkFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderMultipleCheckmarkRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderOpenFilled": {
@@ -12451,12 +12451,12 @@
   },
   "FolderOpenArrowRightFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderOpenArrowRightRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderOpenDownFilled": {
@@ -12471,12 +12471,12 @@
   },
   "FolderOpenPeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderOpenPeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderOpenVerticalFilled": {
@@ -12551,12 +12551,12 @@
   },
   "FolderWarningFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderWarningRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "FolderZipFilled": {
@@ -14291,12 +14291,12 @@
   },
   "ImageDesktopFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ImageDesktopRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ImageDismissFilled": {
@@ -17426,12 +17426,12 @@
   },
   "NotePeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "NotePeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "NotePinFilled": {
@@ -17511,12 +17511,12 @@
   },
   "NotebookPeopleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "NotebookPeopleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "NotebookQuestionMarkColor": {
@@ -18271,12 +18271,12 @@
   },
   "PanelSquareRightTextFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "PanelSquareRightTextRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "PanelTopContractFilled": {
@@ -21036,22 +21036,22 @@
   },
   "RectanglePortraitSlashFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RectanglePortraitSlashRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RectanglePortraitSlashMultipleFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RectanglePortraitSlashMultipleRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RecycleFilled": {
@@ -21361,22 +21361,22 @@
   },
   "RowThreeFocusBottomPersonFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RowThreeFocusBottomPersonRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RowThreeFocusTopPersonFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RowThreeFocusTopPersonRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "RowTripleFilled": {
@@ -22161,12 +22161,12 @@
   },
   "ShapesBrushFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ShapesBrushRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "ShareFilled": {
@@ -23716,12 +23716,12 @@
   },
   "SquareWidthHeightFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "SquareWidthHeightRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "SquaresNestedFilled": {
@@ -24741,12 +24741,12 @@
   },
   "TableColumnAddFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TableColumnAddRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TableColumnTopBottomFilled": {
@@ -26551,12 +26551,12 @@
   },
   "TextDropCapFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextDropCapRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextEditStyleColor": {
@@ -27296,12 +27296,12 @@
   },
   "TextPlainFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextPlainRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextPositionBehindFilled": {
@@ -27426,22 +27426,22 @@
   },
   "TextReplaceFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextReplaceRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextRichFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextRichRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "TextSortAscendingFilled": {
@@ -28626,12 +28626,12 @@
   },
   "VideoChevronDownFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "VideoChevronDownRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "VideoClipFilled": {
@@ -29581,12 +29581,12 @@
   },
   "WindowArrowUpRightFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "WindowArrowUpRightRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "WindowBrushFilled": {
@@ -29821,12 +29821,12 @@
   },
   "WindowRectanglePortraitFilled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "WindowRectanglePortraitRegular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "resizable"
   },
   "WindowSettingsFilled": {
@@ -32561,37 +32561,37 @@
   },
   "AlertSettings16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSettings24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "AlertSnooze12Filled": {
@@ -38501,7 +38501,7 @@
   },
   "ArrowSortDownLines24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSortDownLines24Regular": {
@@ -39196,37 +39196,37 @@
   },
   "ArrowSyncHorizontalDismiss16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncHorizontalDismiss24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowSyncOff12Filled": {
@@ -39351,22 +39351,22 @@
   },
   "ArrowTrendingLines12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowTrendingLines12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowTrendingLines16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowTrendingLines16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ArrowTrendingLines20Color": {
@@ -42741,57 +42741,57 @@
   },
   "BookContactsArrowDown16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsArrowDown24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsPeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsPeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsPeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookContactsPeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookDatabase16Color": {
@@ -43236,37 +43236,37 @@
   },
   "BookOpenText16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookOpenText24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "BookPulse20Filled": {
@@ -48406,17 +48406,17 @@
   },
   "CalendarPattern24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPattern24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPattern24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPattern32Light": {
@@ -48426,12 +48426,12 @@
   },
   "CalendarPeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPeople20Color": {
@@ -48441,22 +48441,22 @@
   },
   "CalendarPeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPeople24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPeople24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarPerson16Filled": {
@@ -48766,32 +48766,32 @@
   },
   "CalendarSchedule16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSchedule16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSchedule20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSchedule20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSchedule24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSchedule24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSearch16Filled": {
@@ -48816,17 +48816,17 @@
   },
   "CalendarSearch24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSearch24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSearch24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarSettings16Filled": {
@@ -49186,37 +49186,37 @@
   },
   "CalendarTwoDots16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarTwoDots24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarVideo20Filled": {
@@ -49251,32 +49251,32 @@
   },
   "CalendarWeek16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeek16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeek20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeek20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeek24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeek24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CalendarWeekNumbers20Filled": {
@@ -49566,22 +49566,22 @@
   },
   "CallChevronDownCircle20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CallChevronDownCircle20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CallChevronDownCircle24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CallChevronDownCircle24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CallConnecting20Filled": {
@@ -53686,37 +53686,37 @@
   },
   "CheckmarkTextBullet16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkTextBullet24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CheckmarkUnderlineCircle16Filled": {
@@ -54921,12 +54921,12 @@
   },
   "CircleMultipleConcentricDashes12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CircleMultipleConcentricDashes12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "CircleMultipleConcentricDashes16Filled": {
@@ -56286,22 +56286,22 @@
   },
   "ClipboardPeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ClipboardPeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ClipboardPeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ClipboardPeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ClipboardPulse20Filled": {
@@ -65261,22 +65261,22 @@
   },
   "DeviceEqChevronDown20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DeviceEqChevronDown20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DeviceEqChevronDown24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DeviceEqChevronDown24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DeviceMeetingRoom16Filled": {
@@ -66301,37 +66301,37 @@
   },
   "DividerHorizontalText16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerHorizontalText24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DividerShort16Filled": {
@@ -67221,22 +67221,22 @@
   },
   "DocumentCode20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentCode20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentCode24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentCode24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentContract16Filled": {
@@ -68476,12 +68476,12 @@
   },
   "DocumentMarkdown24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentMarkdown24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentMention16Filled": {
@@ -68716,37 +68716,37 @@
   },
   "DocumentOnePageArrowDown16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageArrowDown24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentOnePageBeaker16Filled": {
@@ -69576,7 +69576,7 @@
   },
   "DocumentSearch24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentSearch24Regular": {
@@ -70301,37 +70301,37 @@
   },
   "DocumentTheme16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTheme24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentToolbox20Filled": {
@@ -70366,22 +70366,22 @@
   },
   "DocumentTs20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTs20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTs24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentTs24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DocumentVb16Filled": {
@@ -70651,37 +70651,37 @@
   },
   "DoorSearch16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorSearch24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DoorTag20Filled": {
@@ -70901,12 +70901,12 @@
   },
   "DrawShape16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DrawShape16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DrawShape20Filled": {
@@ -70926,7 +70926,7 @@
   },
   "DrawShape24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "DrawShape24Regular": {
@@ -76121,37 +76121,37 @@
   },
   "FolderMultipleCheckmark16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderMultipleCheckmark24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpen16Filled": {
@@ -76196,37 +76196,37 @@
   },
   "FolderOpenArrowRight16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenArrowRight24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenDown16Filled": {
@@ -76271,22 +76271,22 @@
   },
   "FolderOpenPeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenPeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenPeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenPeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderOpenVertical16Filled": {
@@ -76551,22 +76551,22 @@
   },
   "FolderWarning16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderWarning16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderWarning20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderWarning20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "FolderZip16Filled": {
@@ -82546,37 +82546,37 @@
   },
   "ImageDesktop16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDesktop24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ImageDismiss20Filled": {
@@ -89616,7 +89616,7 @@
   },
   "MailInbox24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "MailInbox24Regular": {
@@ -90401,12 +90401,12 @@
   },
   "MailSettings24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "MailSettings24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "MailSettings28Filled": {
@@ -93816,22 +93816,22 @@
   },
   "NotePeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotePeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotePeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotePeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotePin16Filled": {
@@ -93996,22 +93996,22 @@
   },
   "NotebookPeople16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotebookPeople16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotebookPeople20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotebookPeople20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "NotebookQuestionMark20Color": {
@@ -95266,22 +95266,22 @@
   },
   "OpenDialog12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "OpenDialog12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "OpenDialog16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "OpenDialog16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "OpenFolder16Filled": {
@@ -97096,32 +97096,32 @@
   },
   "PanelSquareRightText16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelSquareRightText16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelSquareRightText20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelSquareRightText20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelSquareRightText24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelSquareRightText24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "PanelTopContract20Filled": {
@@ -107491,72 +107491,72 @@
   },
   "RectanglePortraitSlash16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlash24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RectanglePortraitSlashMultiple24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Recycle20Filled": {
@@ -108636,72 +108636,72 @@
   },
   "RowThreeFocusBottomPerson16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusBottomPerson24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowThreeFocusTopPerson24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "RowTriple20Filled": {
@@ -111381,47 +111381,47 @@
   },
   "ShapesBrush16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShapesBrush24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Share12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Share12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Share16Filled": {
@@ -112016,7 +112016,7 @@
   },
   "Shield32Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "Shield32Regular": {
@@ -112611,12 +112611,12 @@
   },
   "ShieldTask12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShieldTask12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ShieldTask16Filled": {
@@ -114286,7 +114286,7 @@
   },
   "SlideSearch24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SlideSearch24Regular": {
@@ -117111,37 +117111,37 @@
   },
   "SquareWidthHeight16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquareWidthHeight24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "SquaresNested20Filled": {
@@ -120406,37 +120406,37 @@
   },
   "TableColumnAdd16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnAdd24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableColumnTopBottom16Filled": {
@@ -121476,12 +121476,12 @@
   },
   "TableOffset16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableOffset16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableOffset20Filled": {
@@ -121501,7 +121501,7 @@
   },
   "TableOffset24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TableOffset24Regular": {
@@ -123941,12 +123941,12 @@
   },
   "TextAddSpaceAfter16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextAddSpaceAfter16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextAddSpaceAfter20Filled": {
@@ -123966,7 +123966,7 @@
   },
   "TextAddSpaceAfter24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextAddSpaceAfter24Regular": {
@@ -126171,37 +126171,37 @@
   },
   "TextDropCap16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextDropCap24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextEditStyle16Color": {
@@ -128176,37 +128176,37 @@
   },
   "TextPlain16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPlain24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextPositionBehind20Filled": {
@@ -128561,72 +128561,72 @@
   },
   "TextReplace16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextReplace24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextRich24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "TextSortAscending16Filled": {
@@ -129706,12 +129706,12 @@
   },
   "ThumbDislike12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThumbDislike12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThumbDislike16Filled": {
@@ -129766,12 +129766,12 @@
   },
   "ThumbLike12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThumbLike12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "ThumbLike16Filled": {
@@ -132781,22 +132781,22 @@
   },
   "VideoChevronDown20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "VideoChevronDown20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "VideoChevronDown24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "VideoChevronDown24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "VideoClip16Filled": {
@@ -135076,12 +135076,12 @@
   },
   "WeatherPartlyCloudyDay12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WeatherPartlyCloudyDay12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WeatherPartlyCloudyDay16Filled": {
@@ -136141,37 +136141,37 @@
   },
   "WindowArrowUpRight16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowArrowUpRight24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowBrush20Filled": {
@@ -136666,37 +136666,37 @@
   },
   "WindowRectanglePortrait16Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait16Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait20Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait20Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait24Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait24Light": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowRectanglePortrait24Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "WindowSettings20Filled": {
@@ -137056,12 +137056,12 @@
   },
   "XboxController12Filled": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "XboxController12Regular": {
     "svg": true,
-    "font": false,
+    "font": true,
     "type": "sized"
   },
   "XboxController16Filled": {

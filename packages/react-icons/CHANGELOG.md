@@ -1,3 +1,9 @@
+## 2.0.348 (2026-12-09)
+
+### 🚀 Features
+
+- **react-icons:** add new and updated icons ([#1316](https://github.com/microsoft/fluentui-system-icons/pull/1316))
+
 ## 2.0.347 (2026-11-18)
 
 This release contains icon updates

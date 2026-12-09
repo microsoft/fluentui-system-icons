@@ -1,8 +1,8 @@
 @font-face {
     font-family: "FluentSystemIcons-Regular";
-    src: url("./FluentSystemIcons-Regular.woff2?c99a84480cbfc0b5dd1be2efcfe0a23a") format("woff2"),
-url("./FluentSystemIcons-Regular.woff?c99a84480cbfc0b5dd1be2efcfe0a23a") format("woff"),
-url("./FluentSystemIcons-Regular.ttf?c99a84480cbfc0b5dd1be2efcfe0a23a") format("truetype");
+    src: url("./FluentSystemIcons-Regular.woff2?874477eac9551b8971e6deef23c60228") format("woff2"),
+url("./FluentSystemIcons-Regular.woff?874477eac9551b8971e6deef23c60228") format("woff"),
+url("./FluentSystemIcons-Regular.ttf?874477eac9551b8971e6deef23c60228") format("truetype");
 }
 
 i[class^="icon-"]:before, i[class*=" icon-"]:before {
@@ -30903,4 +30903,394 @@ i[class^="icon-"]:before, i[class*=" icon-"]:before {
 }
 .icon-ic_fluent_threat_actor_28_regular:before {
     content: "\f0f37";
+}
+.icon-ic_fluent_alert_settings_16_regular:before {
+    content: "\f0f38";
+}
+.icon-ic_fluent_alert_settings_20_regular:before {
+    content: "\f0f39";
+}
+.icon-ic_fluent_alert_settings_24_regular:before {
+    content: "\f0f3a";
+}
+.icon-ic_fluent_arrow_sync_horizontal_dismiss_16_regular:before {
+    content: "\f0f3b";
+}
+.icon-ic_fluent_arrow_sync_horizontal_dismiss_20_regular:before {
+    content: "\f0f3c";
+}
+.icon-ic_fluent_arrow_sync_horizontal_dismiss_24_regular:before {
+    content: "\f0f3d";
+}
+.icon-ic_fluent_arrow_trending_lines_12_regular:before {
+    content: "\f0f3e";
+}
+.icon-ic_fluent_arrow_trending_lines_16_regular:before {
+    content: "\f0f3f";
+}
+.icon-ic_fluent_book_contacts_arrow_down_16_regular:before {
+    content: "\f0f40";
+}
+.icon-ic_fluent_book_contacts_arrow_down_20_regular:before {
+    content: "\f0f41";
+}
+.icon-ic_fluent_book_contacts_arrow_down_24_regular:before {
+    content: "\f0f42";
+}
+.icon-ic_fluent_book_contacts_people_16_regular:before {
+    content: "\f0f43";
+}
+.icon-ic_fluent_book_contacts_people_20_regular:before {
+    content: "\f0f44";
+}
+.icon-ic_fluent_book_open_text_16_regular:before {
+    content: "\f0f45";
+}
+.icon-ic_fluent_book_open_text_20_regular:before {
+    content: "\f0f46";
+}
+.icon-ic_fluent_book_open_text_24_regular:before {
+    content: "\f0f47";
+}
+.icon-ic_fluent_calendar_pattern_24_regular:before {
+    content: "\f0f48";
+}
+.icon-ic_fluent_calendar_people_16_regular:before {
+    content: "\f0f49";
+}
+.icon-ic_fluent_calendar_people_20_regular:before {
+    content: "\f0f4a";
+}
+.icon-ic_fluent_calendar_people_24_regular:before {
+    content: "\f0f4b";
+}
+.icon-ic_fluent_calendar_schedule_16_regular:before {
+    content: "\f0f4c";
+}
+.icon-ic_fluent_calendar_schedule_20_regular:before {
+    content: "\f0f4d";
+}
+.icon-ic_fluent_calendar_schedule_24_regular:before {
+    content: "\f0f4e";
+}
+.icon-ic_fluent_calendar_search_24_regular:before {
+    content: "\f0f4f";
+}
+.icon-ic_fluent_calendar_two_dots_16_regular:before {
+    content: "\f0f50";
+}
+.icon-ic_fluent_calendar_two_dots_20_regular:before {
+    content: "\f0f51";
+}
+.icon-ic_fluent_calendar_two_dots_24_regular:before {
+    content: "\f0f52";
+}
+.icon-ic_fluent_calendar_week_16_regular:before {
+    content: "\f0f53";
+}
+.icon-ic_fluent_calendar_week_20_regular:before {
+    content: "\f0f54";
+}
+.icon-ic_fluent_calendar_week_24_regular:before {
+    content: "\f0f55";
+}
+.icon-ic_fluent_call_chevron_down_circle_20_regular:before {
+    content: "\f0f56";
+}
+.icon-ic_fluent_call_chevron_down_circle_24_regular:before {
+    content: "\f0f57";
+}
+.icon-ic_fluent_checkmark_text_bullet_16_regular:before {
+    content: "\f0f58";
+}
+.icon-ic_fluent_checkmark_text_bullet_20_regular:before {
+    content: "\f0f59";
+}
+.icon-ic_fluent_checkmark_text_bullet_24_regular:before {
+    content: "\f0f5a";
+}
+.icon-ic_fluent_circle_multiple_concentric_dashes_12_regular:before {
+    content: "\f0f5b";
+}
+.icon-ic_fluent_clipboard_people_16_regular:before {
+    content: "\f0f5c";
+}
+.icon-ic_fluent_clipboard_people_20_regular:before {
+    content: "\f0f5d";
+}
+.icon-ic_fluent_device_eq_chevron_down_20_regular:before {
+    content: "\f0f5e";
+}
+.icon-ic_fluent_device_eq_chevron_down_24_regular:before {
+    content: "\f0f5f";
+}
+.icon-ic_fluent_divider_horizontal_text_16_regular:before {
+    content: "\f0f60";
+}
+.icon-ic_fluent_divider_horizontal_text_20_regular:before {
+    content: "\f0f61";
+}
+.icon-ic_fluent_divider_horizontal_text_24_regular:before {
+    content: "\f0f62";
+}
+.icon-ic_fluent_document_code_20_regular:before {
+    content: "\f0f63";
+}
+.icon-ic_fluent_document_code_24_regular:before {
+    content: "\f0f64";
+}
+.icon-ic_fluent_document_markdown_24_regular:before {
+    content: "\f0f65";
+}
+.icon-ic_fluent_document_one_page_arrow_down_16_regular:before {
+    content: "\f0f66";
+}
+.icon-ic_fluent_document_one_page_arrow_down_20_regular:before {
+    content: "\f0f67";
+}
+.icon-ic_fluent_document_one_page_arrow_down_24_regular:before {
+    content: "\f0f68";
+}
+.icon-ic_fluent_document_theme_16_regular:before {
+    content: "\f0f69";
+}
+.icon-ic_fluent_document_theme_20_regular:before {
+    content: "\f0f6a";
+}
+.icon-ic_fluent_document_theme_24_regular:before {
+    content: "\f0f6b";
+}
+.icon-ic_fluent_document_ts_20_regular:before {
+    content: "\f0f6c";
+}
+.icon-ic_fluent_document_ts_24_regular:before {
+    content: "\f0f6d";
+}
+.icon-ic_fluent_door_search_16_regular:before {
+    content: "\f0f6e";
+}
+.icon-ic_fluent_door_search_20_regular:before {
+    content: "\f0f6f";
+}
+.icon-ic_fluent_door_search_24_regular:before {
+    content: "\f0f70";
+}
+.icon-ic_fluent_draw_shape_16_regular:before {
+    content: "\f0f71";
+}
+.icon-ic_fluent_folder_multiple_checkmark_16_regular:before {
+    content: "\f0f72";
+}
+.icon-ic_fluent_folder_multiple_checkmark_20_regular:before {
+    content: "\f0f73";
+}
+.icon-ic_fluent_folder_multiple_checkmark_24_regular:before {
+    content: "\f0f74";
+}
+.icon-ic_fluent_folder_open_arrow_right_16_regular:before {
+    content: "\f0f75";
+}
+.icon-ic_fluent_folder_open_arrow_right_20_regular:before {
+    content: "\f0f76";
+}
+.icon-ic_fluent_folder_open_arrow_right_24_regular:before {
+    content: "\f0f77";
+}
+.icon-ic_fluent_folder_open_people_16_regular:before {
+    content: "\f0f78";
+}
+.icon-ic_fluent_folder_open_people_20_regular:before {
+    content: "\f0f79";
+}
+.icon-ic_fluent_folder_warning_16_regular:before {
+    content: "\f0f7a";
+}
+.icon-ic_fluent_folder_warning_20_regular:before {
+    content: "\f0f7b";
+}
+.icon-ic_fluent_image_desktop_16_regular:before {
+    content: "\f0f7c";
+}
+.icon-ic_fluent_image_desktop_20_regular:before {
+    content: "\f0f7d";
+}
+.icon-ic_fluent_image_desktop_24_regular:before {
+    content: "\f0f7e";
+}
+.icon-ic_fluent_mail_settings_24_regular:before {
+    content: "\f0f7f";
+}
+.icon-ic_fluent_note_people_16_regular:before {
+    content: "\f0f80";
+}
+.icon-ic_fluent_note_people_20_regular:before {
+    content: "\f0f81";
+}
+.icon-ic_fluent_notebook_people_16_regular:before {
+    content: "\f0f82";
+}
+.icon-ic_fluent_notebook_people_20_regular:before {
+    content: "\f0f83";
+}
+.icon-ic_fluent_open_dialog_12_regular:before {
+    content: "\f0f84";
+}
+.icon-ic_fluent_open_dialog_16_regular:before {
+    content: "\f0f85";
+}
+.icon-ic_fluent_panel_square_right_text_16_regular:before {
+    content: "\f0f86";
+}
+.icon-ic_fluent_panel_square_right_text_20_regular:before {
+    content: "\f0f87";
+}
+.icon-ic_fluent_panel_square_right_text_24_regular:before {
+    content: "\f0f88";
+}
+.icon-ic_fluent_rectangle_portrait_slash_16_regular:before {
+    content: "\f0f89";
+}
+.icon-ic_fluent_rectangle_portrait_slash_20_regular:before {
+    content: "\f0f8a";
+}
+.icon-ic_fluent_rectangle_portrait_slash_24_regular:before {
+    content: "\f0f8b";
+}
+.icon-ic_fluent_rectangle_portrait_slash_multiple_16_regular:before {
+    content: "\f0f8c";
+}
+.icon-ic_fluent_rectangle_portrait_slash_multiple_20_regular:before {
+    content: "\f0f8d";
+}
+.icon-ic_fluent_rectangle_portrait_slash_multiple_24_regular:before {
+    content: "\f0f8e";
+}
+.icon-ic_fluent_row_three_focus_bottom_person_16_regular:before {
+    content: "\f0f8f";
+}
+.icon-ic_fluent_row_three_focus_bottom_person_20_regular:before {
+    content: "\f0f90";
+}
+.icon-ic_fluent_row_three_focus_bottom_person_24_regular:before {
+    content: "\f0f91";
+}
+.icon-ic_fluent_row_three_focus_top_person_16_regular:before {
+    content: "\f0f92";
+}
+.icon-ic_fluent_row_three_focus_top_person_20_regular:before {
+    content: "\f0f93";
+}
+.icon-ic_fluent_row_three_focus_top_person_24_regular:before {
+    content: "\f0f94";
+}
+.icon-ic_fluent_shapes_brush_16_regular:before {
+    content: "\f0f95";
+}
+.icon-ic_fluent_shapes_brush_20_regular:before {
+    content: "\f0f96";
+}
+.icon-ic_fluent_shapes_brush_24_regular:before {
+    content: "\f0f97";
+}
+.icon-ic_fluent_share_12_regular:before {
+    content: "\f0f98";
+}
+.icon-ic_fluent_shield_task_12_regular:before {
+    content: "\f0f99";
+}
+.icon-ic_fluent_square_width_height_16_regular:before {
+    content: "\f0f9a";
+}
+.icon-ic_fluent_square_width_height_20_regular:before {
+    content: "\f0f9b";
+}
+.icon-ic_fluent_square_width_height_24_regular:before {
+    content: "\f0f9c";
+}
+.icon-ic_fluent_table_column_add_16_regular:before {
+    content: "\f0f9d";
+}
+.icon-ic_fluent_table_column_add_20_regular:before {
+    content: "\f0f9e";
+}
+.icon-ic_fluent_table_column_add_24_regular:before {
+    content: "\f0f9f";
+}
+.icon-ic_fluent_table_offset_16_regular:before {
+    content: "\f0fa0";
+}
+.icon-ic_fluent_text_add_space_after_16_regular:before {
+    content: "\f0fa1";
+}
+.icon-ic_fluent_text_drop_cap_16_regular:before {
+    content: "\f0fa2";
+}
+.icon-ic_fluent_text_drop_cap_20_regular:before {
+    content: "\f0fa3";
+}
+.icon-ic_fluent_text_drop_cap_24_regular:before {
+    content: "\f0fa4";
+}
+.icon-ic_fluent_text_plain_16_regular:before {
+    content: "\f0fa5";
+}
+.icon-ic_fluent_text_plain_20_regular:before {
+    content: "\f0fa6";
+}
+.icon-ic_fluent_text_plain_24_regular:before {
+    content: "\f0fa7";
+}
+.icon-ic_fluent_text_replace_16_regular:before {
+    content: "\f0fa8";
+}
+.icon-ic_fluent_text_replace_20_regular:before {
+    content: "\f0fa9";
+}
+.icon-ic_fluent_text_replace_24_regular:before {
+    content: "\f0faa";
+}
+.icon-ic_fluent_text_rich_16_regular:before {
+    content: "\f0fab";
+}
+.icon-ic_fluent_text_rich_20_regular:before {
+    content: "\f0fac";
+}
+.icon-ic_fluent_text_rich_24_regular:before {
+    content: "\f0fad";
+}
+.icon-ic_fluent_thumb_dislike_12_regular:before {
+    content: "\f0fae";
+}
+.icon-ic_fluent_thumb_like_12_regular:before {
+    content: "\f0faf";
+}
+.icon-ic_fluent_video_chevron_down_20_regular:before {
+    content: "\f0fb0";
+}
+.icon-ic_fluent_video_chevron_down_24_regular:before {
+    content: "\f0fb1";
+}
+.icon-ic_fluent_weather_partly_cloudy_day_12_regular:before {
+    content: "\f0fb2";
+}
+.icon-ic_fluent_window_arrow_up_right_16_regular:before {
+    content: "\f0fb3";
+}
+.icon-ic_fluent_window_arrow_up_right_20_regular:before {
+    content: "\f0fb4";
+}
+.icon-ic_fluent_window_arrow_up_right_24_regular:before {
+    content: "\f0fb5";
+}
+.icon-ic_fluent_window_rectangle_portrait_16_regular:before {
+    content: "\f0fb6";
+}
+.icon-ic_fluent_window_rectangle_portrait_20_regular:before {
+    content: "\f0fb7";
+}
+.icon-ic_fluent_window_rectangle_portrait_24_regular:before {
+    content: "\f0fb8";
+}
+.icon-ic_fluent_xbox_controller_12_regular:before {
+    content: "\f0fb9";
 }
