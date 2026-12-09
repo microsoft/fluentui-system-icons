@@ -3418,15 +3418,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/keyboard-keys@npm:^9.0.9":
-  version: 9.0.9
-  resolution: "@fluentui/keyboard-keys@npm:9.0.9"
-  dependencies:
-    "@swc/helpers": "npm:^0.5.1"
-  checksum: 10c0/dbae3dbce1b9efb0646311dc7f435694e594d08cfe43383ce7b512b62fa63f7dc8a4af18ada638bd537502df7d72daadb67c9d8ada6c9497413bdfe689f0c85e
-  languageName: node
-  linkType: hard
-
 "@fluentui/priority-overflow@npm:^9.4.4":
   version: 9.4.4
   resolution: "@fluentui/priority-overflow@npm:9.4.4"
@@ -3485,27 +3476,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-aria@npm:^9.17.14, @fluentui/react-aria@npm:^9.17.15":
-  version: 9.17.15
-  resolution: "@fluentui/react-aria@npm:9.17.15"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/eb885eaed869e8f71ec1221bc2b707749d802242e9f56c5f61aa8dd3bb9227002ad5f8f704d4bafa25c7526c12f99f7e9b8f63a8e51c4c396a713135432851df
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-aria@npm:^9.17.17":
+"@fluentui/react-aria@npm:^9.17.14, @fluentui/react-aria@npm:^9.17.17":
   version: 9.17.17
   resolution: "@fluentui/react-aria@npm:9.17.17"
   dependencies:
@@ -3596,31 +3567,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-button@npm:^9.11.0":
-  version: 9.11.1
-  resolution: "@fluentui/react-button@npm:9.11.1"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-aria": "npm:^9.17.15"
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/f72bdc79ed1dfb2917c03c641a7f079b72b46942648ec817179e395bf8cf80fa202eeecdf5df61a1497af395f26740c32888c56860e4c757fd0fc3dca8c01ae8
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-button@npm:^9.11.1, @fluentui/react-button@npm:^9.11.4":
+"@fluentui/react-button@npm:^9.11.0, @fluentui/react-button@npm:^9.11.1, @fluentui/react-button@npm:^9.11.4":
   version: 9.11.4
   resolution: "@fluentui/react-button@npm:9.11.4"
   dependencies:
@@ -3846,23 +3793,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-context-selector@npm:^9.2.20":
-  version: 9.2.20
-  resolution: "@fluentui/react-context-selector@npm:9.2.20"
-  dependencies:
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-    scheduler: ">=0.19.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/60f23d2a2ad189a244171298cefc4208346d7b0ed75aa2e3de70609cfc0ca5a552f9c37ebba29aa4f2b894f610d1c379059b4bb8fd0496dbc28f409a41d7e30f
-  languageName: node
-  linkType: hard
-
 "@fluentui/react-context-selector@npm:^9.2.22":
   version: 9.2.22
   resolution: "@fluentui/react-context-selector@npm:9.2.22"
@@ -3950,29 +3880,6 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/50e514a4641c6948ff86fd94c590064824dfede1b99a4dbcd334b6c976a41b9943a54653828f30025a303d25c7b77a41e30b13b4632a1ab4f7160ebaead5557c
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-field@npm:^9.5.5":
-  version: 9.5.5
-  resolution: "@fluentui/react-field@npm:9.5.5"
-  dependencies:
-    "@fluentui/react-context-selector": "npm:^9.2.20"
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-label": "npm:^9.4.5"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/7922e81abff5b60305ad06c4288593dce3361741310e02b6d54bd66d91e95c5398b833e2c7fe3b42b7b86a92a83fc50896a6c8c37606225a900d65fa05999435
   languageName: node
   linkType: hard
 
@@ -4161,23 +4068,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-jsx-runtime@npm:^9.4.6":
-  version: 9.4.6
-  resolution: "@fluentui/react-jsx-runtime@npm:9.4.6"
-  dependencies:
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/5c75f79c99996e9dc212a4d70498aa8390bf8812afd9bb3df4ae8de93575d0301db4e68389eb5171a89ac8dfa9c56eb8433a91d67945ada3aeecaf45254dec3b
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-jsx-runtime@npm:^9.4.8":
+"@fluentui/react-jsx-runtime@npm:^9.4.6, @fluentui/react-jsx-runtime@npm:^9.4.8":
   version: 9.4.8
   resolution: "@fluentui/react-jsx-runtime@npm:9.4.8"
   dependencies:
@@ -4193,27 +4084,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-label@npm:^9.4.4, @fluentui/react-label@npm:^9.4.5":
-  version: 9.4.5
-  resolution: "@fluentui/react-label@npm:9.4.5"
-  dependencies:
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/c8278053b91d1168e21cb4ba74ac021ec9303c8acd7a99b196478e07e07938f871868c3ba00c0dcb1938cc1e38698345bb2eaa560ef911cf686bd23ea2e07d7c
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-label@npm:^9.4.7":
+"@fluentui/react-label@npm:^9.4.4, @fluentui/react-label@npm:^9.4.5, @fluentui/react-label@npm:^9.4.7":
   version: 9.4.7
   resolution: "@fluentui/react-label@npm:9.4.7"
   dependencies:
@@ -4233,29 +4104,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-link@npm:^9.8.4":
-  version: 9.8.5
-  resolution: "@fluentui/react-link@npm:9.8.5"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/ed6dec8514b4c6400775a39ab1e65d746af506f9b7760ab01d80db38f191ac842e127de580d3505a441d9be2dace9304b675fb9bf444ac5093b1300cc1301bbd
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-link@npm:^9.8.7":
+"@fluentui/react-link@npm:^9.8.4, @fluentui/react-link@npm:^9.8.7":
   version: 9.8.7
   resolution: "@fluentui/react-link@npm:9.8.7"
   dependencies:
@@ -4301,7 +4150,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-menu@npm:^9.25.10":
+"@fluentui/react-menu@npm:^9.25.10, @fluentui/react-menu@npm:^9.25.4":
   version: 9.25.10
   resolution: "@fluentui/react-menu@npm:9.25.10"
   dependencies:
@@ -4327,35 +4176,6 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/262fbd11dbdabd2a8a0ecd6a63fc3792b62906371fbb02aa297e54cae514c36c6266d88f112fac3925ffeb58184f6edb1dcc0a5fe332ed606ad571f60799461d
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-menu@npm:^9.25.4":
-  version: 9.25.6
-  resolution: "@fluentui/react-menu@npm:9.25.6"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-aria": "npm:^9.17.15"
-    "@fluentui/react-context-selector": "npm:^9.2.20"
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-motion": "npm:^9.16.4"
-    "@fluentui/react-motion-components-preview": "npm:^0.15.9"
-    "@fluentui/react-portal": "npm:^9.8.16"
-    "@fluentui/react-positioning": "npm:^9.23.3"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/2398e1839a8ab166bb3611c9beab3f9a5ad1eb99c7d181a77029c1856873333a503a586ade733c3cd6b926e86a242915afb61672bd8be52b94b199a85aff8458
   languageName: node
   linkType: hard
 
@@ -4401,41 +4221,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-motion-components-preview@npm:^0.15.9":
-  version: 0.15.9
-  resolution: "@fluentui/react-motion-components-preview@npm:0.15.9"
-  dependencies:
-    "@fluentui/react-motion": "npm:*"
-    "@fluentui/react-utilities": "npm:*"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/3794fd4ece0e0b933734364507c1d7c24c234d43dd98742b3553f71be12cdac0169f13f83f738519ff871f5894f44557aa7b4838812652c1ef2633749ec238f2
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-motion@npm:*, @fluentui/react-motion@npm:^9.16.4":
-  version: 9.16.4
-  resolution: "@fluentui/react-motion@npm:9.16.4"
-  dependencies:
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/aa14891220eb54928392505ba13c517f5d69b1cd2e0e400c3c14ae2127bd36e8339e29302087731b8cde0b7c36b5f371ef7e7e65ec10eb9ffe01ce2d1f0d3180
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-motion@npm:^9.16.6":
+"@fluentui/react-motion@npm:*, @fluentui/react-motion@npm:^9.16.6":
   version: 9.16.6
   resolution: "@fluentui/react-motion@npm:9.16.6"
   dependencies:
@@ -4572,26 +4358,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-portal@npm:^9.8.16":
-  version: 9.8.16
-  resolution: "@fluentui/react-portal@npm:9.8.16"
-  dependencies:
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-    react-dom: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/65e336d77b0ca92d192c405a1032663d0453502896b58ee7db1af16c1a0349958c9a273b9cc4f999272dbec421bb3aa54809280a47bbb7b783c20afd93f0465d
-  languageName: node
-  linkType: hard
-
 "@fluentui/react-portal@npm:^9.8.18":
   version: 9.8.18
   resolution: "@fluentui/react-portal@npm:9.8.18"
@@ -4609,28 +4375,6 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/b8c8aa93d913b6169687e6dfc74c0d29f58d98eead2e0ed267cacb00c14f05955fc577daa1a8f4a8453db310950ec587c446faea4a7b4f760cfdc41672c2ed89
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-positioning@npm:^9.23.3":
-  version: 9.23.3
-  resolution: "@fluentui/react-positioning@npm:9.23.3"
-  dependencies:
-    "@floating-ui/devtools": "npm:^0.2.3"
-    "@floating-ui/dom": "npm:^1.6.12"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-    use-sync-external-store: "npm:^1.4.0"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/44a74fe5e5239079cf432c107a6b44497a80ce2df83d039cc3a8cee8251fe95f9b12d74e3bc23a184718af0e61b6b70ffb327b82ac838e430b173b146151217a
   languageName: node
   linkType: hard
 
@@ -4678,30 +4422,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-provider@npm:^9.22.20":
-  version: 9.22.21
-  resolution: "@fluentui/react-provider@npm:9.22.21"
-  dependencies:
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/core": "npm:^1.16.0"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/c04b9bb699ad565c57b1950de9a35268ab7d3dbfdd3234929ebd5cddf085b5a69dce21a2870b43b3e40fd5a94fb34543e0b18ce93a6a46c065fbe1b664bac3e8
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-provider@npm:^9.22.24":
+"@fluentui/react-provider@npm:^9.22.20, @fluentui/react-provider@npm:^9.22.24":
   version: 9.22.24
   resolution: "@fluentui/react-provider@npm:9.22.24"
   dependencies:
@@ -4813,23 +4534,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-shared-contexts@npm:^9.26.3, @fluentui/react-shared-contexts@npm:^9.26.4":
-  version: 9.26.4
-  resolution: "@fluentui/react-shared-contexts@npm:9.26.4"
-  dependencies:
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/eb58a0afba50611082b5e9171b0eb0de4ca410f916491f73926e43512e57eacf39ffe3b5e0bf0a44e296b0ce5166d926894d6620765d24f06b60ee67c69eb297
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-shared-contexts@npm:^9.26.5":
+"@fluentui/react-shared-contexts@npm:^9.26.3, @fluentui/react-shared-contexts@npm:^9.26.4, @fluentui/react-shared-contexts@npm:^9.26.5":
   version: 9.26.5
   resolution: "@fluentui/react-shared-contexts@npm:9.26.5"
   dependencies:
@@ -4910,28 +4615,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-spinner@npm:^9.8.5":
-  version: 9.8.6
-  resolution: "@fluentui/react-spinner@npm:9.8.6"
-  dependencies:
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-label": "npm:^9.4.5"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/a61dd10bdbdc0b6a87bd04030f3d50b045a3df22b110cc1fd548a835a00114d6afe48e74cd7a9de39fbd16cf26a03f7917484a79e199baeb69e44ea37d09785f
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-spinner@npm:^9.8.8":
+"@fluentui/react-spinner@npm:^9.8.5, @fluentui/react-spinner@npm:^9.8.8":
   version: 9.8.8
   resolution: "@fluentui/react-spinner@npm:9.8.8"
   dependencies:
@@ -5025,31 +4709,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-switch@npm:^9.7.5":
-  version: 9.7.6
-  resolution: "@fluentui/react-switch@npm:9.7.6"
-  dependencies:
-    "@fluentui/react-field": "npm:^9.5.5"
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-label": "npm:^9.4.5"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/93e0069dc267b1fbeffc61aa7e1473461106bb00742d069d2796370646f945d3ead88e3a184703285a7d9844fb42471ecbffb25faecb1d643bdc6a13a8b27b11
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-switch@npm:^9.7.8":
+"@fluentui/react-switch@npm:^9.7.5, @fluentui/react-switch@npm:^9.7.8":
   version: 9.7.8
   resolution: "@fluentui/react-switch@npm:9.7.8"
   dependencies:
@@ -5123,28 +4783,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-tabster@npm:^9.26.18":
-  version: 9.26.18
-  resolution: "@fluentui/react-tabster@npm:9.26.18"
-  dependencies:
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-    keyborg: "npm:^2.14.1"
-    tabster: "npm:^8.8.0"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/fb83b6fe6f4e031fb0d6b44cfc3ff8386a821e4b457fffbf8eb477e620a0421510abe7a9466edd8956bcc8108e1eb4c012afea8bbc4d203f714e5228c970ed31
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-tabster@npm:^9.26.20":
+"@fluentui/react-tabster@npm:^9.26.18, @fluentui/react-tabster@npm:^9.26.20":
   version: 9.26.20
   resolution: "@fluentui/react-tabster@npm:9.26.20"
   dependencies:
@@ -5247,27 +4886,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-text@npm:^9.6.19":
-  version: 9.6.20
-  resolution: "@fluentui/react-text@npm:9.6.20"
-  dependencies:
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/2a7d5d882c6d2fa3dc33b2d54d80f291ccdba10894d72d1503aaf9579f660abd7190729eb856a5b8df200a5f874a0ccfb94ae33d1e56456b1530b92f65565e8a
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-text@npm:^9.6.22":
+"@fluentui/react-text@npm:^9.6.19, @fluentui/react-text@npm:^9.6.22":
   version: 9.6.22
   resolution: "@fluentui/react-text@npm:9.6.22"
   dependencies:
@@ -5308,17 +4927,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-theme@npm:^9.2.2":
-  version: 9.2.2
-  resolution: "@fluentui/react-theme@npm:9.2.2"
-  dependencies:
-    "@fluentui/tokens": "npm:1.0.0-alpha.24"
-    "@swc/helpers": "npm:^0.5.1"
-  checksum: 10c0/700a89bcf247eca39b964e757408836af752b899d02758d89fef82176e6b72a535c1a2ddb3be0c856c0ce8d6e64e82e542511df8b9873951c997cab3c902e4ad
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-theme@npm:^9.2.3":
+"@fluentui/react-theme@npm:^9.2.2, @fluentui/react-theme@npm:^9.2.3":
   version: 9.2.3
   resolution: "@fluentui/react-theme@npm:9.2.3"
   dependencies:
@@ -5328,34 +4937,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-toast@npm:^9.8.3":
-  version: 9.8.4
-  resolution: "@fluentui/react-toast@npm:9.8.4"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-aria": "npm:^9.17.15"
-    "@fluentui/react-icons": "npm:^2.0.245"
-    "@fluentui/react-jsx-runtime": "npm:^9.4.6"
-    "@fluentui/react-motion": "npm:^9.16.4"
-    "@fluentui/react-motion-components-preview": "npm:^0.15.9"
-    "@fluentui/react-portal": "npm:^9.8.16"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@fluentui/react-tabster": "npm:^9.26.18"
-    "@fluentui/react-theme": "npm:^9.2.2"
-    "@fluentui/react-utilities": "npm:^9.26.7"
-    "@griffel/react": "npm:^1.5.32"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/1c821f415252af3f2a4885e98868cdaba1f21193ac199760c32d275d4e57250b910ca7349088e62091fce023008341c6e2cb9b661ad7dd7fd8d421cf09e7ddff
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-toast@npm:^9.8.6":
+"@fluentui/react-toast@npm:^9.8.3, @fluentui/react-toast@npm:^9.8.6":
   version: 9.8.6
   resolution: "@fluentui/react-toast@npm:9.8.6"
   dependencies:
@@ -5461,24 +5043,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fluentui/react-utilities@npm:*, @fluentui/react-utilities@npm:^9.26.6, @fluentui/react-utilities@npm:^9.26.7":
-  version: 9.26.7
-  resolution: "@fluentui/react-utilities@npm:9.26.7"
-  dependencies:
-    "@fluentui/keyboard-keys": "npm:^9.0.9"
-    "@fluentui/react-shared-contexts": "npm:^9.26.4"
-    "@swc/helpers": "npm:^0.5.1"
-  peerDependencies:
-    "@types/react": ">=16.14.0 <20.0.0"
-    react: ">=16.14.0 <20.0.0"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/a57fb05c1bbcb10c3905c2b166a8ef41181c90346b525324693bddbd2cad00a6f1df09b552884f55c4a3ab94c34ebd0f47ee7dd1b443d3aa6c15a58e43aba758
-  languageName: node
-  linkType: hard
-
-"@fluentui/react-utilities@npm:^9.27.1":
+"@fluentui/react-utilities@npm:*, @fluentui/react-utilities@npm:^9.26.6, @fluentui/react-utilities@npm:^9.26.7, @fluentui/react-utilities@npm:^9.27.1":
   version: 9.27.1
   resolution: "@fluentui/react-utilities@npm:9.27.1"
   dependencies:
@@ -5649,15 +5214,6 @@ __metadata:
       built: true
   languageName: unknown
   linkType: soft
-
-"@fluentui/tokens@npm:1.0.0-alpha.24":
-  version: 1.0.0-alpha.24
-  resolution: "@fluentui/tokens@npm:1.0.0-alpha.24"
-  dependencies:
-    "@swc/helpers": "npm:^0.5.1"
-  checksum: 10c0/13ba578bec7e46d882d8285af9ddc07876bb28722a57bbc1abb0fca0d2c277cdf220a5e8aeead5dc8f6246cab0b8bde72d1fe425627abfb69aeb735c9d3b041a
-  languageName: node
-  linkType: hard
 
 "@fluentui/tokens@npm:1.0.0-alpha.25":
   version: 1.0.0-alpha.25
@@ -15490,13 +15046,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"keyborg@npm:^2.14.0, keyborg@npm:^2.14.1":
-  version: 2.14.1
-  resolution: "keyborg@npm:2.14.1"
-  checksum: 10c0/5776649f12a572b4cca590451d0baf30c88329f533a71576b3fb4da4438eafe67f4636544483431fd98f539d3057370455b6853af2eb3ba44006fbd276bb7ee0
-  languageName: node
-  linkType: hard
-
 "keyborg@npm:^3.0.0, keyborg@npm:^3.498.0":
   version: 3.498.0
   resolution: "keyborg@npm:3.498.0"
@@ -18704,7 +18253,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:19.3.1":
+"react-dom@npm:19.3.1, react-dom@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
   version: 19.3.1
   resolution: "react-dom@npm:19.3.1"
   dependencies:
@@ -18712,17 +18261,6 @@ __metadata:
   peerDependencies:
     react: ^19.3.1
   checksum: 10c0/382700916313b2ebc46acee80642f300bb8601eac6a9e7fefade5b8b30e66b05bf3aaa56a3c964589fcd578d27b486e847470c2697d879264e766661ff49fac7
-  languageName: node
-  linkType: hard
-
-"react-dom@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
-  version: 19.2.8
-  resolution: "react-dom@npm:19.2.8"
-  dependencies:
-    scheduler: "npm:^0.27.0"
-  peerDependencies:
-    react: ^19.2.8
-  checksum: 10c0/41ba2247b76f687fcfe5bbc99f514d6b851d8c8041c2f5ded36ed05bd7fdc5208cacbac9de51e3e6633e77f96f44cec9f0d4a5a55184dba4e00738f224439134
   languageName: node
   linkType: hard
 
@@ -18811,17 +18349,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.3.1":
+"react@npm:19.3.1, react@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
   version: 19.3.1
   resolution: "react@npm:19.3.1"
   checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
-  languageName: node
-  linkType: hard
-
-"react@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
-  version: 19.2.8
-  resolution: "react@npm:19.2.8"
-  checksum: 10c0/5f86bdb56426652fd6d989d30a6f2e603c057272c47c9ca3a3fbe190a3a39ee9ccce937d63cfc039717abed1b8891d6a499134bc35311acc07eafdacd86537cd
   languageName: node
   linkType: hard
 
@@ -19435,13 +18966,6 @@ __metadata:
   version: 0.28.0
   resolution: "scheduler@npm:0.28.0"
   checksum: 10c0/783c8e5ce89d41273a02ed6dc0e3d24bd60e05c9e8f7e3adfc6c82e7c69935500d90e343f1ee26d592fc7504e8a2532573c6368def3e93bfe812391fa53efaf4
-  languageName: node
-  linkType: hard
-
-"scheduler@npm:^0.27.0":
-  version: 0.27.0
-  resolution: "scheduler@npm:0.27.0"
-  checksum: 10c0/4f03048cb05a3c8fddc45813052251eca00688f413a3cee236d984a161da28db28ba71bd11e7a3dd02f7af84ab28d39fb311431d3b3772fed557945beb00c452
   languageName: node
   linkType: hard
 
@@ -20511,16 +20035,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tabster@npm:^8.8.0":
-  version: 8.8.0
-  resolution: "tabster@npm:8.8.0"
-  dependencies:
-    keyborg: "npm:^2.14.0"
-    tslib: "npm:^2.8.1"
-  checksum: 10c0/013e269b66af718d02401d26e0c6dfd5d169a18b30fb257198e68188521f43b9b093b933d6f6b56d0e7c9533e403217149bd48092db3fac3d95495964185b689
-  languageName: node
-  linkType: hard
-
 "tabster@npm:^8.8.1":
   version: 8.8.1
   resolution: "tabster@npm:8.8.1"
@@ -20923,7 +20437,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.8.1, tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0, tslib@npm:^2.4.1, tslib@npm:^2.8.0, tslib@npm:^2.8.1":
+"tslib@npm:2.8.1":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62
@@ -20937,7 +20451,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.9.1":
+"tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0, tslib@npm:^2.4.1, tslib@npm:^2.8.0, tslib@npm:^2.8.1, tslib@npm:^2.9.1":
   version: 2.9.1
   resolution: "tslib@npm:2.9.1"
   checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
