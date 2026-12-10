@@ -1,0 +1,21 @@
+{
+  "name": "Rectangle Portrait Slash Multiple",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent multiple slashed portrait rectangles.",
+  "metaphor": [
+    "rectangle",
+    "portrait",
+    "slash",
+    "multiple"
+  ]
+}

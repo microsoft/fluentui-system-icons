@@ -284,6 +284,16 @@
     "font": true,
     "type": "resizable"
   },
+  "AlertSettingsFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "AlertSettingsRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "AlertSnoozeFilled": {
     "svg": true,
     "font": true,
@@ -580,6 +590,16 @@
     "type": "resizable"
   },
   "AppFolderRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "AppFolderHintFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "AppFolderHintRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -1969,6 +1989,16 @@
     "font": true,
     "type": "resizable"
   },
+  "ArrowSyncHorizontalDismissFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ArrowSyncHorizontalDismissRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "ArrowSyncOffFilled": {
     "svg": true,
     "font": true,
@@ -2370,6 +2400,16 @@
     "type": "resizable"
   },
   "AutopilotRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "AutopilotFaceFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "AutopilotFaceRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -3054,6 +3094,26 @@
     "font": true,
     "type": "resizable"
   },
+  "BookContactsArrowDownFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BookContactsArrowDownRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BookContactsPeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BookContactsPeopleRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "BookDatabaseColor": {
     "svg": true,
     "font": false,
@@ -3180,6 +3240,16 @@
     "type": "resizable"
   },
   "BookOpenMicrophoneRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BookOpenTextFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BookOpenTextRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -3650,6 +3720,16 @@
     "type": "resizable"
   },
   "BoxMultipleSearchRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BoxQuestionMarkFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "BoxQuestionMarkRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -4619,6 +4699,16 @@
     "font": false,
     "type": "resizable"
   },
+  "CalendarPeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarPeopleRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "CalendarPersonFilled": {
     "svg": true,
     "font": true,
@@ -4685,6 +4775,16 @@
     "type": "resizable"
   },
   "CalendarRtlRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarScheduleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarScheduleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -4784,12 +4884,32 @@
     "font": true,
     "type": "resizable"
   },
+  "CalendarTwoDotsFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarTwoDotsRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "CalendarVideoFilled": {
     "svg": true,
     "font": true,
     "type": "resizable"
   },
   "CalendarVideoRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarWeekFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CalendarWeekRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -4860,6 +4980,16 @@
     "type": "resizable"
   },
   "CallChevronDownRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CallChevronDownCircleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CallChevronDownCircleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -5165,6 +5295,16 @@
     "type": "resizable"
   },
   "CardUiPortraitFlipRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CardUiSparkleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CardUiSparkleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -6009,6 +6149,16 @@
     "font": true,
     "type": "resizable"
   },
+  "CheckmarkTextBulletFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "CheckmarkTextBulletRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "CheckmarkUnderlineCircleFilled": {
     "svg": true,
     "font": true,
@@ -6680,6 +6830,16 @@
     "type": "resizable"
   },
   "ClipboardPasteRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ClipboardPeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ClipboardPeopleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -7725,6 +7885,16 @@
     "type": "resizable"
   },
   "ConferenceRoomRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ConferenceRoomSparkleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ConferenceRoomSparkleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -9069,6 +9239,16 @@
     "font": true,
     "type": "resizable"
   },
+  "DeviceEqChevronDownFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DeviceEqChevronDownRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "DeviceMeetingRoomFilled": {
     "svg": true,
     "font": true,
@@ -9275,6 +9455,16 @@
     "type": "resizable"
   },
   "DiversityRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DividerHorizontalTextFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DividerHorizontalTextRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -9549,6 +9739,16 @@
     "font": true,
     "type": "resizable"
   },
+  "DocumentCodeFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentCodeRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "DocumentCopyFilled": {
     "svg": true,
     "font": true,
@@ -9670,6 +9870,16 @@
     "type": "resizable"
   },
   "DocumentErrorRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentExcelFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentExcelRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -10004,6 +10214,16 @@
     "font": true,
     "type": "resizable"
   },
+  "DocumentOnePageArrowDownFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentOnePageArrowDownRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "DocumentOnePageColumnsFilled": {
     "svg": true,
     "font": true,
@@ -10170,6 +10390,16 @@
     "type": "resizable"
   },
   "DocumentPillRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentPowerpointFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentPowerpointRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -10469,12 +10699,32 @@
     "font": true,
     "type": "resizable"
   },
+  "DocumentThemeFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentThemeRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "DocumentToolboxFilled": {
     "svg": true,
     "font": true,
     "type": "resizable"
   },
   "DocumentToolboxRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentTsFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DocumentTsRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -10545,6 +10795,16 @@
     "type": "resizable"
   },
   "DoorArrowRightRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DoorSearchFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "DoorSearchRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -12169,6 +12429,16 @@
     "font": true,
     "type": "resizable"
   },
+  "FolderMultipleCheckmarkFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderMultipleCheckmarkRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "FolderOpenFilled": {
     "svg": true,
     "font": true,
@@ -12179,12 +12449,32 @@
     "font": true,
     "type": "resizable"
   },
+  "FolderOpenArrowRightFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderOpenArrowRightRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "FolderOpenDownFilled": {
     "svg": true,
     "font": true,
     "type": "resizable"
   },
   "FolderOpenDownRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderOpenPeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderOpenPeopleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -12255,6 +12545,16 @@
     "type": "resizable"
   },
   "FolderSyncRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderWarningFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "FolderWarningRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -13985,6 +14285,16 @@
     "type": "resizable"
   },
   "ImageCopyRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ImageDesktopFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ImageDesktopRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -17114,6 +17424,16 @@
     "font": true,
     "type": "resizable"
   },
+  "NotePeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "NotePeopleRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "NotePinFilled": {
     "svg": true,
     "font": true,
@@ -17185,6 +17505,16 @@
     "type": "resizable"
   },
   "NotebookLightningRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "NotebookPeopleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "NotebookPeopleRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -17935,6 +18265,16 @@
     "type": "resizable"
   },
   "PanelSeparateWindowRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "PanelSquareRightTextFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "PanelSquareRightTextRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -20694,6 +21034,26 @@
     "font": true,
     "type": "resizable"
   },
+  "RectanglePortraitSlashFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RectanglePortraitSlashRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RectanglePortraitSlashMultipleFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RectanglePortraitSlashMultipleRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "RecycleFilled": {
     "svg": true,
     "font": true,
@@ -20995,6 +21355,26 @@
     "type": "resizable"
   },
   "RowChildRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RowThreeFocusBottomPersonFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RowThreeFocusBottomPersonRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RowThreeFocusTopPersonFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "RowThreeFocusTopPersonRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -21775,6 +22155,16 @@
     "type": "resizable"
   },
   "ShapesRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ShapesBrushFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ShapesBrushRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -23324,6 +23714,16 @@
     "font": true,
     "type": "resizable"
   },
+  "SquareWidthHeightFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "SquareWidthHeightRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "SquaresNestedFilled": {
     "svg": true,
     "font": true,
@@ -24335,6 +24735,16 @@
     "type": "resizable"
   },
   "TableCheckerRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TableColumnAddFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TableColumnAddRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -26139,6 +26549,16 @@
     "font": true,
     "type": "resizable"
   },
+  "TextDropCapFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDropCapRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "TextEditStyleColor": {
     "svg": true,
     "font": false,
@@ -26874,6 +27294,16 @@
     "font": true,
     "type": "resizable"
   },
+  "TextPlainFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextPlainRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "TextPositionBehindFilled": {
     "svg": true,
     "font": true,
@@ -26990,6 +27420,26 @@
     "type": "resizable"
   },
   "TextQuoteOpeningRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextReplaceFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextReplaceRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextRichFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextRichRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -27340,6 +27790,16 @@
     "type": "resizable"
   },
   "ThinkingRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ThreatActorFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "ThreatActorRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -28160,6 +28620,16 @@
     "type": "resizable"
   },
   "VideoChatRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "VideoChevronDownFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "VideoChevronDownRegular": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -29109,6 +29579,16 @@
     "font": true,
     "type": "resizable"
   },
+  "WindowArrowUpRightFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "WindowArrowUpRightRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "WindowBrushFilled": {
     "svg": true,
     "font": true,
@@ -29339,6 +29819,16 @@
     "font": true,
     "type": "resizable"
   },
+  "WindowRectanglePortraitFilled": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "WindowRectanglePortraitRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
   "WindowSettingsFilled": {
     "svg": true,
     "font": true,
@@ -29515,6 +30005,1346 @@
     "type": "resizable"
   },
   "ZoomOutRegular": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_da": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_de": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_de": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_de": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_de": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextClearFormattingFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextClearFormattingRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextColorFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextColorRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLeftFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLeftRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLtrFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLtrRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRightFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRightRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRtlFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRtlRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate270RightFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate270RightRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LeftFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LeftRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LtrFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LtrRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RightFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RightRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RtlFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RtlRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionVerticalFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionVerticalRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEditStyleFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEditStyleRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEffectsFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEffectsRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextFootnoteFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextFootnoteRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextMoreFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextMoreRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextNumberFormatFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextNumberFormatRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextStrikethroughFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextStrikethroughRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_en": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_es": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_et": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_it": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageFilled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageRegular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphFilled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphRegular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextColorFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextColorRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLeftFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLeftRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLtrFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalLtrRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRightFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRightRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRtlFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionHorizontalRtlRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate270RightFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate270RightRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LtrFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90LtrRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RightFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionRotate90RightRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionVerticalFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextDirectionVerticalRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEditStyleFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEditStyleRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEffectsFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextEffectsRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextFootnoteFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextFootnoteRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextMoreFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextMoreRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextNumberFormatFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextNumberFormatRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextStrikethroughFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextStrikethroughRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_ms": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_ms": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_no": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_no": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_no": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_no": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_se": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_se": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_se": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_se": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingFilled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortAscendingRegular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingFilled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextSortDescendingRegular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldFilled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextBoldRegular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicFilled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextItalicRegular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineFilled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextUnderlineRegular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageFilled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "LocalLanguageRegular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphFilled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextParagraphRegular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsFilled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "resizable"
+  },
+  "TextProofingToolsRegular_zh": {
     "svg": true,
     "font": true,
     "type": "resizable"
@@ -30729,6 +32559,41 @@
     "font": true,
     "type": "sized"
   },
+  "AlertSettings16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AlertSettings24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "AlertSnooze12Filled": {
     "svg": true,
     "font": true,
@@ -31735,6 +33600,16 @@
     "type": "sized"
   },
   "AppFolder48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AppFolderHint20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AppFolderHint20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -32769,6 +34644,21 @@
     "font": true,
     "type": "sized"
   },
+  "ArrowBidirectionalLeftRight32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalLeftRight32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalLeftRight32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "ArrowBidirectionalUpDown12Filled": {
     "svg": true,
     "font": true,
@@ -32805,6 +34695,31 @@
     "type": "sized"
   },
   "ArrowBidirectionalUpDown24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalUpDown28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalUpDown28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalUpDown32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalUpDown32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowBidirectionalUpDown32Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -35884,6 +37799,21 @@
     "font": true,
     "type": "sized"
   },
+  "ArrowRepeatAll32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowRepeatAll32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowRepeatAll32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "ArrowRepeatAll48Filled": {
     "svg": true,
     "font": true,
@@ -36565,6 +38495,11 @@
     "type": "sized"
   },
   "ArrowSortDownLines24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSortDownLines24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -37259,6 +39194,41 @@
     "font": true,
     "type": "sized"
   },
+  "ArrowSyncHorizontalDismiss16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowSyncHorizontalDismiss24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "ArrowSyncOff12Filled": {
     "svg": true,
     "font": true,
@@ -37375,6 +39345,26 @@
     "type": "sized"
   },
   "ArrowTrendingDown24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowTrendingLines12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowTrendingLines12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowTrendingLines16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ArrowTrendingLines16Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -38550,6 +40540,66 @@
     "type": "sized"
   },
   "Autopilot32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace48Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "AutopilotFace48Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -40689,6 +42739,61 @@
     "font": true,
     "type": "sized"
   },
+  "BookContactsArrowDown16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsArrowDown24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsPeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsPeople16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsPeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookContactsPeople20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "BookDatabase16Color": {
     "svg": true,
     "font": false,
@@ -41125,6 +43230,41 @@
     "type": "sized"
   },
   "BookOpenMicrophone48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookOpenText24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -42430,6 +44570,16 @@
     "type": "sized"
   },
   "BoxMultipleSearch24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BoxQuestionMark20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BoxQuestionMark20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -45159,6 +47309,21 @@
     "font": true,
     "type": "sized"
   },
+  "CalendarCancel32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarCancel32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarCancel32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CalendarChat16Filled": {
     "svg": true,
     "font": true,
@@ -45570,6 +47735,21 @@
     "type": "sized"
   },
   "CalendarDate28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarDate32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarDate32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarDate32Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -46224,7 +48404,32 @@
     "font": true,
     "type": "sized"
   },
+  "CalendarPattern24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPattern24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPattern24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CalendarPattern32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPeople16Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -46232,6 +48437,26 @@
   "CalendarPeople20Color": {
     "svg": true,
     "font": false,
+    "type": "sized"
+  },
+  "CalendarPeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPeople20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPeople24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarPeople24Regular": {
+    "svg": true,
+    "font": true,
     "type": "sized"
   },
   "CalendarPerson16Filled": {
@@ -46539,6 +48764,36 @@
     "font": true,
     "type": "sized"
   },
+  "CalendarSchedule16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSchedule16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSchedule20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSchedule20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSchedule24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSchedule24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CalendarSearch16Filled": {
     "svg": true,
     "font": true,
@@ -46555,6 +48810,21 @@
     "type": "sized"
   },
   "CalendarSearch20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSearch24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSearch24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarSearch24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -46914,6 +49184,41 @@
     "font": true,
     "type": "sized"
   },
+  "CalendarTwoDots16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarTwoDots24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CalendarVideo20Filled": {
     "svg": true,
     "font": true,
@@ -46940,6 +49245,36 @@
     "type": "sized"
   },
   "CalendarVideo28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CalendarWeek24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -47225,6 +49560,26 @@
     "type": "sized"
   },
   "CallChevronDown48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CallChevronDownCircle20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CallChevronDownCircle20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CallChevronDownCircle24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CallChevronDownCircle24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -48164,6 +50519,16 @@
     "font": true,
     "type": "sized"
   },
+  "CardUi16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CardUi16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CardUi20Filled": {
     "svg": true,
     "font": true,
@@ -48240,6 +50605,26 @@
     "type": "sized"
   },
   "CardUiPortraitFlip24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CardUiSparkle16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CardUiSparkle16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CardUiSparkle20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CardUiSparkle20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -51299,6 +53684,41 @@
     "font": true,
     "type": "sized"
   },
+  "CheckmarkTextBullet16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CheckmarkTextBullet24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "CheckmarkUnderlineCircle16Filled": {
     "svg": true,
     "font": true,
@@ -52495,6 +54915,16 @@
     "type": "sized"
   },
   "CircleMultipleConcentric24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CircleMultipleConcentricDashes12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CircleMultipleConcentricDashes12Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -53850,6 +56280,26 @@
     "type": "sized"
   },
   "ClipboardPaste32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ClipboardPeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ClipboardPeople16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ClipboardPeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ClipboardPeople20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -56649,6 +59099,31 @@
     "font": true,
     "type": "sized"
   },
+  "ColorLine28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLine28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLine32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLine32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLine32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "ColorLineAccent16Regular": {
     "svg": true,
     "font": true,
@@ -56660,6 +59135,21 @@
     "type": "sized"
   },
   "ColorLineAccent24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLineAccent28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLineAccent32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ColorLineAccent32Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -58140,6 +60630,46 @@
     "type": "sized"
   },
   "ConferenceRoom48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ConferenceRoomSparkle28Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -62249,6 +64779,36 @@
     "font": true,
     "type": "sized"
   },
+  "DesktopEdit28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DesktopEdit28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DesktopEdit32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DesktopEdit32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DesktopEdit48Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DesktopEdit48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DesktopFlow20Filled": {
     "svg": true,
     "font": true,
@@ -62695,6 +65255,26 @@
     "type": "sized"
   },
   "DeviceEq48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DeviceEqChevronDown20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DeviceEqChevronDown20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DeviceEqChevronDown24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DeviceEqChevronDown24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -63719,6 +66299,41 @@
     "font": true,
     "type": "sized"
   },
+  "DividerHorizontalText16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DividerHorizontalText24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DividerShort16Filled": {
     "svg": true,
     "font": true,
@@ -64604,6 +67219,26 @@
     "font": true,
     "type": "sized"
   },
+  "DocumentCode20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentCode20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentCode24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentCode24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DocumentContract16Filled": {
     "svg": true,
     "font": true,
@@ -65015,6 +67650,16 @@
     "type": "sized"
   },
   "DocumentError24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentExcel20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentExcel20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -65829,6 +68474,16 @@
     "font": true,
     "type": "sized"
   },
+  "DocumentMarkdown24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentMarkdown24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DocumentMention16Filled": {
     "svg": true,
     "font": true,
@@ -66055,6 +68710,41 @@
     "type": "sized"
   },
   "DocumentOnePageAdd24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentOnePageArrowDown24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -66569,6 +69259,16 @@
     "font": true,
     "type": "sized"
   },
+  "DocumentPowerpoint20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentPowerpoint20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DocumentPrint20Filled": {
     "svg": true,
     "font": true,
@@ -66870,6 +69570,11 @@
     "type": "sized"
   },
   "DocumentSearch24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentSearch24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -67594,6 +70299,41 @@
     "font": true,
     "type": "sized"
   },
+  "DocumentTheme16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTheme24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DocumentToolbox20Filled": {
     "svg": true,
     "font": true,
@@ -67620,6 +70360,26 @@
     "type": "sized"
   },
   "DocumentTs16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTs20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTs20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTs24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DocumentTs24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -67889,6 +70649,41 @@
     "font": true,
     "type": "sized"
   },
+  "DoorSearch16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DoorSearch24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DoorTag20Filled": {
     "svg": true,
     "font": true,
@@ -68104,6 +70899,16 @@
     "font": true,
     "type": "sized"
   },
+  "DrawShape16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DrawShape16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "DrawShape20Filled": {
     "svg": true,
     "font": true,
@@ -68115,6 +70920,11 @@
     "type": "sized"
   },
   "DrawShape24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "DrawShape24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -73044,6 +75854,26 @@
     "font": true,
     "type": "sized"
   },
+  "FolderGlobe24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderGlobe24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderGlobe28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderGlobe28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "FolderHint20Filled": {
     "svg": true,
     "font": true,
@@ -73289,6 +76119,41 @@
     "font": true,
     "type": "sized"
   },
+  "FolderMultipleCheckmark16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderMultipleCheckmark24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "FolderOpen16Filled": {
     "svg": true,
     "font": true,
@@ -73329,6 +76194,41 @@
     "font": true,
     "type": "sized"
   },
+  "FolderOpenArrowRight16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenArrowRight24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "FolderOpenDown16Filled": {
     "svg": true,
     "font": true,
@@ -73365,6 +76265,26 @@
     "type": "sized"
   },
   "FolderOpenDown28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenPeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenPeople16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenPeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderOpenPeople20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -73625,6 +76545,26 @@
     "type": "sized"
   },
   "FolderSync24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderWarning16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderWarning16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderWarning20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "FolderWarning20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -78739,6 +81679,36 @@
     "font": true,
     "type": "sized"
   },
+  "HomeCheckmark28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "HomeCheckmark28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "HomeCheckmark32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "HomeCheckmark32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "HomeCheckmark48Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "HomeCheckmark48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "HomeDatabase20Filled": {
     "svg": true,
     "font": true,
@@ -79570,6 +82540,41 @@
     "type": "sized"
   },
   "ImageCopy32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageDesktop24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -83934,6 +86939,51 @@
     "font": true,
     "type": "sized"
   },
+  "LineHorizontal424Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal424Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal428Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal428Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal432Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal432Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal432Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal448Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal448Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "LineHorizontal4Search16Filled": {
     "svg": true,
     "font": true,
@@ -83950,6 +87000,21 @@
     "type": "sized"
   },
   "LineHorizontal4Search20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal4Search32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal4Search32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LineHorizontal4Search32Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -86549,6 +89614,11 @@
     "font": true,
     "type": "sized"
   },
+  "MailInbox24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "MailInbox24Regular": {
     "svg": true,
     "font": true,
@@ -87039,6 +90109,31 @@
     "font": true,
     "type": "sized"
   },
+  "MailOpenPerson28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailOpenPerson28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailOpenPerson32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailOpenPerson32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailOpenPerson32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "MailPause16Filled": {
     "svg": true,
     "font": true,
@@ -87300,6 +90395,16 @@
     "type": "sized"
   },
   "MailSettings20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailSettings24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "MailSettings24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -90709,6 +93814,26 @@
     "font": true,
     "type": "sized"
   },
+  "NotePeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotePeople16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotePeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotePeople20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "NotePin16Filled": {
     "svg": true,
     "font": true,
@@ -90865,6 +93990,26 @@
     "type": "sized"
   },
   "NotebookLightning24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotebookPeople16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotebookPeople16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotebookPeople20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "NotebookPeople20Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -92115,6 +95260,26 @@
     "type": "sized"
   },
   "Open48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "OpenDialog12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "OpenDialog12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "OpenDialog16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "OpenDialog16Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -93925,6 +97090,36 @@
     "type": "sized"
   },
   "PanelSeparateWindow20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "PanelSquareRightText24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -104294,6 +107489,76 @@
     "font": true,
     "type": "sized"
   },
+  "RectanglePortraitSlash16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlash24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RectanglePortraitSlashMultiple24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "Recycle20Filled": {
     "svg": true,
     "font": true,
@@ -105369,6 +108634,76 @@
     "font": true,
     "type": "sized"
   },
+  "RowThreeFocusBottomPerson16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusBottomPerson24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "RowThreeFocusTopPerson24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "RowTriple20Filled": {
     "svg": true,
     "font": true,
@@ -105680,6 +109015,31 @@
     "type": "sized"
   },
   "SaveEdit24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SaveEdit28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SaveEdit28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SaveEdit32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SaveEdit32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SaveEdit32Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -106894,6 +110254,36 @@
     "font": true,
     "type": "sized"
   },
+  "SearchVisual28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SearchVisual28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SearchVisual32Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SearchVisual32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SearchVisual48Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SearchVisual48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "Seat16Filled": {
     "svg": true,
     "font": true,
@@ -107989,6 +111379,51 @@
     "font": true,
     "type": "sized"
   },
+  "ShapesBrush16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShapesBrush24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "Share12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "Share12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "Share16Filled": {
     "svg": true,
     "font": true,
@@ -108579,6 +112014,11 @@
     "font": true,
     "type": "sized"
   },
+  "Shield32Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "Shield32Regular": {
     "svg": true,
     "font": true,
@@ -109165,6 +112605,16 @@
     "type": "sized"
   },
   "ShieldSettings28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShieldTask12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ShieldTask12Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -110830,6 +114280,11 @@
     "type": "sized"
   },
   "SlideSearch24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SlideSearch24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -113650,6 +117105,41 @@
     "type": "sized"
   },
   "SquareTextArrowRepeatAll32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "SquareWidthHeight24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -116914,6 +120404,41 @@
     "font": true,
     "type": "sized"
   },
+  "TableColumnAdd16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableColumnAdd24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "TableColumnTopBottom16Filled": {
     "svg": true,
     "font": true,
@@ -117949,6 +121474,16 @@
     "font": true,
     "type": "sized"
   },
+  "TableOffset16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableOffset16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "TableOffset20Filled": {
     "svg": true,
     "font": true,
@@ -117960,6 +121495,11 @@
     "type": "sized"
   },
   "TableOffset24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TableOffset24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -120399,6 +123939,16 @@
     "font": true,
     "type": "sized"
   },
+  "TextAddSpaceAfter16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextAddSpaceAfter16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "TextAddSpaceAfter20Filled": {
     "svg": true,
     "font": true,
@@ -120410,6 +123960,11 @@
     "type": "sized"
   },
   "TextAddSpaceAfter24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextAddSpaceAfter24Light": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -122614,6 +126169,41 @@
     "font": true,
     "type": "sized"
   },
+  "TextDropCap16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDropCap24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "TextEditStyle16Color": {
     "svg": true,
     "font": false,
@@ -124584,6 +128174,41 @@
     "font": true,
     "type": "sized"
   },
+  "TextPlain16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextPlain24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "TextPositionBehind20Filled": {
     "svg": true,
     "font": true,
@@ -124930,6 +128555,76 @@
     "type": "sized"
   },
   "TextQuoteOpening32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextReplace24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextRich24Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -125969,6 +129664,56 @@
     "font": true,
     "type": "sized"
   },
+  "ThreatActor16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThreatActor28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "ThumbDislike16Filled": {
     "svg": true,
     "font": true,
@@ -125995,6 +129740,36 @@
     "type": "sized"
   },
   "ThumbDislike24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike28Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike28Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike48Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbDislike48Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbLike12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ThumbLike12Regular": {
     "svg": true,
     "font": true,
     "type": "sized"
@@ -129004,6 +132779,26 @@
     "font": true,
     "type": "sized"
   },
+  "VideoChevronDown20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "VideoChevronDown20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "VideoChevronDown24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "VideoChevronDown24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "VideoClip16Filled": {
     "svg": true,
     "font": true,
@@ -131279,6 +135074,16 @@
     "font": true,
     "type": "sized"
   },
+  "WeatherPartlyCloudyDay12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WeatherPartlyCloudyDay12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "WeatherPartlyCloudyDay16Filled": {
     "svg": true,
     "font": true,
@@ -132334,6 +136139,41 @@
     "font": true,
     "type": "sized"
   },
+  "WindowArrowUpRight16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowArrowUpRight24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "WindowBrush20Filled": {
     "svg": true,
     "font": true,
@@ -132824,6 +136664,41 @@
     "font": true,
     "type": "sized"
   },
+  "WindowRectanglePortrait16Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait16Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait20Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait20Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait24Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait24Light": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "WindowRectanglePortrait24Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "WindowSettings20Filled": {
     "svg": true,
     "font": true,
@@ -133179,6 +137054,16 @@
     "font": true,
     "type": "sized"
   },
+  "XboxController12Filled": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "XboxController12Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
   "XboxController16Filled": {
     "svg": true,
     "font": true,
@@ -133445,6 +137330,4656 @@
     "type": "sized"
   },
   "ZoomOut32Regular": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookQuestionMark24Filled_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "BookQuestionMark24Regular_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CommentNote24Filled_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CommentNote24Regular_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowBack24Filled_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowBack24Regular_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowForward24Filled_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowForward24Regular_ar": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_bg": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_ca": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_da": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_de": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage28Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage28Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting32Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting32Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Left24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Rtl20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Rtl20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Rtl24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Rtl24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle28Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle28Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle32Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle32Light_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle32Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_en": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_es": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_et": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_eu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_fi": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_fr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_gl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_gr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CommentNote24Filled_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "CommentNote24Regular_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowBack24Filled_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowBack24Regular_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowForward24Filled_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "ImageArrowForward24Regular_he": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_hu": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_it": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Filled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Regular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Filled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Regular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Filled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Regular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Filled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Regular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Filled_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Regular_ja": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_kk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage28Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage28Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting32Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextClearFormatting32Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextColor24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLeft24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalLtr24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRight24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionHorizontalRtl24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate270Right24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Ltr24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionRotate90Right24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextDirectionVertical24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle28Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle28Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle32Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEditStyle32Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextEffects24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextFootnote24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextMore24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextNumberFormat24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextStrikethrough24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_ko": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_lt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_lv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_ms": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_no": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_pt": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_ru": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_se": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_sl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending16Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending20Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortAscending24Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending16Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending20Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextSortDescending24Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_sr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_srCyrl": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_srLatn": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_sv": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_tr": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold16Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold20Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold24Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextBold28Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic16Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic20Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic24Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextItalic28Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline16Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline20Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline24Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Filled_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextUnderline28Regular_uk": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage20Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "LocalLanguage24Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph16Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph20Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextParagraph24Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools20Regular_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Filled_zh": {
+    "svg": true,
+    "font": true,
+    "type": "sized"
+  },
+  "TextProofingTools24Regular_zh": {
     "svg": true,
     "font": true,
     "type": "sized"

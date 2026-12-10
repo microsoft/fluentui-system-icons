@@ -1,3 +1,9 @@
+## 0.0.9 (2026-12-08)
+
+### 🚀 Features
+
+- **react-icons:** add localized icon variants ([#1261](https://github.com/microsoft/fluentui-system-icons/pull/1261))
+
 ## 0.0.8 (2026-09-24)
 
 ### 🚀 Features

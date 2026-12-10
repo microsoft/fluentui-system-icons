@@ -1,0 +1,18 @@
+{
+  "name": "Folder Warning",
+  "size": [
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent a folder warning.",
+  "metaphor": [
+    "folder",
+    "warning",
+    "alert"
+  ]
+}

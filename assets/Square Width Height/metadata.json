@@ -1,0 +1,21 @@
+{
+  "name": "Square Width Height",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent width and height dimensions.",
+  "metaphor": [
+    "square",
+    "width",
+    "height",
+    "dimensions"
+  ]
+}

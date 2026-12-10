@@ -1,0 +1,20 @@
+{
+  "name": "Rectangle Portrait Slash",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent a slashed portrait rectangle.",
+  "metaphor": [
+    "rectangle",
+    "portrait",
+    "slash"
+  ]
+}

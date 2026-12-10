@@ -1,0 +1,20 @@
+{
+  "name": "Calendar People",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Color"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent people in calendar scenarios.",
+  "metaphor": [
+    "calendar",
+    "people",
+    "meeting"
+  ]
+}

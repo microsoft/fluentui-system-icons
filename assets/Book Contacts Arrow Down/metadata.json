@@ -1,0 +1,20 @@
+{
+  "name": "Book Contacts Arrow Down",
+  "size": [
+    24,
+    20,
+    16
+  ],
+  "style": [
+    "Regular",
+    "Filled",
+    "Light"
+  ],
+  "keyword": "fluent-icon",
+  "description": "Used to represent downloading contacts.",
+  "metaphor": [
+    "contacts",
+    "address book",
+    "download"
+  ]
+}

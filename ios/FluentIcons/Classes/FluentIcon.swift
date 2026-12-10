@@ -256,6 +256,13 @@ import Foundation
   case alertOn20Regular
   case alertOn24Filled
   case alertOn24Regular
+  case alertSettings16Filled
+  case alertSettings16Regular
+  case alertSettings20Filled
+  case alertSettings20Regular
+  case alertSettings24Filled
+  case alertSettings24Light
+  case alertSettings24Regular
   case alertSnooze12Filled
   case alertSnooze12Regular
   case alertSnooze16Filled
@@ -458,6 +465,8 @@ import Foundation
   case appFolder32Regular
   case appFolder48Filled
   case appFolder48Regular
+  case appFolderHint20Filled
+  case appFolderHint20Regular
   case appGeneric20Filled
   case appGeneric20Regular
   case appGeneric24Filled
@@ -664,6 +673,9 @@ import Foundation
   case arrowBidirectionalLeftRight24Regular
   case arrowBidirectionalLeftRight28Filled
   case arrowBidirectionalLeftRight28Regular
+  case arrowBidirectionalLeftRight32Filled
+  case arrowBidirectionalLeftRight32Light
+  case arrowBidirectionalLeftRight32Regular
   case arrowBidirectionalUpDown12Filled
   case arrowBidirectionalUpDown12Regular
   case arrowBidirectionalUpDown16Filled
@@ -672,6 +684,11 @@ import Foundation
   case arrowBidirectionalUpDown20Regular
   case arrowBidirectionalUpDown24Filled
   case arrowBidirectionalUpDown24Regular
+  case arrowBidirectionalUpDown28Filled
+  case arrowBidirectionalUpDown28Regular
+  case arrowBidirectionalUpDown32Filled
+  case arrowBidirectionalUpDown32Light
+  case arrowBidirectionalUpDown32Regular
   case arrowBounce12Filled
   case arrowBounce12Regular
   case arrowBounce16Filled
@@ -1265,6 +1282,9 @@ import Foundation
   case arrowRepeatAll24Regular
   case arrowRepeatAll28Filled
   case arrowRepeatAll28Regular
+  case arrowRepeatAll32Filled
+  case arrowRepeatAll32Light
+  case arrowRepeatAll32Regular
   case arrowRepeatAll48Filled
   case arrowRepeatAll48Regular
   case arrowRepeatAllOff16Filled
@@ -1402,6 +1422,7 @@ import Foundation
   case arrowSortDownLines20Filled
   case arrowSortDownLines20Regular
   case arrowSortDownLines24Filled
+  case arrowSortDownLines24Light
   case arrowSortDownLines24Regular
   case arrowSortUp16Filled
   case arrowSortUp16Regular
@@ -1540,6 +1561,13 @@ import Foundation
   case arrowSyncDismiss20Regular
   case arrowSyncDismiss24Filled
   case arrowSyncDismiss24Regular
+  case arrowSyncHorizontalDismiss16Filled
+  case arrowSyncHorizontalDismiss16Regular
+  case arrowSyncHorizontalDismiss20Filled
+  case arrowSyncHorizontalDismiss20Regular
+  case arrowSyncHorizontalDismiss24Filled
+  case arrowSyncHorizontalDismiss24Light
+  case arrowSyncHorizontalDismiss24Regular
   case arrowSyncOff12Filled
   case arrowSyncOff12Regular
   case arrowSyncOff16Filled
@@ -1564,6 +1592,10 @@ import Foundation
   case arrowTrendingDown20Regular
   case arrowTrendingDown24Filled
   case arrowTrendingDown24Regular
+  case arrowTrendingLines12Filled
+  case arrowTrendingLines12Regular
+  case arrowTrendingLines16Filled
+  case arrowTrendingLines16Regular
   case arrowTrendingLines20Color
   case arrowTrendingLines20Filled
   case arrowTrendingLines20Regular
@@ -1799,6 +1831,18 @@ import Foundation
   case autopilot28Regular
   case autopilot32Filled
   case autopilot32Regular
+  case autopilotFace16Filled
+  case autopilotFace16Regular
+  case autopilotFace20Filled
+  case autopilotFace20Regular
+  case autopilotFace24Filled
+  case autopilotFace24Regular
+  case autopilotFace28Filled
+  case autopilotFace28Regular
+  case autopilotFace32Filled
+  case autopilotFace32Regular
+  case autopilotFace48Filled
+  case autopilotFace48Regular
   case autosum16Filled
   case autosum16Regular
   case autosum20Filled
@@ -2226,6 +2270,17 @@ import Foundation
   case bookContacts48Color
   case bookContacts48Filled
   case bookContacts48Regular
+  case bookContactsArrowDown16Filled
+  case bookContactsArrowDown16Regular
+  case bookContactsArrowDown20Filled
+  case bookContactsArrowDown20Regular
+  case bookContactsArrowDown24Filled
+  case bookContactsArrowDown24Light
+  case bookContactsArrowDown24Regular
+  case bookContactsPeople16Filled
+  case bookContactsPeople16Regular
+  case bookContactsPeople20Filled
+  case bookContactsPeople20Regular
   case bookDatabase16Color
   case bookDatabase16Filled
   case bookDatabase16Regular
@@ -2314,6 +2369,13 @@ import Foundation
   case bookOpenMicrophone32Regular
   case bookOpenMicrophone48Filled
   case bookOpenMicrophone48Regular
+  case bookOpenText16Filled
+  case bookOpenText16Regular
+  case bookOpenText20Filled
+  case bookOpenText20Regular
+  case bookOpenText24Filled
+  case bookOpenText24Light
+  case bookOpenText24Regular
   case bookPulse20Filled
   case bookPulse20Regular
   case bookPulse24Filled
@@ -2571,6 +2633,8 @@ import Foundation
   case boxMultipleSearch20Regular
   case boxMultipleSearch24Filled
   case boxMultipleSearch24Regular
+  case boxQuestionMark20Filled
+  case boxQuestionMark20Regular
   case boxSearch16Filled
   case boxSearch16Regular
   case boxSearch20Filled
@@ -3116,6 +3180,9 @@ import Foundation
   case calendarCancel24Color
   case calendarCancel24Filled
   case calendarCancel24Regular
+  case calendarCancel32Filled
+  case calendarCancel32Light
+  case calendarCancel32Regular
   case calendarChat16Filled
   case calendarChat16Regular
   case calendarChat20Filled
@@ -3199,6 +3266,9 @@ import Foundation
   case calendarDate24Regular
   case calendarDate28Filled
   case calendarDate28Regular
+  case calendarDate32Filled
+  case calendarDate32Light
+  case calendarDate32Regular
   case calendarDay16Filled
   case calendarDay16Regular
   case calendarDay20Filled
@@ -3314,8 +3384,17 @@ import Foundation
   case calendarPattern16Regular
   case calendarPattern20Filled
   case calendarPattern20Regular
+  case calendarPattern24Filled
+  case calendarPattern24Light
+  case calendarPattern24Regular
   case calendarPattern32Light
+  case calendarPeople16Filled
+  case calendarPeople16Regular
   case calendarPeople20Color
+  case calendarPeople20Filled
+  case calendarPeople20Regular
+  case calendarPeople24Filled
+  case calendarPeople24Regular
   case calendarPerson16Filled
   case calendarPerson16Regular
   case calendarPerson20Filled
@@ -3363,10 +3442,19 @@ import Foundation
   case calendarReply28Filled
   case calendarReply28Regular
   case calendarReply32Light
+  case calendarSchedule16Filled
+  case calendarSchedule16Regular
+  case calendarSchedule20Filled
+  case calendarSchedule20Regular
+  case calendarSchedule24Filled
+  case calendarSchedule24Regular
   case calendarSearch16Filled
   case calendarSearch16Regular
   case calendarSearch20Filled
   case calendarSearch20Regular
+  case calendarSearch24Filled
+  case calendarSearch24Light
+  case calendarSearch24Regular
   case calendarSettings16Filled
   case calendarSettings16Regular
   case calendarSettings20Filled
@@ -3438,12 +3526,25 @@ import Foundation
   case calendarToolbox20Regular
   case calendarToolbox24Filled
   case calendarToolbox24Regular
+  case calendarTwoDots16Filled
+  case calendarTwoDots16Regular
+  case calendarTwoDots20Filled
+  case calendarTwoDots20Regular
+  case calendarTwoDots24Filled
+  case calendarTwoDots24Light
+  case calendarTwoDots24Regular
   case calendarVideo20Filled
   case calendarVideo20Regular
   case calendarVideo24Filled
   case calendarVideo24Regular
   case calendarVideo28Filled
   case calendarVideo28Regular
+  case calendarWeek16Filled
+  case calendarWeek16Regular
+  case calendarWeek20Filled
+  case calendarWeek20Regular
+  case calendarWeek24Filled
+  case calendarWeek24Regular
   case calendarWeekNumbers20Filled
   case calendarWeekNumbers20Regular
   case calendarWeekNumbers24Filled
@@ -3501,6 +3602,10 @@ import Foundation
   case callChevronDown32Regular
   case callChevronDown48Filled
   case callChevronDown48Regular
+  case callChevronDownCircle20Filled
+  case callChevronDownCircle20Regular
+  case callChevronDownCircle24Filled
+  case callChevronDownCircle24Regular
   case callConnecting20Filled
   case callConnecting20Regular
   case callDismiss16Filled
@@ -3688,6 +3793,8 @@ import Foundation
   case cameraSwitch20Regular
   case cameraSwitch24Filled
   case cameraSwitch24Regular
+  case cardUi16Filled
+  case cardUi16Regular
   case cardUi20Filled
   case cardUi20Regular
   case cardUi24Filled
@@ -3704,6 +3811,10 @@ import Foundation
   case cardUiPortraitFlip20Regular
   case cardUiPortraitFlip24Filled
   case cardUiPortraitFlip24Regular
+  case cardUiSparkle16Filled
+  case cardUiSparkle16Regular
+  case cardUiSparkle20Filled
+  case cardUiSparkle20Regular
   case caretDown12Filled
   case caretDown12Regular
   case caretDown16Filled
@@ -4315,6 +4426,13 @@ import Foundation
   case checkmarkStarburst32Regular
   case checkmarkStarburst48Filled
   case checkmarkStarburst48Regular
+  case checkmarkTextBullet16Filled
+  case checkmarkTextBullet16Regular
+  case checkmarkTextBullet20Filled
+  case checkmarkTextBullet20Regular
+  case checkmarkTextBullet24Filled
+  case checkmarkTextBullet24Light
+  case checkmarkTextBullet24Regular
   case checkmarkUnderlineCircle16Filled
   case checkmarkUnderlineCircle16Regular
   case checkmarkUnderlineCircle20Filled
@@ -4555,6 +4673,8 @@ import Foundation
   case circleMultipleConcentric20Regular
   case circleMultipleConcentric24Filled
   case circleMultipleConcentric24Regular
+  case circleMultipleConcentricDashes12Filled
+  case circleMultipleConcentricDashes12Regular
   case circleMultipleConcentricDashes16Filled
   case circleMultipleConcentricDashes16Regular
   case circleMultipleConcentricDashes20Filled
@@ -4818,6 +4938,10 @@ import Foundation
   case clipboardPaste32Filled
   case clipboardPaste32Light
   case clipboardPaste32Regular
+  case clipboardPeople16Filled
+  case clipboardPeople16Regular
+  case clipboardPeople20Filled
+  case clipboardPeople20Regular
   case clipboardPulse20Filled
   case clipboardPulse20Regular
   case clipboardPulse24Filled
@@ -5359,9 +5483,17 @@ import Foundation
   case colorLine20Regular
   case colorLine24Filled
   case colorLine24Regular
+  case colorLine28Filled
+  case colorLine28Regular
+  case colorLine32Filled
+  case colorLine32Light
+  case colorLine32Regular
   case colorLineAccent16Regular
   case colorLineAccent20Regular
   case colorLineAccent24Regular
+  case colorLineAccent28Regular
+  case colorLineAccent32Light
+  case colorLineAccent32Regular
   case colorOff20Filled
   case colorOff20Regular
   case colorOff24Filled
@@ -5658,6 +5790,14 @@ import Foundation
   case conferenceRoom28Regular
   case conferenceRoom48Filled
   case conferenceRoom48Regular
+  case conferenceRoomSparkle16Filled
+  case conferenceRoomSparkle16Regular
+  case conferenceRoomSparkle20Filled
+  case conferenceRoomSparkle20Regular
+  case conferenceRoomSparkle24Filled
+  case conferenceRoomSparkle24Regular
+  case conferenceRoomSparkle28Filled
+  case conferenceRoomSparkle28Regular
   case connected16Filled
   case connected16Regular
   case connected20Filled
@@ -6479,6 +6619,12 @@ import Foundation
   case desktopEdit20Regular
   case desktopEdit24Filled
   case desktopEdit24Regular
+  case desktopEdit28Filled
+  case desktopEdit28Regular
+  case desktopEdit32Filled
+  case desktopEdit32Regular
+  case desktopEdit48Filled
+  case desktopEdit48Regular
   case desktopFlow20Filled
   case desktopFlow20Regular
   case desktopFlow24Filled
@@ -6569,6 +6715,10 @@ import Foundation
   case deviceEq32Regular
   case deviceEq48Filled
   case deviceEq48Regular
+  case deviceEqChevronDown20Filled
+  case deviceEqChevronDown20Regular
+  case deviceEqChevronDown24Filled
+  case deviceEqChevronDown24Regular
   case deviceMeetingRoom16Filled
   case deviceMeetingRoom16Regular
   case deviceMeetingRoom20Filled
@@ -6773,6 +6923,13 @@ import Foundation
   case diversity48Color
   case diversity48Filled
   case diversity48Regular
+  case dividerHorizontalText16Filled
+  case dividerHorizontalText16Regular
+  case dividerHorizontalText20Filled
+  case dividerHorizontalText20Regular
+  case dividerHorizontalText24Filled
+  case dividerHorizontalText24Light
+  case dividerHorizontalText24Regular
   case dividerShort16Filled
   case dividerShort16Regular
   case dividerShort20Filled
@@ -6950,6 +7107,10 @@ import Foundation
   case documentChevronDouble24Regular
   case documentCode16Filled
   case documentCode16Regular
+  case documentCode20Filled
+  case documentCode20Regular
+  case documentCode24Filled
+  case documentCode24Regular
   case documentContract16Filled
   case documentContract16Regular
   case documentCopy16Filled
@@ -7033,6 +7194,8 @@ import Foundation
   case documentError20Regular
   case documentError24Filled
   case documentError24Regular
+  case documentExcel20Filled
+  case documentExcel20Regular
   case documentFit16Filled
   case documentFit16Regular
   case documentFit20Filled
@@ -7195,6 +7358,8 @@ import Foundation
   case documentMarkdown16Regular
   case documentMarkdown20Filled
   case documentMarkdown20Regular
+  case documentMarkdown24Filled
+  case documentMarkdown24Regular
   case documentMention16Filled
   case documentMention16Regular
   case documentMention20Filled
@@ -7241,6 +7406,13 @@ import Foundation
   case documentOnePageAdd20Regular
   case documentOnePageAdd24Filled
   case documentOnePageAdd24Regular
+  case documentOnePageArrowDown16Filled
+  case documentOnePageArrowDown16Regular
+  case documentOnePageArrowDown20Filled
+  case documentOnePageArrowDown20Regular
+  case documentOnePageArrowDown24Filled
+  case documentOnePageArrowDown24Light
+  case documentOnePageArrowDown24Regular
   case documentOnePageBeaker16Filled
   case documentOnePageBeaker16Regular
   case documentOnePageColumns20Filled
@@ -7343,6 +7515,8 @@ import Foundation
   case documentPill20Regular
   case documentPill24Filled
   case documentPill24Regular
+  case documentPowerpoint20Filled
+  case documentPowerpoint20Regular
   case documentPrint20Filled
   case documentPrint20Regular
   case documentPrint24Filled
@@ -7404,6 +7578,7 @@ import Foundation
   case documentSearch20Filled
   case documentSearch20Regular
   case documentSearch24Filled
+  case documentSearch24Light
   case documentSearch24Regular
   case documentSearch32Filled
   case documentSearch32Regular
@@ -7548,12 +7723,23 @@ import Foundation
   case documentTextToolbox20Regular
   case documentTextToolbox24Filled
   case documentTextToolbox24Regular
+  case documentTheme16Filled
+  case documentTheme16Regular
+  case documentTheme20Filled
+  case documentTheme20Regular
+  case documentTheme24Filled
+  case documentTheme24Light
+  case documentTheme24Regular
   case documentToolbox20Filled
   case documentToolbox20Regular
   case documentToolbox24Filled
   case documentToolbox24Regular
   case documentTs16Filled
   case documentTs16Regular
+  case documentTs20Filled
+  case documentTs20Regular
+  case documentTs24Filled
+  case documentTs24Regular
   case documentVb16Filled
   case documentVb16Regular
   case documentWidth20Filled
@@ -7607,6 +7793,13 @@ import Foundation
   case doorArrowRight32Filled
   case doorArrowRight32Light
   case doorArrowRight32Regular
+  case doorSearch16Filled
+  case doorSearch16Regular
+  case doorSearch20Filled
+  case doorSearch20Regular
+  case doorSearch24Filled
+  case doorSearch24Light
+  case doorSearch24Regular
   case doorTag20Filled
   case doorTag20Regular
   case doorTag24Filled
@@ -7650,9 +7843,12 @@ import Foundation
   case drawImage20Regular
   case drawImage24Filled
   case drawImage24Regular
+  case drawShape16Filled
+  case drawShape16Regular
   case drawShape20Filled
   case drawShape20Regular
   case drawShape24Filled
+  case drawShape24Light
   case drawShape24Regular
   case drawText20Filled
   case drawText20Regular
@@ -8638,6 +8834,10 @@ import Foundation
   case folderGlobe16Regular
   case folderGlobe20Filled
   case folderGlobe20Regular
+  case folderGlobe24Filled
+  case folderGlobe24Regular
+  case folderGlobe28Filled
+  case folderGlobe28Regular
   case folderHint20Filled
   case folderHint20Regular
   case folderHolder20Filled
@@ -8687,6 +8887,13 @@ import Foundation
   case folderMultiple32Regular
   case folderMultiple48Filled
   case folderMultiple48Regular
+  case folderMultipleCheckmark16Filled
+  case folderMultipleCheckmark16Regular
+  case folderMultipleCheckmark20Filled
+  case folderMultipleCheckmark20Regular
+  case folderMultipleCheckmark24Filled
+  case folderMultipleCheckmark24Light
+  case folderMultipleCheckmark24Regular
   case folderOpen16Filled
   case folderOpen16Regular
   case folderOpen20Filled
@@ -8695,6 +8902,13 @@ import Foundation
   case folderOpen24Regular
   case folderOpen28Filled
   case folderOpen28Regular
+  case folderOpenArrowRight16Filled
+  case folderOpenArrowRight16Regular
+  case folderOpenArrowRight20Filled
+  case folderOpenArrowRight20Regular
+  case folderOpenArrowRight24Filled
+  case folderOpenArrowRight24Light
+  case folderOpenArrowRight24Regular
   case folderOpenDown16Filled
   case folderOpenDown16Regular
   case folderOpenDown20Filled
@@ -8703,6 +8917,10 @@ import Foundation
   case folderOpenDown24Regular
   case folderOpenDown28Filled
   case folderOpenDown28Regular
+  case folderOpenPeople16Filled
+  case folderOpenPeople16Regular
+  case folderOpenPeople20Filled
+  case folderOpenPeople20Regular
   case folderOpenVertical16Filled
   case folderOpenVertical16Regular
   case folderOpenVertical20Filled
@@ -8755,6 +8973,10 @@ import Foundation
   case folderSync20Regular
   case folderSync24Filled
   case folderSync24Regular
+  case folderWarning16Filled
+  case folderWarning16Regular
+  case folderWarning20Filled
+  case folderWarning20Regular
   case folderZip16Filled
   case folderZip16Regular
   case folderZip20Filled
@@ -9777,6 +9999,12 @@ import Foundation
   case homeCheckmark20Regular
   case homeCheckmark24Filled
   case homeCheckmark24Regular
+  case homeCheckmark28Filled
+  case homeCheckmark28Regular
+  case homeCheckmark32Filled
+  case homeCheckmark32Regular
+  case homeCheckmark48Filled
+  case homeCheckmark48Regular
   case homeDatabase20Filled
   case homeDatabase20Regular
   case homeDatabase24Filled
@@ -9944,6 +10172,13 @@ import Foundation
   case imageCopy28Filled
   case imageCopy28Regular
   case imageCopy32Light
+  case imageDesktop16Filled
+  case imageDesktop16Regular
+  case imageDesktop20Filled
+  case imageDesktop20Regular
+  case imageDesktop24Filled
+  case imageDesktop24Light
+  case imageDesktop24Regular
   case imageDismiss20Filled
   case imageDismiss20Regular
   case imageEdit16Filled
@@ -10812,10 +11047,22 @@ import Foundation
   case lineHorizontal416Regular
   case lineHorizontal420Filled
   case lineHorizontal420Regular
+  case lineHorizontal424Filled
+  case lineHorizontal424Regular
+  case lineHorizontal428Filled
+  case lineHorizontal428Regular
+  case lineHorizontal432Filled
+  case lineHorizontal432Light
+  case lineHorizontal432Regular
+  case lineHorizontal448Filled
+  case lineHorizontal448Regular
   case lineHorizontal4Search16Filled
   case lineHorizontal4Search16Regular
   case lineHorizontal4Search20Filled
   case lineHorizontal4Search20Regular
+  case lineHorizontal4Search32Filled
+  case lineHorizontal4Search32Light
+  case lineHorizontal4Search32Regular
   case lineHorizontal520Filled
   case lineHorizontal520Regular
   case lineHorizontal5Error20Filled
@@ -11331,6 +11578,7 @@ import Foundation
   case mailInbox20Filled
   case mailInbox20Regular
   case mailInbox24Filled
+  case mailInbox24Light
   case mailInbox24Regular
   case mailInbox28Filled
   case mailInbox28Regular
@@ -11429,6 +11677,11 @@ import Foundation
   case mailOpenPerson20Regular
   case mailOpenPerson24Filled
   case mailOpenPerson24Regular
+  case mailOpenPerson28Filled
+  case mailOpenPerson28Regular
+  case mailOpenPerson32Filled
+  case mailOpenPerson32Light
+  case mailOpenPerson32Regular
   case mailPause16Filled
   case mailPause16Regular
   case mailPause20Filled
@@ -11482,6 +11735,8 @@ import Foundation
   case mailSettings16Regular
   case mailSettings20Filled
   case mailSettings20Regular
+  case mailSettings24Filled
+  case mailSettings24Regular
   case mailSettings28Filled
   case mailSettings28Regular
   case mailSettings32Filled
@@ -12157,6 +12412,10 @@ import Foundation
   case noteEdit20Regular
   case noteEdit24Filled
   case noteEdit24Regular
+  case notePeople16Filled
+  case notePeople16Regular
+  case notePeople20Filled
+  case notePeople20Regular
   case notePin16Filled
   case notePin16Regular
   case notePin20Filled
@@ -12189,6 +12448,10 @@ import Foundation
   case notebookLightning20Regular
   case notebookLightning24Filled
   case notebookLightning24Regular
+  case notebookPeople16Filled
+  case notebookPeople16Regular
+  case notebookPeople20Filled
+  case notebookPeople20Regular
   case notebookQuestionMark20Color
   case notebookQuestionMark20Filled
   case notebookQuestionMark20Regular
@@ -12439,6 +12702,10 @@ import Foundation
   case open32Regular
   case open48Filled
   case open48Regular
+  case openDialog12Filled
+  case openDialog12Regular
+  case openDialog16Filled
+  case openDialog16Regular
   case openFolder16Filled
   case openFolder16Regular
   case openFolder20Filled
@@ -12801,6 +13068,12 @@ import Foundation
   case panelRightGallery28Regular
   case panelSeparateWindow20Filled
   case panelSeparateWindow20Regular
+  case panelSquareRightText16Filled
+  case panelSquareRightText16Regular
+  case panelSquareRightText20Filled
+  case panelSquareRightText20Regular
+  case panelSquareRightText24Filled
+  case panelSquareRightText24Regular
   case panelTopContract20Filled
   case panelTopContract20Regular
   case panelTopExpand20Filled
@@ -14874,6 +15147,20 @@ import Foundation
   case rectanglePortrait48Regular
   case rectanglePortraitLocationTarget20Filled
   case rectanglePortraitLocationTarget20Regular
+  case rectanglePortraitSlash16Filled
+  case rectanglePortraitSlash16Regular
+  case rectanglePortraitSlash20Filled
+  case rectanglePortraitSlash20Regular
+  case rectanglePortraitSlash24Filled
+  case rectanglePortraitSlash24Light
+  case rectanglePortraitSlash24Regular
+  case rectanglePortraitSlashMultiple16Filled
+  case rectanglePortraitSlashMultiple16Regular
+  case rectanglePortraitSlashMultiple20Filled
+  case rectanglePortraitSlashMultiple20Regular
+  case rectanglePortraitSlashMultiple24Filled
+  case rectanglePortraitSlashMultiple24Light
+  case rectanglePortraitSlashMultiple24Regular
   case recycle20Filled
   case recycle20Regular
   case recycle32Filled
@@ -15089,6 +15376,20 @@ import Foundation
   case rowChild28Regular
   case rowChild32Filled
   case rowChild32Regular
+  case rowThreeFocusBottomPerson16Filled
+  case rowThreeFocusBottomPerson16Regular
+  case rowThreeFocusBottomPerson20Filled
+  case rowThreeFocusBottomPerson20Regular
+  case rowThreeFocusBottomPerson24Filled
+  case rowThreeFocusBottomPerson24Light
+  case rowThreeFocusBottomPerson24Regular
+  case rowThreeFocusTopPerson16Filled
+  case rowThreeFocusTopPerson16Regular
+  case rowThreeFocusTopPerson20Filled
+  case rowThreeFocusTopPerson20Regular
+  case rowThreeFocusTopPerson24Filled
+  case rowThreeFocusTopPerson24Light
+  case rowThreeFocusTopPerson24Regular
   case rowTriple20Filled
   case rowTriple20Regular
   case rowTriple24Filled
@@ -15152,6 +15453,11 @@ import Foundation
   case saveEdit20Regular
   case saveEdit24Filled
   case saveEdit24Regular
+  case saveEdit28Filled
+  case saveEdit28Regular
+  case saveEdit32Filled
+  case saveEdit32Light
+  case saveEdit32Regular
   case saveImage20Filled
   case saveImage20Regular
   case saveMultiple16Filled
@@ -15394,6 +15700,12 @@ import Foundation
   case searchVisual24Color
   case searchVisual24Filled
   case searchVisual24Regular
+  case searchVisual28Filled
+  case searchVisual28Regular
+  case searchVisual32Filled
+  case searchVisual32Regular
+  case searchVisual48Filled
+  case searchVisual48Regular
   case seat16Filled
   case seat16Regular
   case seat20Filled
@@ -15613,6 +15925,15 @@ import Foundation
   case shapes32Regular
   case shapes48Filled
   case shapes48Regular
+  case shapesBrush16Filled
+  case shapesBrush16Regular
+  case shapesBrush20Filled
+  case shapesBrush20Regular
+  case shapesBrush24Filled
+  case shapesBrush24Light
+  case shapesBrush24Regular
+  case share12Filled
+  case share12Regular
   case share16Filled
   case share16Regular
   case share20Filled
@@ -15731,6 +16052,7 @@ import Foundation
   case shield28Regular
   case shield32Color
   case shield32Filled
+  case shield32Light
   case shield32Regular
   case shield48Color
   case shield48Filled
@@ -15849,6 +16171,8 @@ import Foundation
   case shieldSettings24Regular
   case shieldSettings28Filled
   case shieldSettings28Regular
+  case shieldTask12Filled
+  case shieldTask12Regular
   case shieldTask16Filled
   case shieldTask16Regular
   case shieldTask20Filled
@@ -16180,6 +16504,7 @@ import Foundation
   case slideSearch20Filled
   case slideSearch20Regular
   case slideSearch24Filled
+  case slideSearch24Light
   case slideSearch24Regular
   case slideSearch28Filled
   case slideSearch28Regular
@@ -16744,6 +17069,13 @@ import Foundation
   case squareTextArrowRepeatAll24Regular
   case squareTextArrowRepeatAll32Filled
   case squareTextArrowRepeatAll32Regular
+  case squareWidthHeight16Filled
+  case squareWidthHeight16Regular
+  case squareWidthHeight20Filled
+  case squareWidthHeight20Regular
+  case squareWidthHeight24Filled
+  case squareWidthHeight24Light
+  case squareWidthHeight24Regular
   case squaresNested20Filled
   case squaresNested20Regular
   case stack16Filled
@@ -17396,6 +17728,13 @@ import Foundation
   case tableCellsSplit32Light
   case tableChecker20Filled
   case tableChecker20Regular
+  case tableColumnAdd16Filled
+  case tableColumnAdd16Regular
+  case tableColumnAdd20Filled
+  case tableColumnAdd20Regular
+  case tableColumnAdd24Filled
+  case tableColumnAdd24Light
+  case tableColumnAdd24Regular
   case tableColumnTopBottom16Filled
   case tableColumnTopBottom16Regular
   case tableColumnTopBottom20Filled
@@ -17603,9 +17942,12 @@ import Foundation
   case tableMultiple32Regular
   case tableMultiple48Filled
   case tableMultiple48Regular
+  case tableOffset16Filled
+  case tableOffset16Regular
   case tableOffset20Filled
   case tableOffset20Regular
   case tableOffset24Filled
+  case tableOffset24Light
   case tableOffset24Regular
   case tableOffsetAdd20Filled
   case tableOffsetAdd20Regular
@@ -18081,9 +18423,12 @@ import Foundation
   case textAbcUnderlineDouble32Regular
   case textAdd20Filled
   case textAdd20Regular
+  case textAddSpaceAfter16Filled
+  case textAddSpaceAfter16Regular
   case textAddSpaceAfter20Filled
   case textAddSpaceAfter20Regular
   case textAddSpaceAfter24Filled
+  case textAddSpaceAfter24Light
   case textAddSpaceAfter24Regular
   case textAddSpaceBefore20Filled
   case textAddSpaceBefore20Regular
@@ -18480,6 +18825,13 @@ import Foundation
   case textDirectionVertical20Regular
   case textDirectionVertical24Filled
   case textDirectionVertical24Regular
+  case textDropCap16Filled
+  case textDropCap16Regular
+  case textDropCap20Filled
+  case textDropCap20Regular
+  case textDropCap24Filled
+  case textDropCap24Light
+  case textDropCap24Regular
   case textEditStyle16Color
   case textEditStyle16Filled
   case textEditStyle16Regular
@@ -18776,6 +19128,13 @@ import Foundation
   case textPercent48Regular
   case textPeriodAsterisk20Filled
   case textPeriodAsterisk20Regular
+  case textPlain16Filled
+  case textPlain16Regular
+  case textPlain20Filled
+  case textPlain20Regular
+  case textPlain24Filled
+  case textPlain24Light
+  case textPlain24Regular
   case textPositionBehind20Filled
   case textPositionBehind20Regular
   case textPositionBehind24Filled
@@ -18846,6 +19205,20 @@ import Foundation
   case textQuoteOpening28Regular
   case textQuoteOpening32Filled
   case textQuoteOpening32Regular
+  case textReplace16Filled
+  case textReplace16Regular
+  case textReplace20Filled
+  case textReplace20Regular
+  case textReplace24Filled
+  case textReplace24Light
+  case textReplace24Regular
+  case textRich16Filled
+  case textRich16Regular
+  case textRich20Filled
+  case textRich20Regular
+  case textRich24Filled
+  case textRich24Light
+  case textRich24Regular
   case textSortAscending16Filled
   case textSortAscending16Regular
   case textSortAscending20Filled
@@ -19053,12 +19426,28 @@ import Foundation
   case thinking20Regular
   case thinking24Filled
   case thinking24Regular
+  case threatActor16Filled
+  case threatActor16Regular
+  case threatActor20Filled
+  case threatActor20Regular
+  case threatActor24Filled
+  case threatActor24Regular
+  case threatActor28Filled
+  case threatActor28Regular
+  case thumbDislike12Filled
+  case thumbDislike12Regular
   case thumbDislike16Filled
   case thumbDislike16Regular
   case thumbDislike20Filled
   case thumbDislike20Regular
   case thumbDislike24Filled
   case thumbDislike24Regular
+  case thumbDislike28Filled
+  case thumbDislike28Regular
+  case thumbDislike48Filled
+  case thumbDislike48Regular
+  case thumbLike12Filled
+  case thumbLike12Regular
   case thumbLike16Filled
   case thumbLike16Regular
   case thumbLike20Filled
@@ -19642,6 +20031,10 @@ import Foundation
   case videoChat32Regular
   case videoChat48Filled
   case videoChat48Regular
+  case videoChevronDown20Filled
+  case videoChevronDown20Regular
+  case videoChevronDown24Filled
+  case videoChevronDown24Regular
   case videoClip16Filled
   case videoClip16Regular
   case videoClip20Filled
@@ -20097,6 +20490,8 @@ import Foundation
   case weatherMoonOff28Regular
   case weatherMoonOff48Filled
   case weatherMoonOff48Regular
+  case weatherPartlyCloudyDay12Filled
+  case weatherPartlyCloudyDay12Regular
   case weatherPartlyCloudyDay16Filled
   case weatherPartlyCloudyDay16Regular
   case weatherPartlyCloudyDay20Filled
@@ -20308,6 +20703,13 @@ import Foundation
   case windowArrowUp20Regular
   case windowArrowUp24Filled
   case windowArrowUp24Regular
+  case windowArrowUpRight16Filled
+  case windowArrowUpRight16Regular
+  case windowArrowUpRight20Filled
+  case windowArrowUpRight20Regular
+  case windowArrowUpRight24Filled
+  case windowArrowUpRight24Light
+  case windowArrowUpRight24Regular
   case windowBrush20Filled
   case windowBrush20Regular
   case windowBrush24Filled
@@ -20406,6 +20808,13 @@ import Foundation
   case windowNewRotate18048Regular
   case windowPlay20Filled
   case windowPlay20Regular
+  case windowRectanglePortrait16Filled
+  case windowRectanglePortrait16Regular
+  case windowRectanglePortrait20Filled
+  case windowRectanglePortrait20Regular
+  case windowRectanglePortrait24Filled
+  case windowRectanglePortrait24Light
+  case windowRectanglePortrait24Regular
   case windowSettings20Filled
   case windowSettings20Regular
   case windowShield16Filled
@@ -20477,6 +20886,8 @@ import Foundation
   case xboxConsole20Regular
   case xboxConsole24Filled
   case xboxConsole24Regular
+  case xboxController12Filled
+  case xboxController12Regular
   case xboxController16Filled
   case xboxController16Regular
   case xboxController20Filled
@@ -20780,6 +21191,13 @@ import Foundation
     case .alertOn20Regular: return "ic_fluent_alert_on_20_regular"
     case .alertOn24Filled: return "ic_fluent_alert_on_24_filled"
     case .alertOn24Regular: return "ic_fluent_alert_on_24_regular"
+    case .alertSettings16Filled: return "ic_fluent_alert_settings_16_filled"
+    case .alertSettings16Regular: return "ic_fluent_alert_settings_16_regular"
+    case .alertSettings20Filled: return "ic_fluent_alert_settings_20_filled"
+    case .alertSettings20Regular: return "ic_fluent_alert_settings_20_regular"
+    case .alertSettings24Filled: return "ic_fluent_alert_settings_24_filled"
+    case .alertSettings24Light: return "ic_fluent_alert_settings_24_light"
+    case .alertSettings24Regular: return "ic_fluent_alert_settings_24_regular"
     case .alertSnooze12Filled: return "ic_fluent_alert_snooze_12_filled"
     case .alertSnooze12Regular: return "ic_fluent_alert_snooze_12_regular"
     case .alertSnooze16Filled: return "ic_fluent_alert_snooze_16_filled"
@@ -20831,6 +21249,8 @@ import Foundation
     case .alignCenterVertical28Regular: return "ic_fluent_align_center_vertical_28_regular"
     case .alignCenterVertical32Filled: return "ic_fluent_align_center_vertical_32_filled"
     case .alignCenterVertical32Regular: return "ic_fluent_align_center_vertical_32_regular"
+    default: break }
+    switch self {
     case .alignCenterVertical48Filled: return "ic_fluent_align_center_vertical_48_filled"
     case .alignCenterVertical48Regular: return "ic_fluent_align_center_vertical_48_regular"
     case .alignDistributeBottom16Filled: return "ic_fluent_align_distribute_bottom_16_filled"
@@ -20838,8 +21258,6 @@ import Foundation
     case .alignDistributeLeft16Filled: return "ic_fluent_align_distribute_left_16_filled"
     case .alignDistributeLeft16Regular: return "ic_fluent_align_distribute_left_16_regular"
     case .alignDistributeRight16Filled: return "ic_fluent_align_distribute_right_16_filled"
-    default: break }
-    switch self {
     case .alignDistributeRight16Regular: return "ic_fluent_align_distribute_right_16_regular"
     case .alignDistributeTop16Filled: return "ic_fluent_align_distribute_top_16_filled"
     case .alignDistributeTop16Regular: return "ic_fluent_align_distribute_top_16_regular"
@@ -20933,6 +21351,8 @@ import Foundation
     case .animalDog24Regular: return "ic_fluent_animal_dog_24_regular"
     case .animalPawPrint16Color: return "ic_fluent_animal_paw_print_16_color"
     case .animalPawPrint16Filled: return "ic_fluent_animal_paw_print_16_filled"
+    default: break }
+    switch self {
     case .animalPawPrint16Regular: return "ic_fluent_animal_paw_print_16_regular"
     case .animalPawPrint20Color: return "ic_fluent_animal_paw_print_20_color"
     case .animalPawPrint20Filled: return "ic_fluent_animal_paw_print_20_filled"
@@ -20940,8 +21360,6 @@ import Foundation
     case .animalPawPrint24Color: return "ic_fluent_animal_paw_print_24_color"
     case .animalPawPrint24Filled: return "ic_fluent_animal_paw_print_24_filled"
     case .animalPawPrint24Regular: return "ic_fluent_animal_paw_print_24_regular"
-    default: break }
-    switch self {
     case .animalPawPrint28Color: return "ic_fluent_animal_paw_print_28_color"
     case .animalPawPrint28Filled: return "ic_fluent_animal_paw_print_28_filled"
     case .animalPawPrint28Regular: return "ic_fluent_animal_paw_print_28_regular"
@@ -20986,6 +21404,8 @@ import Foundation
     case .appFolder32Regular: return "ic_fluent_app_folder_32_regular"
     case .appFolder48Filled: return "ic_fluent_app_folder_48_filled"
     case .appFolder48Regular: return "ic_fluent_app_folder_48_regular"
+    case .appFolderHint20Filled: return "ic_fluent_app_folder_hint_20_filled"
+    case .appFolderHint20Regular: return "ic_fluent_app_folder_hint_20_regular"
     case .appGeneric20Filled: return "ic_fluent_app_generic_20_filled"
     case .appGeneric20Regular: return "ic_fluent_app_generic_20_regular"
     case .appGeneric24Filled: return "ic_fluent_app_generic_24_filled"
@@ -21033,6 +21453,8 @@ import Foundation
     case .apps24Regular: return "ic_fluent_apps_24_regular"
     case .apps28Color: return "ic_fluent_apps_28_color"
     case .apps28Filled: return "ic_fluent_apps_28_filled"
+    default: break }
+    switch self {
     case .apps28Regular: return "ic_fluent_apps_28_regular"
     case .apps32Color: return "ic_fluent_apps_32_color"
     case .apps32Filled: return "ic_fluent_apps_32_filled"
@@ -21042,8 +21464,6 @@ import Foundation
     case .apps48Regular: return "ic_fluent_apps_48_regular"
     case .appsAddIn16Filled: return "ic_fluent_apps_add_in_16_filled"
     case .appsAddIn16Regular: return "ic_fluent_apps_add_in_16_regular"
-    default: break }
-    switch self {
     case .appsAddIn20Filled: return "ic_fluent_apps_add_in_20_filled"
     case .appsAddIn20Regular: return "ic_fluent_apps_add_in_20_regular"
     case .appsAddIn24Filled: return "ic_fluent_apps_add_in_24_filled"
@@ -21135,6 +21555,8 @@ import Foundation
     case .archiveMultiple16Regular: return "ic_fluent_archive_multiple_16_regular"
     case .archiveMultiple20Filled: return "ic_fluent_archive_multiple_20_filled"
     case .archiveMultiple20Regular: return "ic_fluent_archive_multiple_20_regular"
+    default: break }
+    switch self {
     case .archiveMultiple24Filled: return "ic_fluent_archive_multiple_24_filled"
     case .archiveMultiple24Regular: return "ic_fluent_archive_multiple_24_regular"
     case .archiveSettings16Filled: return "ic_fluent_archive_settings_16_filled"
@@ -21144,8 +21566,6 @@ import Foundation
     case .archiveSettings24Filled: return "ic_fluent_archive_settings_24_filled"
     case .archiveSettings24Regular: return "ic_fluent_archive_settings_24_regular"
     case .archiveSettings28Filled: return "ic_fluent_archive_settings_28_filled"
-    default: break }
-    switch self {
     case .archiveSettings28Regular: return "ic_fluent_archive_settings_28_regular"
     case .archiveSettings32Filled: return "ic_fluent_archive_settings_32_filled"
     case .archiveSettings32Light: return "ic_fluent_archive_settings_32_light"
@@ -21196,6 +21616,9 @@ import Foundation
     case .arrowBidirectionalLeftRight24Regular: return "ic_fluent_arrow_bidirectional_left_right_24_regular"
     case .arrowBidirectionalLeftRight28Filled: return "ic_fluent_arrow_bidirectional_left_right_28_filled"
     case .arrowBidirectionalLeftRight28Regular: return "ic_fluent_arrow_bidirectional_left_right_28_regular"
+    case .arrowBidirectionalLeftRight32Filled: return "ic_fluent_arrow_bidirectional_left_right_32_filled"
+    case .arrowBidirectionalLeftRight32Light: return "ic_fluent_arrow_bidirectional_left_right_32_light"
+    case .arrowBidirectionalLeftRight32Regular: return "ic_fluent_arrow_bidirectional_left_right_32_regular"
     case .arrowBidirectionalUpDown12Filled: return "ic_fluent_arrow_bidirectional_up_down_12_filled"
     case .arrowBidirectionalUpDown12Regular: return "ic_fluent_arrow_bidirectional_up_down_12_regular"
     case .arrowBidirectionalUpDown16Filled: return "ic_fluent_arrow_bidirectional_up_down_16_filled"
@@ -21204,6 +21627,11 @@ import Foundation
     case .arrowBidirectionalUpDown20Regular: return "ic_fluent_arrow_bidirectional_up_down_20_regular"
     case .arrowBidirectionalUpDown24Filled: return "ic_fluent_arrow_bidirectional_up_down_24_filled"
     case .arrowBidirectionalUpDown24Regular: return "ic_fluent_arrow_bidirectional_up_down_24_regular"
+    case .arrowBidirectionalUpDown28Filled: return "ic_fluent_arrow_bidirectional_up_down_28_filled"
+    case .arrowBidirectionalUpDown28Regular: return "ic_fluent_arrow_bidirectional_up_down_28_regular"
+    case .arrowBidirectionalUpDown32Filled: return "ic_fluent_arrow_bidirectional_up_down_32_filled"
+    case .arrowBidirectionalUpDown32Light: return "ic_fluent_arrow_bidirectional_up_down_32_light"
+    case .arrowBidirectionalUpDown32Regular: return "ic_fluent_arrow_bidirectional_up_down_32_regular"
     case .arrowBounce12Filled: return "ic_fluent_arrow_bounce_12_filled"
     case .arrowBounce12Regular: return "ic_fluent_arrow_bounce_12_regular"
     case .arrowBounce16Filled: return "ic_fluent_arrow_bounce_16_filled"
@@ -21229,6 +21657,8 @@ import Foundation
     case .arrowCircleDown32Filled: return "ic_fluent_arrow_circle_down_32_filled"
     case .arrowCircleDown32Regular: return "ic_fluent_arrow_circle_down_32_regular"
     case .arrowCircleDown48Filled: return "ic_fluent_arrow_circle_down_48_filled"
+    default: break }
+    switch self {
     case .arrowCircleDown48Regular: return "ic_fluent_arrow_circle_down_48_regular"
     case .arrowCircleDownDouble20Filled: return "ic_fluent_arrow_circle_down_double_20_filled"
     case .arrowCircleDownDouble20Regular: return "ic_fluent_arrow_circle_down_double_20_regular"
@@ -21246,8 +21676,6 @@ import Foundation
     case .arrowCircleDownSplit20Regular: return "ic_fluent_arrow_circle_down_split_20_regular"
     case .arrowCircleDownSplit24Filled: return "ic_fluent_arrow_circle_down_split_24_filled"
     case .arrowCircleDownSplit24Regular: return "ic_fluent_arrow_circle_down_split_24_regular"
-    default: break }
-    switch self {
     case .arrowCircleDownUp20Filled: return "ic_fluent_arrow_circle_down_up_20_filled"
     case .arrowCircleDownUp20Regular: return "ic_fluent_arrow_circle_down_up_20_regular"
     case .arrowCircleLeft12Filled: return "ic_fluent_arrow_circle_left_12_filled"
@@ -21331,6 +21759,8 @@ import Foundation
     case .arrowClockwiseDashes20Color: return "ic_fluent_arrow_clockwise_dashes_20_color"
     case .arrowClockwiseDashes20Filled: return "ic_fluent_arrow_clockwise_dashes_20_filled"
     case .arrowClockwiseDashes20Regular: return "ic_fluent_arrow_clockwise_dashes_20_regular"
+    default: break }
+    switch self {
     case .arrowClockwiseDashes24Color: return "ic_fluent_arrow_clockwise_dashes_24_color"
     case .arrowClockwiseDashes24Filled: return "ic_fluent_arrow_clockwise_dashes_24_filled"
     case .arrowClockwiseDashes24Regular: return "ic_fluent_arrow_clockwise_dashes_24_regular"
@@ -21348,8 +21778,6 @@ import Foundation
     case .arrowClockwiseDashesSettings20Filled: return "ic_fluent_arrow_clockwise_dashes_settings_20_filled"
     case .arrowClockwiseDashesSettings20Regular: return "ic_fluent_arrow_clockwise_dashes_settings_20_regular"
     case .arrowClockwiseDashesSettings24Color: return "ic_fluent_arrow_clockwise_dashes_settings_24_color"
-    default: break }
-    switch self {
     case .arrowClockwiseDashesSettings24Filled: return "ic_fluent_arrow_clockwise_dashes_settings_24_filled"
     case .arrowClockwiseDashesSettings24Regular: return "ic_fluent_arrow_clockwise_dashes_settings_24_regular"
     case .arrowClockwiseDashesSettings28Color: return "ic_fluent_arrow_clockwise_dashes_settings_28_color"
@@ -21433,6 +21861,8 @@ import Foundation
     case .arrowDownLeft12Filled: return "ic_fluent_arrow_down_left_12_filled"
     case .arrowDownLeft12Regular: return "ic_fluent_arrow_down_left_12_regular"
     case .arrowDownLeft16Filled: return "ic_fluent_arrow_down_left_16_filled"
+    default: break }
+    switch self {
     case .arrowDownLeft16Regular: return "ic_fluent_arrow_down_left_16_regular"
     case .arrowDownLeft20Filled: return "ic_fluent_arrow_down_left_20_filled"
     case .arrowDownLeft20Regular: return "ic_fluent_arrow_down_left_20_regular"
@@ -21450,8 +21880,6 @@ import Foundation
     case .arrowDownRight20Regular: return "ic_fluent_arrow_down_right_20_regular"
     case .arrowDownRight24Filled: return "ic_fluent_arrow_down_right_24_filled"
     case .arrowDownRight24Regular: return "ic_fluent_arrow_down_right_24_regular"
-    default: break }
-    switch self {
     case .arrowDownRight32Filled: return "ic_fluent_arrow_down_right_32_filled"
     case .arrowDownRight32Regular: return "ic_fluent_arrow_down_right_32_regular"
     case .arrowDownRight48Filled: return "ic_fluent_arrow_down_right_48_filled"
@@ -21535,6 +21963,8 @@ import Foundation
     case .arrowExportUp20Regular: return "ic_fluent_arrow_export_up_20_regular"
     case .arrowExportUp24Filled: return "ic_fluent_arrow_export_up_24_filled"
     case .arrowExportUp24Regular: return "ic_fluent_arrow_export_up_24_regular"
+    default: break }
+    switch self {
     case .arrowExportUp28Filled: return "ic_fluent_arrow_export_up_28_filled"
     case .arrowExportUp28Regular: return "ic_fluent_arrow_export_up_28_regular"
     case .arrowExportUp32Filled: return "ic_fluent_arrow_export_up_32_filled"
@@ -21552,8 +21982,6 @@ import Foundation
     case .arrowFitIn20Regular: return "ic_fluent_arrow_fit_in_20_regular"
     case .arrowFitIn24Filled: return "ic_fluent_arrow_fit_in_24_filled"
     case .arrowFitIn24Regular: return "ic_fluent_arrow_fit_in_24_regular"
-    default: break }
-    switch self {
     case .arrowFlowDiagonalUpRight12Filled: return "ic_fluent_arrow_flow_diagonal_up_right_12_filled"
     case .arrowFlowDiagonalUpRight12Regular: return "ic_fluent_arrow_flow_diagonal_up_right_12_regular"
     case .arrowFlowDiagonalUpRight16Filled: return "ic_fluent_arrow_flow_diagonal_up_right_16_filled"
@@ -21637,6 +22065,8 @@ import Foundation
     case .arrowHookDownRight32Regular: return "ic_fluent_arrow_hook_down_right_32_regular"
     case .arrowHookUpLeft16Filled: return "ic_fluent_arrow_hook_up_left_16_filled"
     case .arrowHookUpLeft16Regular: return "ic_fluent_arrow_hook_up_left_16_regular"
+    default: break }
+    switch self {
     case .arrowHookUpLeft20Filled: return "ic_fluent_arrow_hook_up_left_20_filled"
     case .arrowHookUpLeft20Regular: return "ic_fluent_arrow_hook_up_left_20_regular"
     case .arrowHookUpLeft24Filled: return "ic_fluent_arrow_hook_up_left_24_filled"
@@ -21654,8 +22084,6 @@ import Foundation
     case .arrowHookUpRight24Regular: return "ic_fluent_arrow_hook_up_right_24_regular"
     case .arrowHookUpRight28Filled: return "ic_fluent_arrow_hook_up_right_28_filled"
     case .arrowHookUpRight28Regular: return "ic_fluent_arrow_hook_up_right_28_regular"
-    default: break }
-    switch self {
     case .arrowHookUpRight32Filled: return "ic_fluent_arrow_hook_up_right_32_filled"
     case .arrowHookUpRight32Light: return "ic_fluent_arrow_hook_up_right_32_light"
     case .arrowHookUpRight32Regular: return "ic_fluent_arrow_hook_up_right_32_regular"
@@ -21739,6 +22167,8 @@ import Foundation
     case .arrowMoveInward20Filled: return "ic_fluent_arrow_move_inward_20_filled"
     case .arrowMoveInward20Regular: return "ic_fluent_arrow_move_inward_20_regular"
     case .arrowNext12Filled: return "ic_fluent_arrow_next_12_filled"
+    default: break }
+    switch self {
     case .arrowNext12Regular: return "ic_fluent_arrow_next_12_regular"
     case .arrowNext16Filled: return "ic_fluent_arrow_next_16_filled"
     case .arrowNext16Regular: return "ic_fluent_arrow_next_16_regular"
@@ -21756,8 +22186,6 @@ import Foundation
     case .arrowOutlineDownLeft28Regular: return "ic_fluent_arrow_outline_down_left_28_regular"
     case .arrowOutlineDownLeft32Filled: return "ic_fluent_arrow_outline_down_left_32_filled"
     case .arrowOutlineDownLeft32Regular: return "ic_fluent_arrow_outline_down_left_32_regular"
-    default: break }
-    switch self {
     case .arrowOutlineDownLeft48Filled: return "ic_fluent_arrow_outline_down_left_48_filled"
     case .arrowOutlineDownLeft48Regular: return "ic_fluent_arrow_outline_down_left_48_regular"
     case .arrowOutlineUpRight20Filled: return "ic_fluent_arrow_outline_up_right_20_filled"
@@ -21809,6 +22237,9 @@ import Foundation
     case .arrowRepeatAll24Regular: return "ic_fluent_arrow_repeat_all_24_regular"
     case .arrowRepeatAll28Filled: return "ic_fluent_arrow_repeat_all_28_filled"
     case .arrowRepeatAll28Regular: return "ic_fluent_arrow_repeat_all_28_regular"
+    case .arrowRepeatAll32Filled: return "ic_fluent_arrow_repeat_all_32_filled"
+    case .arrowRepeatAll32Light: return "ic_fluent_arrow_repeat_all_32_light"
+    case .arrowRepeatAll32Regular: return "ic_fluent_arrow_repeat_all_32_regular"
     case .arrowRepeatAll48Filled: return "ic_fluent_arrow_repeat_all_48_filled"
     case .arrowRepeatAll48Regular: return "ic_fluent_arrow_repeat_all_48_regular"
     case .arrowRepeatAllOff16Filled: return "ic_fluent_arrow_repeat_all_off_16_filled"
@@ -21838,6 +22269,8 @@ import Foundation
     case .arrowReplyAll24Regular: return "ic_fluent_arrow_reply_all_24_regular"
     case .arrowReplyAll28Filled: return "ic_fluent_arrow_reply_all_28_filled"
     case .arrowReplyAll28Regular: return "ic_fluent_arrow_reply_all_28_regular"
+    default: break }
+    switch self {
     case .arrowReplyAll32Filled: return "ic_fluent_arrow_reply_all_32_filled"
     case .arrowReplyAll32Light: return "ic_fluent_arrow_reply_all_32_light"
     case .arrowReplyAll32Regular: return "ic_fluent_arrow_reply_all_32_regular"
@@ -21858,8 +22291,6 @@ import Foundation
     case .arrowReset48Filled: return "ic_fluent_arrow_reset_48_filled"
     case .arrowReset48Regular: return "ic_fluent_arrow_reset_48_regular"
     case .arrowRight12Filled: return "ic_fluent_arrow_right_12_filled"
-    default: break }
-    switch self {
     case .arrowRight12Regular: return "ic_fluent_arrow_right_12_regular"
     case .arrowRight16Filled: return "ic_fluent_arrow_right_16_filled"
     case .arrowRight16Regular: return "ic_fluent_arrow_right_16_regular"
@@ -21940,6 +22371,8 @@ import Foundation
     case .arrowSortDown16Filled: return "ic_fluent_arrow_sort_down_16_filled"
     case .arrowSortDown16Regular: return "ic_fluent_arrow_sort_down_16_regular"
     case .arrowSortDown20Filled: return "ic_fluent_arrow_sort_down_20_filled"
+    default: break }
+    switch self {
     case .arrowSortDown20Regular: return "ic_fluent_arrow_sort_down_20_regular"
     case .arrowSortDown24Filled: return "ic_fluent_arrow_sort_down_24_filled"
     case .arrowSortDown24Regular: return "ic_fluent_arrow_sort_down_24_regular"
@@ -21948,6 +22381,7 @@ import Foundation
     case .arrowSortDownLines20Filled: return "ic_fluent_arrow_sort_down_lines_20_filled"
     case .arrowSortDownLines20Regular: return "ic_fluent_arrow_sort_down_lines_20_regular"
     case .arrowSortDownLines24Filled: return "ic_fluent_arrow_sort_down_lines_24_filled"
+    case .arrowSortDownLines24Light: return "ic_fluent_arrow_sort_down_lines_24_light"
     case .arrowSortDownLines24Regular: return "ic_fluent_arrow_sort_down_lines_24_regular"
     case .arrowSortUp16Filled: return "ic_fluent_arrow_sort_up_16_filled"
     case .arrowSortUp16Regular: return "ic_fluent_arrow_sort_up_16_regular"
@@ -21960,8 +22394,6 @@ import Foundation
     case .arrowSortUpLines20Filled: return "ic_fluent_arrow_sort_up_lines_20_filled"
     case .arrowSortUpLines20Regular: return "ic_fluent_arrow_sort_up_lines_20_regular"
     case .arrowSortUpLines24Filled: return "ic_fluent_arrow_sort_up_lines_24_filled"
-    default: break }
-    switch self {
     case .arrowSortUpLines24Regular: return "ic_fluent_arrow_sort_up_lines_24_regular"
     case .arrowSplit16Filled: return "ic_fluent_arrow_split_16_filled"
     case .arrowSplit16Regular: return "ic_fluent_arrow_split_16_regular"
@@ -22041,6 +22473,8 @@ import Foundation
     case .arrowStepOut20Regular: return "ic_fluent_arrow_step_out_20_regular"
     case .arrowStepOut24Filled: return "ic_fluent_arrow_step_out_24_filled"
     case .arrowStepOut24Regular: return "ic_fluent_arrow_step_out_24_regular"
+    default: break }
+    switch self {
     case .arrowStepOut28Filled: return "ic_fluent_arrow_step_out_28_filled"
     case .arrowStepOut28Regular: return "ic_fluent_arrow_step_out_28_regular"
     case .arrowStepOver16Filled: return "ic_fluent_arrow_step_over_16_filled"
@@ -22062,8 +22496,6 @@ import Foundation
     case .arrowSync16Regular: return "ic_fluent_arrow_sync_16_regular"
     case .arrowSync20Color: return "ic_fluent_arrow_sync_20_color"
     case .arrowSync20Filled: return "ic_fluent_arrow_sync_20_filled"
-    default: break }
-    switch self {
     case .arrowSync20Regular: return "ic_fluent_arrow_sync_20_regular"
     case .arrowSync24Color: return "ic_fluent_arrow_sync_24_color"
     case .arrowSync24Filled: return "ic_fluent_arrow_sync_24_filled"
@@ -22090,6 +22522,13 @@ import Foundation
     case .arrowSyncDismiss20Regular: return "ic_fluent_arrow_sync_dismiss_20_regular"
     case .arrowSyncDismiss24Filled: return "ic_fluent_arrow_sync_dismiss_24_filled"
     case .arrowSyncDismiss24Regular: return "ic_fluent_arrow_sync_dismiss_24_regular"
+    case .arrowSyncHorizontalDismiss16Filled: return "ic_fluent_arrow_sync_horizontal_dismiss_16_filled"
+    case .arrowSyncHorizontalDismiss16Regular: return "ic_fluent_arrow_sync_horizontal_dismiss_16_regular"
+    case .arrowSyncHorizontalDismiss20Filled: return "ic_fluent_arrow_sync_horizontal_dismiss_20_filled"
+    case .arrowSyncHorizontalDismiss20Regular: return "ic_fluent_arrow_sync_horizontal_dismiss_20_regular"
+    case .arrowSyncHorizontalDismiss24Filled: return "ic_fluent_arrow_sync_horizontal_dismiss_24_filled"
+    case .arrowSyncHorizontalDismiss24Light: return "ic_fluent_arrow_sync_horizontal_dismiss_24_light"
+    case .arrowSyncHorizontalDismiss24Regular: return "ic_fluent_arrow_sync_horizontal_dismiss_24_regular"
     case .arrowSyncOff12Filled: return "ic_fluent_arrow_sync_off_12_filled"
     case .arrowSyncOff12Regular: return "ic_fluent_arrow_sync_off_12_regular"
     case .arrowSyncOff16Filled: return "ic_fluent_arrow_sync_off_16_filled"
@@ -22114,6 +22553,10 @@ import Foundation
     case .arrowTrendingDown20Regular: return "ic_fluent_arrow_trending_down_20_regular"
     case .arrowTrendingDown24Filled: return "ic_fluent_arrow_trending_down_24_filled"
     case .arrowTrendingDown24Regular: return "ic_fluent_arrow_trending_down_24_regular"
+    case .arrowTrendingLines12Filled: return "ic_fluent_arrow_trending_lines_12_filled"
+    case .arrowTrendingLines12Regular: return "ic_fluent_arrow_trending_lines_12_regular"
+    case .arrowTrendingLines16Filled: return "ic_fluent_arrow_trending_lines_16_filled"
+    case .arrowTrendingLines16Regular: return "ic_fluent_arrow_trending_lines_16_regular"
     case .arrowTrendingLines20Color: return "ic_fluent_arrow_trending_lines_20_color"
     case .arrowTrendingLines20Filled: return "ic_fluent_arrow_trending_lines_20_filled"
     case .arrowTrendingLines20Regular: return "ic_fluent_arrow_trending_lines_20_regular"
@@ -22132,6 +22575,8 @@ import Foundation
     case .arrowTrendingSettings24Regular: return "ic_fluent_arrow_trending_settings_24_regular"
     case .arrowTrendingSparkle20Filled: return "ic_fluent_arrow_trending_sparkle_20_filled"
     case .arrowTrendingSparkle20Regular: return "ic_fluent_arrow_trending_sparkle_20_regular"
+    default: break }
+    switch self {
     case .arrowTrendingSparkle24Filled: return "ic_fluent_arrow_trending_sparkle_24_filled"
     case .arrowTrendingSparkle24Regular: return "ic_fluent_arrow_trending_sparkle_24_regular"
     case .arrowTrendingText20Filled: return "ic_fluent_arrow_trending_text_20_filled"
@@ -22164,8 +22609,6 @@ import Foundation
     case .arrowTurnLeftDown48Regular: return "ic_fluent_arrow_turn_left_down_48_regular"
     case .arrowTurnLeftRight20Filled: return "ic_fluent_arrow_turn_left_right_20_filled"
     case .arrowTurnLeftRight20Regular: return "ic_fluent_arrow_turn_left_right_20_regular"
-    default: break }
-    switch self {
     case .arrowTurnLeftRight48Filled: return "ic_fluent_arrow_turn_left_right_48_filled"
     case .arrowTurnLeftRight48Regular: return "ic_fluent_arrow_turn_left_right_48_regular"
     case .arrowTurnLeftUp20Filled: return "ic_fluent_arrow_turn_left_up_20_filled"
@@ -22234,6 +22677,8 @@ import Foundation
     case .arrowUpExclamation24Filled: return "ic_fluent_arrow_up_exclamation_24_filled"
     case .arrowUpExclamation24Regular: return "ic_fluent_arrow_up_exclamation_24_regular"
     case .arrowUpLeft16Filled: return "ic_fluent_arrow_up_left_16_filled"
+    default: break }
+    switch self {
     case .arrowUpLeft16Regular: return "ic_fluent_arrow_up_left_16_regular"
     case .arrowUpLeft20Filled: return "ic_fluent_arrow_up_left_20_filled"
     case .arrowUpLeft20Regular: return "ic_fluent_arrow_up_left_20_regular"
@@ -22266,8 +22711,6 @@ import Foundation
     case .arrowUpRightDashes28Filled: return "ic_fluent_arrow_up_right_dashes_28_filled"
     case .arrowUpRightDashes28Regular: return "ic_fluent_arrow_up_right_dashes_28_regular"
     case .arrowUpRightDashes32Filled: return "ic_fluent_arrow_up_right_dashes_32_filled"
-    default: break }
-    switch self {
     case .arrowUpRightDashes32Regular: return "ic_fluent_arrow_up_right_dashes_32_regular"
     case .arrowUpRightDashes48Filled: return "ic_fluent_arrow_up_right_dashes_48_filled"
     case .arrowUpRightDashes48Regular: return "ic_fluent_arrow_up_right_dashes_48_regular"
@@ -22336,6 +22779,8 @@ import Foundation
     case .autoFitWidth32Filled: return "ic_fluent_auto_fit_width_32_filled"
     case .autoFitWidth32Light: return "ic_fluent_auto_fit_width_32_light"
     case .autoFitWidth32Regular: return "ic_fluent_auto_fit_width_32_regular"
+    default: break }
+    switch self {
     case .autocorrect20Filled: return "ic_fluent_autocorrect_20_filled"
     case .autocorrect20Regular: return "ic_fluent_autocorrect_20_regular"
     case .autocorrect24Filled: return "ic_fluent_autocorrect_24_filled"
@@ -22353,6 +22798,18 @@ import Foundation
     case .autopilot28Regular: return "ic_fluent_autopilot_28_regular"
     case .autopilot32Filled: return "ic_fluent_autopilot_32_filled"
     case .autopilot32Regular: return "ic_fluent_autopilot_32_regular"
+    case .autopilotFace16Filled: return "ic_fluent_autopilot_face_16_filled"
+    case .autopilotFace16Regular: return "ic_fluent_autopilot_face_16_regular"
+    case .autopilotFace20Filled: return "ic_fluent_autopilot_face_20_filled"
+    case .autopilotFace20Regular: return "ic_fluent_autopilot_face_20_regular"
+    case .autopilotFace24Filled: return "ic_fluent_autopilot_face_24_filled"
+    case .autopilotFace24Regular: return "ic_fluent_autopilot_face_24_regular"
+    case .autopilotFace28Filled: return "ic_fluent_autopilot_face_28_filled"
+    case .autopilotFace28Regular: return "ic_fluent_autopilot_face_28_regular"
+    case .autopilotFace32Filled: return "ic_fluent_autopilot_face_32_filled"
+    case .autopilotFace32Regular: return "ic_fluent_autopilot_face_32_regular"
+    case .autopilotFace48Filled: return "ic_fluent_autopilot_face_48_filled"
+    case .autopilotFace48Regular: return "ic_fluent_autopilot_face_48_regular"
     case .autosum16Filled: return "ic_fluent_autosum_16_filled"
     case .autosum16Regular: return "ic_fluent_autosum_16_regular"
     case .autosum20Filled: return "ic_fluent_autosum_20_filled"
@@ -22368,8 +22825,6 @@ import Foundation
     case .backpack24Filled: return "ic_fluent_backpack_24_filled"
     case .backpack24Regular: return "ic_fluent_backpack_24_regular"
     case .backpack28Filled: return "ic_fluent_backpack_28_filled"
-    default: break }
-    switch self {
     case .backpack28Regular: return "ic_fluent_backpack_28_regular"
     case .backpack32Filled: return "ic_fluent_backpack_32_filled"
     case .backpack32Regular: return "ic_fluent_backpack_32_regular"
@@ -22426,6 +22881,8 @@ import Foundation
     case .barcodeScannerAdd28Filled: return "ic_fluent_barcode_scanner_add_28_filled"
     case .barcodeScannerAdd28Regular: return "ic_fluent_barcode_scanner_add_28_regular"
     case .barcodeScannerAdd32Filled: return "ic_fluent_barcode_scanner_add_32_filled"
+    default: break }
+    switch self {
     case .barcodeScannerAdd32Regular: return "ic_fluent_barcode_scanner_add_32_regular"
     case .barcodeScannerAdd48Filled: return "ic_fluent_barcode_scanner_add_48_filled"
     case .barcodeScannerAdd48Regular: return "ic_fluent_barcode_scanner_add_48_regular"
@@ -22470,8 +22927,6 @@ import Foundation
     case .battery220Filled: return "ic_fluent_battery_2_20_filled"
     case .battery220Regular: return "ic_fluent_battery_2_20_regular"
     case .battery224Filled: return "ic_fluent_battery_2_24_filled"
-    default: break }
-    switch self {
     case .battery224Regular: return "ic_fluent_battery_2_24_regular"
     case .battery228Filled: return "ic_fluent_battery_2_28_filled"
     case .battery228Regular: return "ic_fluent_battery_2_28_regular"
@@ -22528,6 +22983,8 @@ import Foundation
     case .battery920Filled: return "ic_fluent_battery_9_20_filled"
     case .battery920Regular: return "ic_fluent_battery_9_20_regular"
     case .battery924Filled: return "ic_fluent_battery_9_24_filled"
+    default: break }
+    switch self {
     case .battery924Regular: return "ic_fluent_battery_9_24_regular"
     case .battery928Filled: return "ic_fluent_battery_9_28_filled"
     case .battery928Regular: return "ic_fluent_battery_9_28_regular"
@@ -22572,8 +23029,6 @@ import Foundation
     case .batterySaver24Filled: return "ic_fluent_battery_saver_24_filled"
     case .batterySaver24Regular: return "ic_fluent_battery_saver_24_regular"
     case .batteryWarning20Filled: return "ic_fluent_battery_warning_20_filled"
-    default: break }
-    switch self {
     case .batteryWarning20Regular: return "ic_fluent_battery_warning_20_regular"
     case .batteryWarning24Filled: return "ic_fluent_battery_warning_24_filled"
     case .batteryWarning24Regular: return "ic_fluent_battery_warning_24_regular"
@@ -22630,6 +23085,8 @@ import Foundation
     case .bed20Filled: return "ic_fluent_bed_20_filled"
     case .bed20Regular: return "ic_fluent_bed_20_regular"
     case .bed24Filled: return "ic_fluent_bed_24_filled"
+    default: break }
+    switch self {
     case .bed24Regular: return "ic_fluent_bed_24_regular"
     case .bench20Filled: return "ic_fluent_bench_20_filled"
     case .bench20Regular: return "ic_fluent_bench_20_regular"
@@ -22674,8 +23131,6 @@ import Foundation
     case .bluetooth48Filled: return "ic_fluent_bluetooth_48_filled"
     case .bluetooth48Regular: return "ic_fluent_bluetooth_48_regular"
     case .bluetoothConnected20Filled: return "ic_fluent_bluetooth_connected_20_filled"
-    default: break }
-    switch self {
     case .bluetoothConnected20Regular: return "ic_fluent_bluetooth_connected_20_regular"
     case .bluetoothConnected24Filled: return "ic_fluent_bluetooth_connected_24_filled"
     case .bluetoothConnected24Regular: return "ic_fluent_bluetooth_connected_24_regular"
@@ -22732,6 +23187,8 @@ import Foundation
     case .book16Color: return "ic_fluent_book_16_color"
     case .book16Filled: return "ic_fluent_book_16_filled"
     case .book16Regular: return "ic_fluent_book_16_regular"
+    default: break }
+    switch self {
     case .book20Color: return "ic_fluent_book_20_color"
     case .book20Filled: return "ic_fluent_book_20_filled"
     case .book20Regular: return "ic_fluent_book_20_regular"
@@ -22776,8 +23233,6 @@ import Foundation
     case .bookContacts20Filled: return "ic_fluent_book_contacts_20_filled"
     case .bookContacts20Regular: return "ic_fluent_book_contacts_20_regular"
     case .bookContacts24Color: return "ic_fluent_book_contacts_24_color"
-    default: break }
-    switch self {
     case .bookContacts24Filled: return "ic_fluent_book_contacts_24_filled"
     case .bookContacts24Regular: return "ic_fluent_book_contacts_24_regular"
     case .bookContacts28Color: return "ic_fluent_book_contacts_28_color"
@@ -22790,6 +23245,17 @@ import Foundation
     case .bookContacts48Color: return "ic_fluent_book_contacts_48_color"
     case .bookContacts48Filled: return "ic_fluent_book_contacts_48_filled"
     case .bookContacts48Regular: return "ic_fluent_book_contacts_48_regular"
+    case .bookContactsArrowDown16Filled: return "ic_fluent_book_contacts_arrow_down_16_filled"
+    case .bookContactsArrowDown16Regular: return "ic_fluent_book_contacts_arrow_down_16_regular"
+    case .bookContactsArrowDown20Filled: return "ic_fluent_book_contacts_arrow_down_20_filled"
+    case .bookContactsArrowDown20Regular: return "ic_fluent_book_contacts_arrow_down_20_regular"
+    case .bookContactsArrowDown24Filled: return "ic_fluent_book_contacts_arrow_down_24_filled"
+    case .bookContactsArrowDown24Light: return "ic_fluent_book_contacts_arrow_down_24_light"
+    case .bookContactsArrowDown24Regular: return "ic_fluent_book_contacts_arrow_down_24_regular"
+    case .bookContactsPeople16Filled: return "ic_fluent_book_contacts_people_16_filled"
+    case .bookContactsPeople16Regular: return "ic_fluent_book_contacts_people_16_regular"
+    case .bookContactsPeople20Filled: return "ic_fluent_book_contacts_people_20_filled"
+    case .bookContactsPeople20Regular: return "ic_fluent_book_contacts_people_20_regular"
     case .bookDatabase16Color: return "ic_fluent_book_database_16_color"
     case .bookDatabase16Filled: return "ic_fluent_book_database_16_filled"
     case .bookDatabase16Regular: return "ic_fluent_book_database_16_regular"
@@ -22823,6 +23289,8 @@ import Foundation
     case .bookInformation24Regular: return "ic_fluent_book_information_24_regular"
     case .bookLetter20Filled: return "ic_fluent_book_letter_20_filled"
     case .bookLetter20Regular: return "ic_fluent_book_letter_20_regular"
+    default: break }
+    switch self {
     case .bookLetter24Filled: return "ic_fluent_book_letter_24_filled"
     case .bookLetter24Regular: return "ic_fluent_book_letter_24_regular"
     case .bookNumber16Filled: return "ic_fluent_book_number_16_filled"
@@ -22878,8 +23346,13 @@ import Foundation
     case .bookOpenMicrophone32Regular: return "ic_fluent_book_open_microphone_32_regular"
     case .bookOpenMicrophone48Filled: return "ic_fluent_book_open_microphone_48_filled"
     case .bookOpenMicrophone48Regular: return "ic_fluent_book_open_microphone_48_regular"
-    default: break }
-    switch self {
+    case .bookOpenText16Filled: return "ic_fluent_book_open_text_16_filled"
+    case .bookOpenText16Regular: return "ic_fluent_book_open_text_16_regular"
+    case .bookOpenText20Filled: return "ic_fluent_book_open_text_20_filled"
+    case .bookOpenText20Regular: return "ic_fluent_book_open_text_20_regular"
+    case .bookOpenText24Filled: return "ic_fluent_book_open_text_24_filled"
+    case .bookOpenText24Light: return "ic_fluent_book_open_text_24_light"
+    case .bookOpenText24Regular: return "ic_fluent_book_open_text_24_regular"
     case .bookPulse20Filled: return "ic_fluent_book_pulse_20_filled"
     case .bookPulse20Regular: return "ic_fluent_book_pulse_20_regular"
     case .bookPulse24Filled: return "ic_fluent_book_pulse_24_filled"
@@ -22918,6 +23391,8 @@ import Foundation
     case .bookmark20Color: return "ic_fluent_bookmark_20_color"
     case .bookmark20Filled: return "ic_fluent_bookmark_20_filled"
     case .bookmark20Regular: return "ic_fluent_bookmark_20_regular"
+    default: break }
+    switch self {
     case .bookmark24Color: return "ic_fluent_bookmark_24_color"
     case .bookmark24Filled: return "ic_fluent_bookmark_24_filled"
     case .bookmark24Regular: return "ic_fluent_bookmark_24_regular"
@@ -22980,8 +23455,6 @@ import Foundation
     case .borderLeft24Filled: return "ic_fluent_border_left_24_filled"
     case .borderLeft24Regular: return "ic_fluent_border_left_24_regular"
     case .borderLeftRight20Filled: return "ic_fluent_border_left_right_20_filled"
-    default: break }
-    switch self {
     case .borderLeftRight20Regular: return "ic_fluent_border_left_right_20_regular"
     case .borderLeftRight24Filled: return "ic_fluent_border_left_right_24_filled"
     case .borderLeftRight24Regular: return "ic_fluent_border_left_right_24_regular"
@@ -23020,6 +23493,8 @@ import Foundation
     case .borderTopBottomThick24Filled: return "ic_fluent_border_top_bottom_thick_24_filled"
     case .borderTopBottomThick24Regular: return "ic_fluent_border_top_bottom_thick_24_regular"
     case .bot12Filled: return "ic_fluent_bot_12_filled"
+    default: break }
+    switch self {
     case .bot12Regular: return "ic_fluent_bot_12_regular"
     case .bot16Color: return "ic_fluent_bot_16_color"
     case .bot16Filled: return "ic_fluent_bot_16_filled"
@@ -23082,8 +23557,6 @@ import Foundation
     case .box16Filled: return "ic_fluent_box_16_filled"
     case .box16Regular: return "ic_fluent_box_16_regular"
     case .box20Filled: return "ic_fluent_box_20_filled"
-    default: break }
-    switch self {
     case .box20Regular: return "ic_fluent_box_20_regular"
     case .box24Filled: return "ic_fluent_box_24_filled"
     case .box24Regular: return "ic_fluent_box_24_regular"
@@ -23122,6 +23595,8 @@ import Foundation
     case .boxEdit24Filled: return "ic_fluent_box_edit_24_filled"
     case .boxEdit24Regular: return "ic_fluent_box_edit_24_regular"
     case .boxMultiple20Filled: return "ic_fluent_box_multiple_20_filled"
+    default: break }
+    switch self {
     case .boxMultiple20Regular: return "ic_fluent_box_multiple_20_regular"
     case .boxMultiple24Filled: return "ic_fluent_box_multiple_24_filled"
     case .boxMultiple24Regular: return "ic_fluent_box_multiple_24_regular"
@@ -23141,6 +23616,8 @@ import Foundation
     case .boxMultipleSearch20Regular: return "ic_fluent_box_multiple_search_20_regular"
     case .boxMultipleSearch24Filled: return "ic_fluent_box_multiple_search_24_filled"
     case .boxMultipleSearch24Regular: return "ic_fluent_box_multiple_search_24_regular"
+    case .boxQuestionMark20Filled: return "ic_fluent_box_question_mark_20_filled"
+    case .boxQuestionMark20Regular: return "ic_fluent_box_question_mark_20_regular"
     case .boxSearch16Filled: return "ic_fluent_box_search_16_filled"
     case .boxSearch16Regular: return "ic_fluent_box_search_16_regular"
     case .boxSearch20Filled: return "ic_fluent_box_search_20_filled"
@@ -23184,8 +23661,6 @@ import Foundation
     case .brain32Filled: return "ic_fluent_brain_32_filled"
     case .brain32Regular: return "ic_fluent_brain_32_regular"
     case .brain48Filled: return "ic_fluent_brain_48_filled"
-    default: break }
-    switch self {
     case .brain48Regular: return "ic_fluent_brain_48_regular"
     case .brainCircuit20Filled: return "ic_fluent_brain_circuit_20_filled"
     case .brainCircuit20Regular: return "ic_fluent_brain_circuit_20_regular"
@@ -23222,6 +23697,8 @@ import Foundation
     case .branchCompare24Filled: return "ic_fluent_branch_compare_24_filled"
     case .branchCompare24Regular: return "ic_fluent_branch_compare_24_regular"
     case .branchFork16Filled: return "ic_fluent_branch_fork_16_filled"
+    default: break }
+    switch self {
     case .branchFork16Regular: return "ic_fluent_branch_fork_16_regular"
     case .branchFork20Filled: return "ic_fluent_branch_fork_20_filled"
     case .branchFork20Regular: return "ic_fluent_branch_fork_20_regular"
@@ -23286,8 +23763,6 @@ import Foundation
     case .briefcaseMedical20Regular: return "ic_fluent_briefcase_medical_20_regular"
     case .briefcaseMedical24Filled: return "ic_fluent_briefcase_medical_24_filled"
     case .briefcaseMedical24Regular: return "ic_fluent_briefcase_medical_24_regular"
-    default: break }
-    switch self {
     case .briefcaseMedical32Filled: return "ic_fluent_briefcase_medical_32_filled"
     case .briefcaseMedical32Regular: return "ic_fluent_briefcase_medical_32_regular"
     case .briefcaseOff16Filled: return "ic_fluent_briefcase_off_16_filled"
@@ -23324,6 +23799,8 @@ import Foundation
     case .brightnessLow16Regular: return "ic_fluent_brightness_low_16_regular"
     case .brightnessLow20Filled: return "ic_fluent_brightness_low_20_filled"
     case .brightnessLow20Regular: return "ic_fluent_brightness_low_20_regular"
+    default: break }
+    switch self {
     case .brightnessLow24Filled: return "ic_fluent_brightness_low_24_filled"
     case .brightnessLow24Regular: return "ic_fluent_brightness_low_24_regular"
     case .brightnessLow28Filled: return "ic_fluent_brightness_low_28_filled"
@@ -23388,8 +23865,6 @@ import Foundation
     case .buildingBank24Regular: return "ic_fluent_building_bank_24_regular"
     case .buildingBank28Filled: return "ic_fluent_building_bank_28_filled"
     case .buildingBank28Regular: return "ic_fluent_building_bank_28_regular"
-    default: break }
-    switch self {
     case .buildingBank48Filled: return "ic_fluent_building_bank_48_filled"
     case .buildingBank48Regular: return "ic_fluent_building_bank_48_regular"
     case .buildingBankLink16Filled: return "ic_fluent_building_bank_link_16_filled"
@@ -23426,6 +23901,8 @@ import Foundation
     case .buildingFactory20Regular: return "ic_fluent_building_factory_20_regular"
     case .buildingFactory24Filled: return "ic_fluent_building_factory_24_filled"
     case .buildingFactory24Regular: return "ic_fluent_building_factory_24_regular"
+    default: break }
+    switch self {
     case .buildingFactory28Filled: return "ic_fluent_building_factory_28_filled"
     case .buildingFactory28Regular: return "ic_fluent_building_factory_28_regular"
     case .buildingFactory32Filled: return "ic_fluent_building_factory_32_filled"
@@ -23490,8 +23967,6 @@ import Foundation
     case .buildingMosque24Regular: return "ic_fluent_building_mosque_24_regular"
     case .buildingMosque28Filled: return "ic_fluent_building_mosque_28_filled"
     case .buildingMosque28Regular: return "ic_fluent_building_mosque_28_regular"
-    default: break }
-    switch self {
     case .buildingMosque32Filled: return "ic_fluent_building_mosque_32_filled"
     case .buildingMosque32Regular: return "ic_fluent_building_mosque_32_regular"
     case .buildingMosque48Filled: return "ic_fluent_building_mosque_48_filled"
@@ -23528,6 +24003,8 @@ import Foundation
     case .buildingRetailMore32Filled: return "ic_fluent_building_retail_more_32_filled"
     case .buildingRetailMore32Regular: return "ic_fluent_building_retail_more_32_regular"
     case .buildingRetailShield20Filled: return "ic_fluent_building_retail_shield_20_filled"
+    default: break }
+    switch self {
     case .buildingRetailShield20Regular: return "ic_fluent_building_retail_shield_20_regular"
     case .buildingRetailShield24Filled: return "ic_fluent_building_retail_shield_24_filled"
     case .buildingRetailShield24Regular: return "ic_fluent_building_retail_shield_24_regular"
@@ -23592,8 +24069,6 @@ import Foundation
     case .calculatorMultiple24Regular: return "ic_fluent_calculator_multiple_24_regular"
     case .calendar12Filled: return "ic_fluent_calendar_12_filled"
     case .calendar12Regular: return "ic_fluent_calendar_12_regular"
-    default: break }
-    switch self {
     case .calendar16Color: return "ic_fluent_calendar_16_color"
     case .calendar16Filled: return "ic_fluent_calendar_16_filled"
     case .calendar16Regular: return "ic_fluent_calendar_16_regular"
@@ -23630,6 +24105,8 @@ import Foundation
     case .calendarAdd24Filled: return "ic_fluent_calendar_add_24_filled"
     case .calendarAdd24Regular: return "ic_fluent_calendar_add_24_regular"
     case .calendarAdd28Filled: return "ic_fluent_calendar_add_28_filled"
+    default: break }
+    switch self {
     case .calendarAdd28Regular: return "ic_fluent_calendar_add_28_regular"
     case .calendarAgenda16Filled: return "ic_fluent_calendar_agenda_16_filled"
     case .calendarAgenda16Regular: return "ic_fluent_calendar_agenda_16_regular"
@@ -23694,10 +24171,11 @@ import Foundation
     case .calendarCancel20Filled: return "ic_fluent_calendar_cancel_20_filled"
     case .calendarCancel20Regular: return "ic_fluent_calendar_cancel_20_regular"
     case .calendarCancel24Color: return "ic_fluent_calendar_cancel_24_color"
-    default: break }
-    switch self {
     case .calendarCancel24Filled: return "ic_fluent_calendar_cancel_24_filled"
     case .calendarCancel24Regular: return "ic_fluent_calendar_cancel_24_regular"
+    case .calendarCancel32Filled: return "ic_fluent_calendar_cancel_32_filled"
+    case .calendarCancel32Light: return "ic_fluent_calendar_cancel_32_light"
+    case .calendarCancel32Regular: return "ic_fluent_calendar_cancel_32_regular"
     case .calendarChat16Filled: return "ic_fluent_calendar_chat_16_filled"
     case .calendarChat16Regular: return "ic_fluent_calendar_chat_16_regular"
     case .calendarChat20Filled: return "ic_fluent_calendar_chat_20_filled"
@@ -23729,6 +24207,8 @@ import Foundation
     case .calendarCheckmarkCenter20Filled: return "ic_fluent_calendar_checkmark_center_20_filled"
     case .calendarCheckmarkCenter20Regular: return "ic_fluent_calendar_checkmark_center_20_regular"
     case .calendarCheckmarkCenter24Filled: return "ic_fluent_calendar_checkmark_center_24_filled"
+    default: break }
+    switch self {
     case .calendarCheckmarkCenter24Regular: return "ic_fluent_calendar_checkmark_center_24_regular"
     case .calendarCheckmarkCenter28Filled: return "ic_fluent_calendar_checkmark_center_28_filled"
     case .calendarCheckmarkCenter28Regular: return "ic_fluent_calendar_checkmark_center_28_regular"
@@ -23781,6 +24261,9 @@ import Foundation
     case .calendarDate24Regular: return "ic_fluent_calendar_date_24_regular"
     case .calendarDate28Filled: return "ic_fluent_calendar_date_28_filled"
     case .calendarDate28Regular: return "ic_fluent_calendar_date_28_regular"
+    case .calendarDate32Filled: return "ic_fluent_calendar_date_32_filled"
+    case .calendarDate32Light: return "ic_fluent_calendar_date_32_light"
+    case .calendarDate32Regular: return "ic_fluent_calendar_date_32_regular"
     case .calendarDay16Filled: return "ic_fluent_calendar_day_16_filled"
     case .calendarDay16Regular: return "ic_fluent_calendar_day_16_regular"
     case .calendarDay20Filled: return "ic_fluent_calendar_day_20_filled"
@@ -23796,8 +24279,6 @@ import Foundation
     case .calendarEdit16Filled: return "ic_fluent_calendar_edit_16_filled"
     case .calendarEdit16Regular: return "ic_fluent_calendar_edit_16_regular"
     case .calendarEdit20Color: return "ic_fluent_calendar_edit_20_color"
-    default: break }
-    switch self {
     case .calendarEdit20Filled: return "ic_fluent_calendar_edit_20_filled"
     case .calendarEdit20Regular: return "ic_fluent_calendar_edit_20_regular"
     case .calendarEdit24Color: return "ic_fluent_calendar_edit_24_color"
@@ -23828,6 +24309,8 @@ import Foundation
     case .calendarError24Regular: return "ic_fluent_calendar_error_24_regular"
     case .calendarEye16Filled: return "ic_fluent_calendar_eye_16_filled"
     case .calendarEye16Regular: return "ic_fluent_calendar_eye_16_regular"
+    default: break }
+    switch self {
     case .calendarEye20Filled: return "ic_fluent_calendar_eye_20_filled"
     case .calendarEye20Regular: return "ic_fluent_calendar_eye_20_regular"
     case .calendarEye24Filled: return "ic_fluent_calendar_eye_24_filled"
@@ -23898,10 +24381,17 @@ import Foundation
     case .calendarPattern16Regular: return "ic_fluent_calendar_pattern_16_regular"
     case .calendarPattern20Filled: return "ic_fluent_calendar_pattern_20_filled"
     case .calendarPattern20Regular: return "ic_fluent_calendar_pattern_20_regular"
-    default: break }
-    switch self {
+    case .calendarPattern24Filled: return "ic_fluent_calendar_pattern_24_filled"
+    case .calendarPattern24Light: return "ic_fluent_calendar_pattern_24_light"
+    case .calendarPattern24Regular: return "ic_fluent_calendar_pattern_24_regular"
     case .calendarPattern32Light: return "ic_fluent_calendar_pattern_32_light"
+    case .calendarPeople16Filled: return "ic_fluent_calendar_people_16_filled"
+    case .calendarPeople16Regular: return "ic_fluent_calendar_people_16_regular"
     case .calendarPeople20Color: return "ic_fluent_calendar_people_20_color"
+    case .calendarPeople20Filled: return "ic_fluent_calendar_people_20_filled"
+    case .calendarPeople20Regular: return "ic_fluent_calendar_people_20_regular"
+    case .calendarPeople24Filled: return "ic_fluent_calendar_people_24_filled"
+    case .calendarPeople24Regular: return "ic_fluent_calendar_people_24_regular"
     case .calendarPerson16Filled: return "ic_fluent_calendar_person_16_filled"
     case .calendarPerson16Regular: return "ic_fluent_calendar_person_16_regular"
     case .calendarPerson20Filled: return "ic_fluent_calendar_person_20_filled"
@@ -23921,6 +24411,8 @@ import Foundation
     case .calendarPlay24Filled: return "ic_fluent_calendar_play_24_filled"
     case .calendarPlay24Regular: return "ic_fluent_calendar_play_24_regular"
     case .calendarPlay28Filled: return "ic_fluent_calendar_play_28_filled"
+    default: break }
+    switch self {
     case .calendarPlay28Regular: return "ic_fluent_calendar_play_28_regular"
     case .calendarQuestionMark16Filled: return "ic_fluent_calendar_question_mark_16_filled"
     case .calendarQuestionMark16Regular: return "ic_fluent_calendar_question_mark_16_regular"
@@ -23949,10 +24441,19 @@ import Foundation
     case .calendarReply28Filled: return "ic_fluent_calendar_reply_28_filled"
     case .calendarReply28Regular: return "ic_fluent_calendar_reply_28_regular"
     case .calendarReply32Light: return "ic_fluent_calendar_reply_32_light"
+    case .calendarSchedule16Filled: return "ic_fluent_calendar_schedule_16_filled"
+    case .calendarSchedule16Regular: return "ic_fluent_calendar_schedule_16_regular"
+    case .calendarSchedule20Filled: return "ic_fluent_calendar_schedule_20_filled"
+    case .calendarSchedule20Regular: return "ic_fluent_calendar_schedule_20_regular"
+    case .calendarSchedule24Filled: return "ic_fluent_calendar_schedule_24_filled"
+    case .calendarSchedule24Regular: return "ic_fluent_calendar_schedule_24_regular"
     case .calendarSearch16Filled: return "ic_fluent_calendar_search_16_filled"
     case .calendarSearch16Regular: return "ic_fluent_calendar_search_16_regular"
     case .calendarSearch20Filled: return "ic_fluent_calendar_search_20_filled"
     case .calendarSearch20Regular: return "ic_fluent_calendar_search_20_regular"
+    case .calendarSearch24Filled: return "ic_fluent_calendar_search_24_filled"
+    case .calendarSearch24Light: return "ic_fluent_calendar_search_24_light"
+    case .calendarSearch24Regular: return "ic_fluent_calendar_search_24_regular"
     case .calendarSettings16Filled: return "ic_fluent_calendar_settings_16_filled"
     case .calendarSettings16Regular: return "ic_fluent_calendar_settings_16_regular"
     case .calendarSettings20Filled: return "ic_fluent_calendar_settings_20_filled"
@@ -24000,8 +24501,6 @@ import Foundation
     case .calendarSync16Filled: return "ic_fluent_calendar_sync_16_filled"
     case .calendarSync16Regular: return "ic_fluent_calendar_sync_16_regular"
     case .calendarSync20Color: return "ic_fluent_calendar_sync_20_color"
-    default: break }
-    switch self {
     case .calendarSync20Filled: return "ic_fluent_calendar_sync_20_filled"
     case .calendarSync20Regular: return "ic_fluent_calendar_sync_20_regular"
     case .calendarSync24Color: return "ic_fluent_calendar_sync_24_color"
@@ -24014,6 +24513,8 @@ import Foundation
     case .calendarTemplate32Filled: return "ic_fluent_calendar_template_32_filled"
     case .calendarTemplate32Regular: return "ic_fluent_calendar_template_32_regular"
     case .calendarToday16Filled: return "ic_fluent_calendar_today_16_filled"
+    default: break }
+    switch self {
     case .calendarToday16Regular: return "ic_fluent_calendar_today_16_regular"
     case .calendarToday20Filled: return "ic_fluent_calendar_today_20_filled"
     case .calendarToday20Regular: return "ic_fluent_calendar_today_20_regular"
@@ -24026,12 +24527,25 @@ import Foundation
     case .calendarToolbox20Regular: return "ic_fluent_calendar_toolbox_20_regular"
     case .calendarToolbox24Filled: return "ic_fluent_calendar_toolbox_24_filled"
     case .calendarToolbox24Regular: return "ic_fluent_calendar_toolbox_24_regular"
+    case .calendarTwoDots16Filled: return "ic_fluent_calendar_two_dots_16_filled"
+    case .calendarTwoDots16Regular: return "ic_fluent_calendar_two_dots_16_regular"
+    case .calendarTwoDots20Filled: return "ic_fluent_calendar_two_dots_20_filled"
+    case .calendarTwoDots20Regular: return "ic_fluent_calendar_two_dots_20_regular"
+    case .calendarTwoDots24Filled: return "ic_fluent_calendar_two_dots_24_filled"
+    case .calendarTwoDots24Light: return "ic_fluent_calendar_two_dots_24_light"
+    case .calendarTwoDots24Regular: return "ic_fluent_calendar_two_dots_24_regular"
     case .calendarVideo20Filled: return "ic_fluent_calendar_video_20_filled"
     case .calendarVideo20Regular: return "ic_fluent_calendar_video_20_regular"
     case .calendarVideo24Filled: return "ic_fluent_calendar_video_24_filled"
     case .calendarVideo24Regular: return "ic_fluent_calendar_video_24_regular"
     case .calendarVideo28Filled: return "ic_fluent_calendar_video_28_filled"
     case .calendarVideo28Regular: return "ic_fluent_calendar_video_28_regular"
+    case .calendarWeek16Filled: return "ic_fluent_calendar_week_16_filled"
+    case .calendarWeek16Regular: return "ic_fluent_calendar_week_16_regular"
+    case .calendarWeek20Filled: return "ic_fluent_calendar_week_20_filled"
+    case .calendarWeek20Regular: return "ic_fluent_calendar_week_20_regular"
+    case .calendarWeek24Filled: return "ic_fluent_calendar_week_24_filled"
+    case .calendarWeek24Regular: return "ic_fluent_calendar_week_24_regular"
     case .calendarWeekNumbers20Filled: return "ic_fluent_calendar_week_numbers_20_filled"
     case .calendarWeekNumbers20Regular: return "ic_fluent_calendar_week_numbers_20_regular"
     case .calendarWeekNumbers24Filled: return "ic_fluent_calendar_week_numbers_24_filled"
@@ -24089,6 +24603,10 @@ import Foundation
     case .callChevronDown32Regular: return "ic_fluent_call_chevron_down_32_regular"
     case .callChevronDown48Filled: return "ic_fluent_call_chevron_down_48_filled"
     case .callChevronDown48Regular: return "ic_fluent_call_chevron_down_48_regular"
+    case .callChevronDownCircle20Filled: return "ic_fluent_call_chevron_down_circle_20_filled"
+    case .callChevronDownCircle20Regular: return "ic_fluent_call_chevron_down_circle_20_regular"
+    case .callChevronDownCircle24Filled: return "ic_fluent_call_chevron_down_circle_24_filled"
+    case .callChevronDownCircle24Regular: return "ic_fluent_call_chevron_down_circle_24_regular"
     case .callConnecting20Filled: return "ic_fluent_call_connecting_20_filled"
     case .callConnecting20Regular: return "ic_fluent_call_connecting_20_regular"
     case .callDismiss16Filled: return "ic_fluent_call_dismiss_16_filled"
@@ -24097,13 +24615,13 @@ import Foundation
     case .callDismiss20Regular: return "ic_fluent_call_dismiss_20_regular"
     case .callDismiss24Filled: return "ic_fluent_call_dismiss_24_filled"
     case .callDismiss24Regular: return "ic_fluent_call_dismiss_24_regular"
+    default: break }
+    switch self {
     case .callEnd12Filled: return "ic_fluent_call_end_12_filled"
     case .callEnd12Regular: return "ic_fluent_call_end_12_regular"
     case .callEnd16Filled: return "ic_fluent_call_end_16_filled"
     case .callEnd16Regular: return "ic_fluent_call_end_16_regular"
     case .callEnd20Filled: return "ic_fluent_call_end_20_filled"
-    default: break }
-    switch self {
     case .callEnd20Regular: return "ic_fluent_call_end_20_regular"
     case .callEnd24Filled: return "ic_fluent_call_end_24_filled"
     case .callEnd24Regular: return "ic_fluent_call_end_24_regular"
@@ -24199,13 +24717,13 @@ import Foundation
     case .callSquare20Regular: return "ic_fluent_call_square_20_regular"
     case .callSquare24Filled: return "ic_fluent_call_square_24_filled"
     case .callSquare24Regular: return "ic_fluent_call_square_24_regular"
+    default: break }
+    switch self {
     case .callSquare28Filled: return "ic_fluent_call_square_28_filled"
     case .callSquare28Regular: return "ic_fluent_call_square_28_regular"
     case .callTransfer16Filled: return "ic_fluent_call_transfer_16_filled"
     case .callTransfer16Regular: return "ic_fluent_call_transfer_16_regular"
     case .callTransfer20Filled: return "ic_fluent_call_transfer_20_filled"
-    default: break }
-    switch self {
     case .callTransfer20Regular: return "ic_fluent_call_transfer_20_regular"
     case .callTransfer24Filled: return "ic_fluent_call_transfer_24_filled"
     case .callTransfer24Regular: return "ic_fluent_call_transfer_24_regular"
@@ -24280,6 +24798,8 @@ import Foundation
     case .cameraSwitch20Regular: return "ic_fluent_camera_switch_20_regular"
     case .cameraSwitch24Filled: return "ic_fluent_camera_switch_24_filled"
     case .cameraSwitch24Regular: return "ic_fluent_camera_switch_24_regular"
+    case .cardUi16Filled: return "ic_fluent_card_ui_16_filled"
+    case .cardUi16Regular: return "ic_fluent_card_ui_16_regular"
     case .cardUi20Filled: return "ic_fluent_card_ui_20_filled"
     case .cardUi20Regular: return "ic_fluent_card_ui_20_regular"
     case .cardUi24Filled: return "ic_fluent_card_ui_24_filled"
@@ -24296,6 +24816,12 @@ import Foundation
     case .cardUiPortraitFlip20Regular: return "ic_fluent_card_ui_portrait_flip_20_regular"
     case .cardUiPortraitFlip24Filled: return "ic_fluent_card_ui_portrait_flip_24_filled"
     case .cardUiPortraitFlip24Regular: return "ic_fluent_card_ui_portrait_flip_24_regular"
+    case .cardUiSparkle16Filled: return "ic_fluent_card_ui_sparkle_16_filled"
+    case .cardUiSparkle16Regular: return "ic_fluent_card_ui_sparkle_16_regular"
+    case .cardUiSparkle20Filled: return "ic_fluent_card_ui_sparkle_20_filled"
+    default: break }
+    switch self {
+    case .cardUiSparkle20Regular: return "ic_fluent_card_ui_sparkle_20_regular"
     case .caretDown12Filled: return "ic_fluent_caret_down_12_filled"
     case .caretDown12Regular: return "ic_fluent_caret_down_12_regular"
     case .caretDown16Filled: return "ic_fluent_caret_down_16_filled"
@@ -24306,8 +24832,6 @@ import Foundation
     case .caretDown24Regular: return "ic_fluent_caret_down_24_regular"
     case .caretDownRight12Filled: return "ic_fluent_caret_down_right_12_filled"
     case .caretDownRight12Regular: return "ic_fluent_caret_down_right_12_regular"
-    default: break }
-    switch self {
     case .caretDownRight16Filled: return "ic_fluent_caret_down_right_16_filled"
     case .caretDownRight16Regular: return "ic_fluent_caret_down_right_16_regular"
     case .caretDownRight20Filled: return "ic_fluent_caret_down_right_20_filled"
@@ -24397,6 +24921,8 @@ import Foundation
     case .cellularData524Filled: return "ic_fluent_cellular_data_5_24_filled"
     case .cellularData524Regular: return "ic_fluent_cellular_data_5_24_regular"
     case .cellularOff20Filled: return "ic_fluent_cellular_off_20_filled"
+    default: break }
+    switch self {
     case .cellularOff20Regular: return "ic_fluent_cellular_off_20_regular"
     case .cellularOff24Filled: return "ic_fluent_cellular_off_24_filled"
     case .cellularOff24Regular: return "ic_fluent_cellular_off_24_regular"
@@ -24408,8 +24934,6 @@ import Foundation
     case .centerHorizontal20Regular: return "ic_fluent_center_horizontal_20_regular"
     case .centerHorizontal24Filled: return "ic_fluent_center_horizontal_24_filled"
     case .centerHorizontal24Regular: return "ic_fluent_center_horizontal_24_regular"
-    default: break }
-    switch self {
     case .centerVertical20Filled: return "ic_fluent_center_vertical_20_filled"
     case .centerVertical20Regular: return "ic_fluent_center_vertical_20_regular"
     case .centerVertical24Filled: return "ic_fluent_center_vertical_24_filled"
@@ -24499,6 +25023,8 @@ import Foundation
     case .channelShare24Filled: return "ic_fluent_channel_share_24_filled"
     case .channelShare24Regular: return "ic_fluent_channel_share_24_regular"
     case .channelShare28Filled: return "ic_fluent_channel_share_28_filled"
+    default: break }
+    switch self {
     case .channelShare28Regular: return "ic_fluent_channel_share_28_regular"
     case .channelShare48Filled: return "ic_fluent_channel_share_48_filled"
     case .channelShare48Regular: return "ic_fluent_channel_share_48_regular"
@@ -24510,8 +25036,6 @@ import Foundation
     case .channelSubtract24Regular: return "ic_fluent_channel_subtract_24_regular"
     case .channelSubtract28Filled: return "ic_fluent_channel_subtract_28_filled"
     case .channelSubtract28Regular: return "ic_fluent_channel_subtract_28_regular"
-    default: break }
-    switch self {
     case .channelSubtract48Filled: return "ic_fluent_channel_subtract_48_filled"
     case .channelSubtract48Regular: return "ic_fluent_channel_subtract_48_regular"
     case .chartMultiple16Color: return "ic_fluent_chart_multiple_16_color"
@@ -24601,6 +25125,8 @@ import Foundation
     case .chatBubblesQuestion20Color: return "ic_fluent_chat_bubbles_question_20_color"
     case .chatBubblesQuestion20Filled: return "ic_fluent_chat_bubbles_question_20_filled"
     case .chatBubblesQuestion20Regular: return "ic_fluent_chat_bubbles_question_20_regular"
+    default: break }
+    switch self {
     case .chatBubblesQuestion24Color: return "ic_fluent_chat_bubbles_question_24_color"
     case .chatBubblesQuestion24Filled: return "ic_fluent_chat_bubbles_question_24_filled"
     case .chatBubblesQuestion24Regular: return "ic_fluent_chat_bubbles_question_24_regular"
@@ -24612,8 +25138,6 @@ import Foundation
     case .chatCheckmark12Regular: return "ic_fluent_chat_checkmark_12_regular"
     case .chatCheckmark16Filled: return "ic_fluent_chat_checkmark_16_filled"
     case .chatCheckmark16Regular: return "ic_fluent_chat_checkmark_16_regular"
-    default: break }
-    switch self {
     case .chatCheckmark20Filled: return "ic_fluent_chat_checkmark_20_filled"
     case .chatCheckmark20Regular: return "ic_fluent_chat_checkmark_20_regular"
     case .chatCheckmark24Filled: return "ic_fluent_chat_checkmark_24_filled"
@@ -24703,6 +25227,8 @@ import Foundation
     case .chatMultipleCheckmark20Filled: return "ic_fluent_chat_multiple_checkmark_20_filled"
     case .chatMultipleCheckmark20Regular: return "ic_fluent_chat_multiple_checkmark_20_regular"
     case .chatMultipleCheckmark24Filled: return "ic_fluent_chat_multiple_checkmark_24_filled"
+    default: break }
+    switch self {
     case .chatMultipleCheckmark24Regular: return "ic_fluent_chat_multiple_checkmark_24_regular"
     case .chatMultipleCheckmark28Filled: return "ic_fluent_chat_multiple_checkmark_28_filled"
     case .chatMultipleCheckmark28Regular: return "ic_fluent_chat_multiple_checkmark_28_regular"
@@ -24714,8 +25240,6 @@ import Foundation
     case .chatMultipleHeart24Regular: return "ic_fluent_chat_multiple_heart_24_regular"
     case .chatMultipleHeart28Filled: return "ic_fluent_chat_multiple_heart_28_filled"
     case .chatMultipleHeart28Regular: return "ic_fluent_chat_multiple_heart_28_regular"
-    default: break }
-    switch self {
     case .chatMultipleHeart32Filled: return "ic_fluent_chat_multiple_heart_32_filled"
     case .chatMultipleHeart32Regular: return "ic_fluent_chat_multiple_heart_32_regular"
     case .chatMultipleMinus16Filled: return "ic_fluent_chat_multiple_minus_16_filled"
@@ -24805,6 +25329,8 @@ import Foundation
     case .checkboxCheckedSync20Regular: return "ic_fluent_checkbox_checked_sync_20_regular"
     case .checkboxIndeterminate16Filled: return "ic_fluent_checkbox_indeterminate_16_filled"
     case .checkboxIndeterminate16Regular: return "ic_fluent_checkbox_indeterminate_16_regular"
+    default: break }
+    switch self {
     case .checkboxIndeterminate20Filled: return "ic_fluent_checkbox_indeterminate_20_filled"
     case .checkboxIndeterminate20Regular: return "ic_fluent_checkbox_indeterminate_20_regular"
     case .checkboxIndeterminate24Filled: return "ic_fluent_checkbox_indeterminate_24_filled"
@@ -24816,8 +25342,6 @@ import Foundation
     case .checkboxPerson20Filled: return "ic_fluent_checkbox_person_20_filled"
     case .checkboxPerson20Regular: return "ic_fluent_checkbox_person_20_regular"
     case .checkboxPerson24Color: return "ic_fluent_checkbox_person_24_color"
-    default: break }
-    switch self {
     case .checkboxPerson24Filled: return "ic_fluent_checkbox_person_24_filled"
     case .checkboxPerson24Regular: return "ic_fluent_checkbox_person_24_regular"
     case .checkboxUnchecked12Filled: return "ic_fluent_checkbox_unchecked_12_filled"
@@ -24907,6 +25431,8 @@ import Foundation
     case .checkmarkSquare20Regular: return "ic_fluent_checkmark_square_20_regular"
     case .checkmarkSquare24Filled: return "ic_fluent_checkmark_square_24_filled"
     case .checkmarkSquare24Regular: return "ic_fluent_checkmark_square_24_regular"
+    default: break }
+    switch self {
     case .checkmarkStarburst16Filled: return "ic_fluent_checkmark_starburst_16_filled"
     case .checkmarkStarburst16Regular: return "ic_fluent_checkmark_starburst_16_regular"
     case .checkmarkStarburst20Filled: return "ic_fluent_checkmark_starburst_20_filled"
@@ -24918,9 +25444,14 @@ import Foundation
     case .checkmarkStarburst32Filled: return "ic_fluent_checkmark_starburst_32_filled"
     case .checkmarkStarburst32Regular: return "ic_fluent_checkmark_starburst_32_regular"
     case .checkmarkStarburst48Filled: return "ic_fluent_checkmark_starburst_48_filled"
-    default: break }
-    switch self {
     case .checkmarkStarburst48Regular: return "ic_fluent_checkmark_starburst_48_regular"
+    case .checkmarkTextBullet16Filled: return "ic_fluent_checkmark_text_bullet_16_filled"
+    case .checkmarkTextBullet16Regular: return "ic_fluent_checkmark_text_bullet_16_regular"
+    case .checkmarkTextBullet20Filled: return "ic_fluent_checkmark_text_bullet_20_filled"
+    case .checkmarkTextBullet20Regular: return "ic_fluent_checkmark_text_bullet_20_regular"
+    case .checkmarkTextBullet24Filled: return "ic_fluent_checkmark_text_bullet_24_filled"
+    case .checkmarkTextBullet24Light: return "ic_fluent_checkmark_text_bullet_24_light"
+    case .checkmarkTextBullet24Regular: return "ic_fluent_checkmark_text_bullet_24_regular"
     case .checkmarkUnderlineCircle16Filled: return "ic_fluent_checkmark_underline_circle_16_filled"
     case .checkmarkUnderlineCircle16Regular: return "ic_fluent_checkmark_underline_circle_16_regular"
     case .checkmarkUnderlineCircle20Filled: return "ic_fluent_checkmark_underline_circle_20_filled"
@@ -25002,6 +25533,8 @@ import Foundation
     case .chevronDoubleRight20Filled: return "ic_fluent_chevron_double_right_20_filled"
     case .chevronDoubleRight20Regular: return "ic_fluent_chevron_double_right_20_regular"
     case .chevronDoubleUp16Filled: return "ic_fluent_chevron_double_up_16_filled"
+    default: break }
+    switch self {
     case .chevronDoubleUp16Regular: return "ic_fluent_chevron_double_up_16_regular"
     case .chevronDoubleUp20Filled: return "ic_fluent_chevron_double_up_20_filled"
     case .chevronDoubleUp20Regular: return "ic_fluent_chevron_double_up_20_regular"
@@ -25020,8 +25553,6 @@ import Foundation
     case .chevronDown48Filled: return "ic_fluent_chevron_down_48_filled"
     case .chevronDown48Regular: return "ic_fluent_chevron_down_48_regular"
     case .chevronDownUp16Filled: return "ic_fluent_chevron_down_up_16_filled"
-    default: break }
-    switch self {
     case .chevronDownUp16Regular: return "ic_fluent_chevron_down_up_16_regular"
     case .chevronDownUp20Filled: return "ic_fluent_chevron_down_up_20_filled"
     case .chevronDownUp20Regular: return "ic_fluent_chevron_down_up_20_regular"
@@ -25104,6 +25635,8 @@ import Foundation
     case .circleHalfFill24Filled: return "ic_fluent_circle_half_fill_24_filled"
     case .circleHalfFill24Regular: return "ic_fluent_circle_half_fill_24_regular"
     case .circleHighlight20Filled: return "ic_fluent_circle_highlight_20_filled"
+    default: break }
+    switch self {
     case .circleHighlight20Regular: return "ic_fluent_circle_highlight_20_regular"
     case .circleHighlight24Filled: return "ic_fluent_circle_highlight_24_filled"
     case .circleHighlight24Regular: return "ic_fluent_circle_highlight_24_regular"
@@ -25122,8 +25655,6 @@ import Foundation
     case .circleHint48Filled: return "ic_fluent_circle_hint_48_filled"
     case .circleHint48Regular: return "ic_fluent_circle_hint_48_regular"
     case .circleHintCursor16Filled: return "ic_fluent_circle_hint_cursor_16_filled"
-    default: break }
-    switch self {
     case .circleHintCursor16Regular: return "ic_fluent_circle_hint_cursor_16_regular"
     case .circleHintCursor20Filled: return "ic_fluent_circle_hint_cursor_20_filled"
     case .circleHintCursor20Regular: return "ic_fluent_circle_hint_cursor_20_regular"
@@ -25165,6 +25696,8 @@ import Foundation
     case .circleMultipleConcentric20Regular: return "ic_fluent_circle_multiple_concentric_20_regular"
     case .circleMultipleConcentric24Filled: return "ic_fluent_circle_multiple_concentric_24_filled"
     case .circleMultipleConcentric24Regular: return "ic_fluent_circle_multiple_concentric_24_regular"
+    case .circleMultipleConcentricDashes12Filled: return "ic_fluent_circle_multiple_concentric_dashes_12_filled"
+    case .circleMultipleConcentricDashes12Regular: return "ic_fluent_circle_multiple_concentric_dashes_12_regular"
     case .circleMultipleConcentricDashes16Filled: return "ic_fluent_circle_multiple_concentric_dashes_16_filled"
     case .circleMultipleConcentricDashes16Regular: return "ic_fluent_circle_multiple_concentric_dashes_16_regular"
     case .circleMultipleConcentricDashes20Filled: return "ic_fluent_circle_multiple_concentric_dashes_20_filled"
@@ -25204,6 +25737,8 @@ import Foundation
     case .circleOff24Regular: return "ic_fluent_circle_off_24_regular"
     case .circleOff28Filled: return "ic_fluent_circle_off_28_filled"
     case .circleOff28Regular: return "ic_fluent_circle_off_28_regular"
+    default: break }
+    switch self {
     case .circleOff32Filled: return "ic_fluent_circle_off_32_filled"
     case .circleOff32Regular: return "ic_fluent_circle_off_32_regular"
     case .circleOff48Filled: return "ic_fluent_circle_off_48_filled"
@@ -25224,8 +25759,6 @@ import Foundation
     case .circleSparkle24Regular: return "ic_fluent_circle_sparkle_24_regular"
     case .circleSparkle28Filled: return "ic_fluent_circle_sparkle_28_filled"
     case .circleSparkle28Regular: return "ic_fluent_circle_sparkle_28_regular"
-    default: break }
-    switch self {
     case .circleSparkle32Filled: return "ic_fluent_circle_sparkle_32_filled"
     case .circleSparkle32Regular: return "ic_fluent_circle_sparkle_32_regular"
     case .circleSparkle48Filled: return "ic_fluent_circle_sparkle_48_filled"
@@ -25306,6 +25839,8 @@ import Foundation
     case .clipboardChatEmpty16Filled: return "ic_fluent_clipboard_chat_empty_16_filled"
     case .clipboardChatEmpty16Regular: return "ic_fluent_clipboard_chat_empty_16_regular"
     case .clipboardChatEmpty20Filled: return "ic_fluent_clipboard_chat_empty_20_filled"
+    default: break }
+    switch self {
     case .clipboardChatEmpty20Regular: return "ic_fluent_clipboard_chat_empty_20_regular"
     case .clipboardChatEmpty24Filled: return "ic_fluent_clipboard_chat_empty_24_filled"
     case .clipboardChatEmpty24Regular: return "ic_fluent_clipboard_chat_empty_24_regular"
@@ -25326,8 +25861,6 @@ import Foundation
     case .clipboardClock24Filled: return "ic_fluent_clipboard_clock_24_filled"
     case .clipboardClock24Regular: return "ic_fluent_clipboard_clock_24_regular"
     case .clipboardCode16Filled: return "ic_fluent_clipboard_code_16_filled"
-    default: break }
-    switch self {
     case .clipboardCode16Regular: return "ic_fluent_clipboard_code_16_regular"
     case .clipboardCode20Filled: return "ic_fluent_clipboard_code_20_filled"
     case .clipboardCode20Regular: return "ic_fluent_clipboard_code_20_regular"
@@ -25408,6 +25941,8 @@ import Foundation
     case .clipboardNumber12316Filled: return "ic_fluent_clipboard_number_123_16_filled"
     case .clipboardNumber12316Regular: return "ic_fluent_clipboard_number_123_16_regular"
     case .clipboardNumber12320Filled: return "ic_fluent_clipboard_number_123_20_filled"
+    default: break }
+    switch self {
     case .clipboardNumber12320Regular: return "ic_fluent_clipboard_number_123_20_regular"
     case .clipboardNumber12324Filled: return "ic_fluent_clipboard_number_123_24_filled"
     case .clipboardNumber12324Regular: return "ic_fluent_clipboard_number_123_24_regular"
@@ -25428,12 +25963,14 @@ import Foundation
     case .clipboardPaste24Filled: return "ic_fluent_clipboard_paste_24_filled"
     case .clipboardPaste24Regular: return "ic_fluent_clipboard_paste_24_regular"
     case .clipboardPaste28Filled: return "ic_fluent_clipboard_paste_28_filled"
-    default: break }
-    switch self {
     case .clipboardPaste28Regular: return "ic_fluent_clipboard_paste_28_regular"
     case .clipboardPaste32Filled: return "ic_fluent_clipboard_paste_32_filled"
     case .clipboardPaste32Light: return "ic_fluent_clipboard_paste_32_light"
     case .clipboardPaste32Regular: return "ic_fluent_clipboard_paste_32_regular"
+    case .clipboardPeople16Filled: return "ic_fluent_clipboard_people_16_filled"
+    case .clipboardPeople16Regular: return "ic_fluent_clipboard_people_16_regular"
+    case .clipboardPeople20Filled: return "ic_fluent_clipboard_people_20_filled"
+    case .clipboardPeople20Regular: return "ic_fluent_clipboard_people_20_regular"
     case .clipboardPulse20Filled: return "ic_fluent_clipboard_pulse_20_filled"
     case .clipboardPulse20Regular: return "ic_fluent_clipboard_pulse_20_regular"
     case .clipboardPulse24Filled: return "ic_fluent_clipboard_pulse_24_filled"
@@ -25506,6 +26043,8 @@ import Foundation
     case .clockAlarm20Color: return "ic_fluent_clock_alarm_20_color"
     case .clockAlarm20Filled: return "ic_fluent_clock_alarm_20_filled"
     case .clockAlarm20Regular: return "ic_fluent_clock_alarm_20_regular"
+    default: break }
+    switch self {
     case .clockAlarm24Color: return "ic_fluent_clock_alarm_24_color"
     case .clockAlarm24Filled: return "ic_fluent_clock_alarm_24_filled"
     case .clockAlarm24Regular: return "ic_fluent_clock_alarm_24_regular"
@@ -25530,8 +26069,6 @@ import Foundation
     case .clockBill32Regular: return "ic_fluent_clock_bill_32_regular"
     case .clockDismiss20Filled: return "ic_fluent_clock_dismiss_20_filled"
     case .clockDismiss20Regular: return "ic_fluent_clock_dismiss_20_regular"
-    default: break }
-    switch self {
     case .clockDismiss24Filled: return "ic_fluent_clock_dismiss_24_filled"
     case .clockDismiss24Regular: return "ic_fluent_clock_dismiss_24_regular"
     case .clockLock16Filled: return "ic_fluent_clock_lock_16_filled"
@@ -25608,6 +26145,8 @@ import Foundation
     case .cloud24Filled: return "ic_fluent_cloud_24_filled"
     case .cloud24Regular: return "ic_fluent_cloud_24_regular"
     case .cloud28Color: return "ic_fluent_cloud_28_color"
+    default: break }
+    switch self {
     case .cloud28Filled: return "ic_fluent_cloud_28_filled"
     case .cloud28Regular: return "ic_fluent_cloud_28_regular"
     case .cloud32Color: return "ic_fluent_cloud_32_color"
@@ -25632,8 +26171,6 @@ import Foundation
     case .cloudArchive28Regular: return "ic_fluent_cloud_archive_28_regular"
     case .cloudArchive32Filled: return "ic_fluent_cloud_archive_32_filled"
     case .cloudArchive32Regular: return "ic_fluent_cloud_archive_32_regular"
-    default: break }
-    switch self {
     case .cloudArchive48Filled: return "ic_fluent_cloud_archive_48_filled"
     case .cloudArchive48Regular: return "ic_fluent_cloud_archive_48_regular"
     case .cloudArrowDown16Filled: return "ic_fluent_cloud_arrow_down_16_filled"
@@ -25710,6 +26247,8 @@ import Foundation
     case .cloudDatabase20Regular: return "ic_fluent_cloud_database_20_regular"
     case .cloudDesktop20Filled: return "ic_fluent_cloud_desktop_20_filled"
     case .cloudDesktop20Regular: return "ic_fluent_cloud_desktop_20_regular"
+    default: break }
+    switch self {
     case .cloudDesktop24Filled: return "ic_fluent_cloud_desktop_24_filled"
     case .cloudDesktop24Regular: return "ic_fluent_cloud_desktop_24_regular"
     case .cloudDismiss16Color: return "ic_fluent_cloud_dismiss_16_color"
@@ -25734,8 +26273,6 @@ import Foundation
     case .cloudEdit16Regular: return "ic_fluent_cloud_edit_16_regular"
     case .cloudEdit20Filled: return "ic_fluent_cloud_edit_20_filled"
     case .cloudEdit20Regular: return "ic_fluent_cloud_edit_20_regular"
-    default: break }
-    switch self {
     case .cloudEdit24Filled: return "ic_fluent_cloud_edit_24_filled"
     case .cloudEdit24Regular: return "ic_fluent_cloud_edit_24_regular"
     case .cloudError16Filled: return "ic_fluent_cloud_error_16_filled"
@@ -25812,6 +26349,8 @@ import Foundation
     case .clover16Regular: return "ic_fluent_clover_16_regular"
     case .clover20Filled: return "ic_fluent_clover_20_filled"
     case .clover20Regular: return "ic_fluent_clover_20_regular"
+    default: break }
+    switch self {
     case .clover24Filled: return "ic_fluent_clover_24_filled"
     case .clover24Regular: return "ic_fluent_clover_24_regular"
     case .clover28Filled: return "ic_fluent_clover_28_filled"
@@ -25836,8 +26375,6 @@ import Foundation
     case .codeBlock20Filled: return "ic_fluent_code_block_20_filled"
     case .codeBlock20Regular: return "ic_fluent_code_block_20_regular"
     case .codeBlock24Color: return "ic_fluent_code_block_24_color"
-    default: break }
-    switch self {
     case .codeBlock24Filled: return "ic_fluent_code_block_24_filled"
     case .codeBlock24Regular: return "ic_fluent_code_block_24_regular"
     case .codeBlock28Color: return "ic_fluent_code_block_28_color"
@@ -25914,6 +26451,8 @@ import Foundation
     case .coinMultiple24Regular: return "ic_fluent_coin_multiple_24_regular"
     case .coinMultiple28Color: return "ic_fluent_coin_multiple_28_color"
     case .coinMultiple28Filled: return "ic_fluent_coin_multiple_28_filled"
+    default: break }
+    switch self {
     case .coinMultiple28Regular: return "ic_fluent_coin_multiple_28_regular"
     case .coinMultiple32Color: return "ic_fluent_coin_multiple_32_color"
     case .coinMultiple32Filled: return "ic_fluent_coin_multiple_32_filled"
@@ -25938,8 +26477,6 @@ import Foundation
     case .collectionsAdd24Filled: return "ic_fluent_collections_add_24_filled"
     case .collectionsAdd24Regular: return "ic_fluent_collections_add_24_regular"
     case .collectionsEmpty16Filled: return "ic_fluent_collections_empty_16_filled"
-    default: break }
-    switch self {
     case .collectionsEmpty16Regular: return "ic_fluent_collections_empty_16_regular"
     case .collectionsEmpty20Filled: return "ic_fluent_collections_empty_20_filled"
     case .collectionsEmpty20Regular: return "ic_fluent_collections_empty_20_regular"
@@ -25985,9 +26522,17 @@ import Foundation
     case .colorLine20Regular: return "ic_fluent_color_line_20_regular"
     case .colorLine24Filled: return "ic_fluent_color_line_24_filled"
     case .colorLine24Regular: return "ic_fluent_color_line_24_regular"
+    case .colorLine28Filled: return "ic_fluent_color_line_28_filled"
+    case .colorLine28Regular: return "ic_fluent_color_line_28_regular"
+    case .colorLine32Filled: return "ic_fluent_color_line_32_filled"
+    case .colorLine32Light: return "ic_fluent_color_line_32_light"
+    case .colorLine32Regular: return "ic_fluent_color_line_32_regular"
     case .colorLineAccent16Regular: return "ic_fluent_color_line_accent_16_regular"
     case .colorLineAccent20Regular: return "ic_fluent_color_line_accent_20_regular"
     case .colorLineAccent24Regular: return "ic_fluent_color_line_accent_24_regular"
+    case .colorLineAccent28Regular: return "ic_fluent_color_line_accent_28_regular"
+    case .colorLineAccent32Light: return "ic_fluent_color_line_accent_32_light"
+    case .colorLineAccent32Regular: return "ic_fluent_color_line_accent_32_regular"
     case .colorOff20Filled: return "ic_fluent_color_off_20_filled"
     case .colorOff20Regular: return "ic_fluent_color_off_20_regular"
     case .colorOff24Filled: return "ic_fluent_color_off_24_filled"
@@ -26008,6 +26553,8 @@ import Foundation
     case .column48Regular: return "ic_fluent_column_48_regular"
     case .columnArrowRight20Filled: return "ic_fluent_column_arrow_right_20_filled"
     case .columnArrowRight20Regular: return "ic_fluent_column_arrow_right_20_regular"
+    default: break }
+    switch self {
     case .columnDoubleCompare20Filled: return "ic_fluent_column_double_compare_20_filled"
     case .columnDoubleCompare20Regular: return "ic_fluent_column_double_compare_20_regular"
     case .columnEdit20Filled: return "ic_fluent_column_edit_20_filled"
@@ -26040,8 +26587,6 @@ import Foundation
     case .comment20Color: return "ic_fluent_comment_20_color"
     case .comment20Filled: return "ic_fluent_comment_20_filled"
     case .comment20Regular: return "ic_fluent_comment_20_regular"
-    default: break }
-    switch self {
     case .comment24Color: return "ic_fluent_comment_24_color"
     case .comment24Filled: return "ic_fluent_comment_24_filled"
     case .comment24Regular: return "ic_fluent_comment_24_regular"
@@ -26110,6 +26655,8 @@ import Foundation
     case .commentCheckmark12Regular: return "ic_fluent_comment_checkmark_12_regular"
     case .commentCheckmark16Filled: return "ic_fluent_comment_checkmark_16_filled"
     case .commentCheckmark16Regular: return "ic_fluent_comment_checkmark_16_regular"
+    default: break }
+    switch self {
     case .commentCheckmark20Filled: return "ic_fluent_comment_checkmark_20_filled"
     case .commentCheckmark20Regular: return "ic_fluent_comment_checkmark_20_regular"
     case .commentCheckmark24Filled: return "ic_fluent_comment_checkmark_24_filled"
@@ -26142,8 +26689,6 @@ import Foundation
     case .commentLink16Regular: return "ic_fluent_comment_link_16_regular"
     case .commentLink20Filled: return "ic_fluent_comment_link_20_filled"
     case .commentLink20Regular: return "ic_fluent_comment_link_20_regular"
-    default: break }
-    switch self {
     case .commentLink24Filled: return "ic_fluent_comment_link_24_filled"
     case .commentLink24Regular: return "ic_fluent_comment_link_24_regular"
     case .commentLink28Filled: return "ic_fluent_comment_link_28_filled"
@@ -26212,6 +26757,8 @@ import Foundation
     case .commentQuote20Filled: return "ic_fluent_comment_quote_20_filled"
     case .commentQuote20Regular: return "ic_fluent_comment_quote_20_regular"
     case .commentQuote24Filled: return "ic_fluent_comment_quote_24_filled"
+    default: break }
+    switch self {
     case .commentQuote24Regular: return "ic_fluent_comment_quote_24_regular"
     case .commentQuote28Filled: return "ic_fluent_comment_quote_28_filled"
     case .commentQuote28Regular: return "ic_fluent_comment_quote_28_regular"
@@ -26244,8 +26791,6 @@ import Foundation
     case .communicationShield24Filled: return "ic_fluent_communication_shield_24_filled"
     case .communicationShield24Regular: return "ic_fluent_communication_shield_24_regular"
     case .compassNorthwest16Filled: return "ic_fluent_compass_northwest_16_filled"
-    default: break }
-    switch self {
     case .compassNorthwest16Regular: return "ic_fluent_compass_northwest_16_regular"
     case .compassNorthwest20Filled: return "ic_fluent_compass_northwest_20_filled"
     case .compassNorthwest20Regular: return "ic_fluent_compass_northwest_20_regular"
@@ -26290,6 +26835,14 @@ import Foundation
     case .conferenceRoom28Regular: return "ic_fluent_conference_room_28_regular"
     case .conferenceRoom48Filled: return "ic_fluent_conference_room_48_filled"
     case .conferenceRoom48Regular: return "ic_fluent_conference_room_48_regular"
+    case .conferenceRoomSparkle16Filled: return "ic_fluent_conference_room_sparkle_16_filled"
+    case .conferenceRoomSparkle16Regular: return "ic_fluent_conference_room_sparkle_16_regular"
+    case .conferenceRoomSparkle20Filled: return "ic_fluent_conference_room_sparkle_20_filled"
+    case .conferenceRoomSparkle20Regular: return "ic_fluent_conference_room_sparkle_20_regular"
+    case .conferenceRoomSparkle24Filled: return "ic_fluent_conference_room_sparkle_24_filled"
+    case .conferenceRoomSparkle24Regular: return "ic_fluent_conference_room_sparkle_24_regular"
+    case .conferenceRoomSparkle28Filled: return "ic_fluent_conference_room_sparkle_28_filled"
+    case .conferenceRoomSparkle28Regular: return "ic_fluent_conference_room_sparkle_28_regular"
     case .connected16Filled: return "ic_fluent_connected_16_filled"
     case .connected16Regular: return "ic_fluent_connected_16_regular"
     case .connected20Filled: return "ic_fluent_connected_20_filled"
@@ -26306,6 +26859,8 @@ import Foundation
     case .connector16Regular: return "ic_fluent_connector_16_regular"
     case .connector20Filled: return "ic_fluent_connector_20_filled"
     case .connector20Regular: return "ic_fluent_connector_20_regular"
+    default: break }
+    switch self {
     case .connector24Filled: return "ic_fluent_connector_24_filled"
     case .connector24Regular: return "ic_fluent_connector_24_regular"
     case .contactCard16Color: return "ic_fluent_contact_card_16_color"
@@ -26346,8 +26901,6 @@ import Foundation
     case .contactCardGroup24Regular: return "ic_fluent_contact_card_group_24_regular"
     case .contactCardGroup28Filled: return "ic_fluent_contact_card_group_28_filled"
     case .contactCardGroup28Regular: return "ic_fluent_contact_card_group_28_regular"
-    default: break }
-    switch self {
     case .contactCardGroup48Filled: return "ic_fluent_contact_card_group_48_filled"
     case .contactCardGroup48Regular: return "ic_fluent_contact_card_group_48_regular"
     case .contactCardLink16Filled: return "ic_fluent_contact_card_link_16_filled"
@@ -26408,6 +26961,8 @@ import Foundation
     case .contractDownLeft16Filled: return "ic_fluent_contract_down_left_16_filled"
     case .contractDownLeft16Regular: return "ic_fluent_contract_down_left_16_regular"
     case .contractDownLeft20Filled: return "ic_fluent_contract_down_left_20_filled"
+    default: break }
+    switch self {
     case .contractDownLeft20Regular: return "ic_fluent_contract_down_left_20_regular"
     case .contractDownLeft24Filled: return "ic_fluent_contract_down_left_24_filled"
     case .contractDownLeft24Regular: return "ic_fluent_contract_down_left_24_regular"
@@ -26448,8 +27003,6 @@ import Foundation
     case .cookies32Filled: return "ic_fluent_cookies_32_filled"
     case .cookies32Regular: return "ic_fluent_cookies_32_regular"
     case .cookies48Filled: return "ic_fluent_cookies_48_filled"
-    default: break }
-    switch self {
     case .cookies48Regular: return "ic_fluent_cookies_48_regular"
     case .copy16Filled: return "ic_fluent_copy_16_filled"
     case .copy16Regular: return "ic_fluent_copy_16_regular"
@@ -26510,6 +27063,8 @@ import Foundation
     case .creditCardClock24Regular: return "ic_fluent_credit_card_clock_24_regular"
     case .creditCardClock28Filled: return "ic_fluent_credit_card_clock_28_filled"
     case .creditCardClock28Regular: return "ic_fluent_credit_card_clock_28_regular"
+    default: break }
+    switch self {
     case .creditCardClock32Filled: return "ic_fluent_credit_card_clock_32_filled"
     case .creditCardClock32Regular: return "ic_fluent_credit_card_clock_32_regular"
     case .creditCardPerson20Filled: return "ic_fluent_credit_card_person_20_filled"
@@ -26550,8 +27105,6 @@ import Foundation
     case .cropSparkle24Filled: return "ic_fluent_crop_sparkle_24_filled"
     case .cropSparkle24Regular: return "ic_fluent_crop_sparkle_24_regular"
     case .crown16Filled: return "ic_fluent_crown_16_filled"
-    default: break }
-    switch self {
     case .crown16Regular: return "ic_fluent_crown_16_regular"
     case .crown20Filled: return "ic_fluent_crown_20_filled"
     case .crown20Regular: return "ic_fluent_crown_20_regular"
@@ -26612,6 +27165,8 @@ import Foundation
     case .cubeSync24Filled: return "ic_fluent_cube_sync_24_filled"
     case .cubeSync24Regular: return "ic_fluent_cube_sync_24_regular"
     case .cubeTree20Filled: return "ic_fluent_cube_tree_20_filled"
+    default: break }
+    switch self {
     case .cubeTree20Regular: return "ic_fluent_cube_tree_20_regular"
     case .cubeTree24Filled: return "ic_fluent_cube_tree_24_filled"
     case .cubeTree24Regular: return "ic_fluent_cube_tree_24_regular"
@@ -26652,8 +27207,6 @@ import Foundation
     case .cursorHover28Regular: return "ic_fluent_cursor_hover_28_regular"
     case .cursorHover32Filled: return "ic_fluent_cursor_hover_32_filled"
     case .cursorHover32Regular: return "ic_fluent_cursor_hover_32_regular"
-    default: break }
-    switch self {
     case .cursorHover48Filled: return "ic_fluent_cursor_hover_48_filled"
     case .cursorHover48Regular: return "ic_fluent_cursor_hover_48_regular"
     case .cursorHoverOff16Filled: return "ic_fluent_cursor_hover_off_16_filled"
@@ -26714,6 +27267,8 @@ import Foundation
     case .dataBarVertical28Regular: return "ic_fluent_data_bar_vertical_28_regular"
     case .dataBarVertical32Filled: return "ic_fluent_data_bar_vertical_32_filled"
     case .dataBarVertical32Regular: return "ic_fluent_data_bar_vertical_32_regular"
+    default: break }
+    switch self {
     case .dataBarVerticalAdd20Filled: return "ic_fluent_data_bar_vertical_add_20_filled"
     case .dataBarVerticalAdd20Regular: return "ic_fluent_data_bar_vertical_add_20_regular"
     case .dataBarVerticalAdd24Filled: return "ic_fluent_data_bar_vertical_add_24_filled"
@@ -26754,8 +27309,6 @@ import Foundation
     case .dataFunnel20Filled: return "ic_fluent_data_funnel_20_filled"
     case .dataFunnel20Regular: return "ic_fluent_data_funnel_20_regular"
     case .dataFunnel24Filled: return "ic_fluent_data_funnel_24_filled"
-    default: break }
-    switch self {
     case .dataFunnel24Regular: return "ic_fluent_data_funnel_24_regular"
     case .dataHistogram16Filled: return "ic_fluent_data_histogram_16_filled"
     case .dataHistogram16Regular: return "ic_fluent_data_histogram_16_regular"
@@ -26816,6 +27369,8 @@ import Foundation
     case .dataTrending16Regular: return "ic_fluent_data_trending_16_regular"
     case .dataTrending20Color: return "ic_fluent_data_trending_20_color"
     case .dataTrending20Filled: return "ic_fluent_data_trending_20_filled"
+    default: break }
+    switch self {
     case .dataTrending20Regular: return "ic_fluent_data_trending_20_regular"
     case .dataTrending24Color: return "ic_fluent_data_trending_24_color"
     case .dataTrending24Filled: return "ic_fluent_data_trending_24_filled"
@@ -26856,8 +27411,6 @@ import Foundation
     case .dataUsageEdit20Filled: return "ic_fluent_data_usage_edit_20_filled"
     case .dataUsageEdit20Regular: return "ic_fluent_data_usage_edit_20_regular"
     case .dataUsageEdit24Filled: return "ic_fluent_data_usage_edit_24_filled"
-    default: break }
-    switch self {
     case .dataUsageEdit24Regular: return "ic_fluent_data_usage_edit_24_regular"
     case .dataUsageSettings16Filled: return "ic_fluent_data_usage_settings_16_filled"
     case .dataUsageSettings16Regular: return "ic_fluent_data_usage_settings_16_regular"
@@ -26918,6 +27471,8 @@ import Foundation
     case .databaseCheckmark24Regular: return "ic_fluent_database_checkmark_24_regular"
     case .databaseLightning20Filled: return "ic_fluent_database_lightning_20_filled"
     case .databaseLightning20Regular: return "ic_fluent_database_lightning_20_regular"
+    default: break }
+    switch self {
     case .databaseLink20Filled: return "ic_fluent_database_link_20_filled"
     case .databaseLink20Regular: return "ic_fluent_database_link_20_regular"
     case .databaseLink24Filled: return "ic_fluent_database_link_24_filled"
@@ -26958,8 +27513,6 @@ import Foundation
     case .decimalArrowLeft20Regular: return "ic_fluent_decimal_arrow_left_20_regular"
     case .decimalArrowLeft24Filled: return "ic_fluent_decimal_arrow_left_24_filled"
     case .decimalArrowLeft24Regular: return "ic_fluent_decimal_arrow_left_24_regular"
-    default: break }
-    switch self {
     case .decimalArrowRight20Filled: return "ic_fluent_decimal_arrow_right_20_filled"
     case .decimalArrowRight20Regular: return "ic_fluent_decimal_arrow_right_20_regular"
     case .decimalArrowRight24Filled: return "ic_fluent_decimal_arrow_right_24_filled"
@@ -27020,6 +27573,8 @@ import Foundation
     case .designIdeas28Filled: return "ic_fluent_design_ideas_28_filled"
     case .designIdeas28Regular: return "ic_fluent_design_ideas_28_regular"
     case .designIdeas32Color: return "ic_fluent_design_ideas_32_color"
+    default: break }
+    switch self {
     case .designIdeas32Filled: return "ic_fluent_design_ideas_32_filled"
     case .designIdeas32Regular: return "ic_fluent_design_ideas_32_regular"
     case .designIdeas48Color: return "ic_fluent_design_ideas_48_color"
@@ -27060,8 +27615,6 @@ import Foundation
     case .deskMultipleCheckmark28Filled: return "ic_fluent_desk_multiple_checkmark_28_filled"
     case .deskMultipleCheckmark28Regular: return "ic_fluent_desk_multiple_checkmark_28_regular"
     case .deskSparkle16Filled: return "ic_fluent_desk_sparkle_16_filled"
-    default: break }
-    switch self {
     case .deskSparkle16Regular: return "ic_fluent_desk_sparkle_16_regular"
     case .deskSparkle20Filled: return "ic_fluent_desk_sparkle_20_filled"
     case .deskSparkle20Regular: return "ic_fluent_desk_sparkle_20_regular"
@@ -27122,11 +27675,19 @@ import Foundation
     case .desktopCursor28Filled: return "ic_fluent_desktop_cursor_28_filled"
     case .desktopCursor28Regular: return "ic_fluent_desktop_cursor_28_regular"
     case .desktopEdit16Filled: return "ic_fluent_desktop_edit_16_filled"
+    default: break }
+    switch self {
     case .desktopEdit16Regular: return "ic_fluent_desktop_edit_16_regular"
     case .desktopEdit20Filled: return "ic_fluent_desktop_edit_20_filled"
     case .desktopEdit20Regular: return "ic_fluent_desktop_edit_20_regular"
     case .desktopEdit24Filled: return "ic_fluent_desktop_edit_24_filled"
     case .desktopEdit24Regular: return "ic_fluent_desktop_edit_24_regular"
+    case .desktopEdit28Filled: return "ic_fluent_desktop_edit_28_filled"
+    case .desktopEdit28Regular: return "ic_fluent_desktop_edit_28_regular"
+    case .desktopEdit32Filled: return "ic_fluent_desktop_edit_32_filled"
+    case .desktopEdit32Regular: return "ic_fluent_desktop_edit_32_regular"
+    case .desktopEdit48Filled: return "ic_fluent_desktop_edit_48_filled"
+    case .desktopEdit48Regular: return "ic_fluent_desktop_edit_48_regular"
     case .desktopFlow20Filled: return "ic_fluent_desktop_flow_20_filled"
     case .desktopFlow20Regular: return "ic_fluent_desktop_flow_20_regular"
     case .desktopFlow24Filled: return "ic_fluent_desktop_flow_24_filled"
@@ -27162,8 +27723,6 @@ import Foundation
     case .desktopPulse32Filled: return "ic_fluent_desktop_pulse_32_filled"
     case .desktopPulse32Regular: return "ic_fluent_desktop_pulse_32_regular"
     case .desktopPulse48Filled: return "ic_fluent_desktop_pulse_48_filled"
-    default: break }
-    switch self {
     case .desktopPulse48Regular: return "ic_fluent_desktop_pulse_48_regular"
     case .desktopSignal20Filled: return "ic_fluent_desktop_signal_20_filled"
     case .desktopSignal20Regular: return "ic_fluent_desktop_signal_20_regular"
@@ -27218,7 +27777,13 @@ import Foundation
     case .deviceEq32Filled: return "ic_fluent_device_eq_32_filled"
     case .deviceEq32Regular: return "ic_fluent_device_eq_32_regular"
     case .deviceEq48Filled: return "ic_fluent_device_eq_48_filled"
+    default: break }
+    switch self {
     case .deviceEq48Regular: return "ic_fluent_device_eq_48_regular"
+    case .deviceEqChevronDown20Filled: return "ic_fluent_device_eq_chevron_down_20_filled"
+    case .deviceEqChevronDown20Regular: return "ic_fluent_device_eq_chevron_down_20_regular"
+    case .deviceEqChevronDown24Filled: return "ic_fluent_device_eq_chevron_down_24_filled"
+    case .deviceEqChevronDown24Regular: return "ic_fluent_device_eq_chevron_down_24_regular"
     case .deviceMeetingRoom16Filled: return "ic_fluent_device_meeting_room_16_filled"
     case .deviceMeetingRoom16Regular: return "ic_fluent_device_meeting_room_16_regular"
     case .deviceMeetingRoom20Filled: return "ic_fluent_device_meeting_room_20_filled"
@@ -27264,8 +27829,6 @@ import Foundation
     case .deviceMeetingRoomMicrophoneBelow20Filled: return "ic_fluent_device_meeting_room_microphone_below_20_filled"
     case .deviceMeetingRoomMicrophoneBelow20Regular: return "ic_fluent_device_meeting_room_microphone_below_20_regular"
     case .deviceMeetingRoomRemote16Filled: return "ic_fluent_device_meeting_room_remote_16_filled"
-    default: break }
-    switch self {
     case .deviceMeetingRoomRemote16Regular: return "ic_fluent_device_meeting_room_remote_16_regular"
     case .deviceMeetingRoomRemote20Filled: return "ic_fluent_device_meeting_room_remote_20_filled"
     case .deviceMeetingRoomRemote20Regular: return "ic_fluent_device_meeting_room_remote_20_regular"
@@ -27316,6 +27879,8 @@ import Foundation
     case .diamondDismiss12Filled: return "ic_fluent_diamond_dismiss_12_filled"
     case .diamondDismiss12Regular: return "ic_fluent_diamond_dismiss_12_regular"
     case .diamondDismiss16Filled: return "ic_fluent_diamond_dismiss_16_filled"
+    default: break }
+    switch self {
     case .diamondDismiss16Regular: return "ic_fluent_diamond_dismiss_16_regular"
     case .diamondDismiss20Filled: return "ic_fluent_diamond_dismiss_20_filled"
     case .diamondDismiss20Regular: return "ic_fluent_diamond_dismiss_20_regular"
@@ -27366,8 +27931,6 @@ import Foundation
     case .dismiss20Filled: return "ic_fluent_dismiss_20_filled"
     case .dismiss20Regular: return "ic_fluent_dismiss_20_regular"
     case .dismiss24Filled: return "ic_fluent_dismiss_24_filled"
-    default: break }
-    switch self {
     case .dismiss24Regular: return "ic_fluent_dismiss_24_regular"
     case .dismiss28Filled: return "ic_fluent_dismiss_28_filled"
     case .dismiss28Regular: return "ic_fluent_dismiss_28_regular"
@@ -27418,6 +27981,8 @@ import Foundation
     case .diversity20Color: return "ic_fluent_diversity_20_color"
     case .diversity20Filled: return "ic_fluent_diversity_20_filled"
     case .diversity20Regular: return "ic_fluent_diversity_20_regular"
+    default: break }
+    switch self {
     case .diversity24Color: return "ic_fluent_diversity_24_color"
     case .diversity24Filled: return "ic_fluent_diversity_24_filled"
     case .diversity24Regular: return "ic_fluent_diversity_24_regular"
@@ -27427,6 +27992,13 @@ import Foundation
     case .diversity48Color: return "ic_fluent_diversity_48_color"
     case .diversity48Filled: return "ic_fluent_diversity_48_filled"
     case .diversity48Regular: return "ic_fluent_diversity_48_regular"
+    case .dividerHorizontalText16Filled: return "ic_fluent_divider_horizontal_text_16_filled"
+    case .dividerHorizontalText16Regular: return "ic_fluent_divider_horizontal_text_16_regular"
+    case .dividerHorizontalText20Filled: return "ic_fluent_divider_horizontal_text_20_filled"
+    case .dividerHorizontalText20Regular: return "ic_fluent_divider_horizontal_text_20_regular"
+    case .dividerHorizontalText24Filled: return "ic_fluent_divider_horizontal_text_24_filled"
+    case .dividerHorizontalText24Light: return "ic_fluent_divider_horizontal_text_24_light"
+    case .dividerHorizontalText24Regular: return "ic_fluent_divider_horizontal_text_24_regular"
     case .dividerShort16Filled: return "ic_fluent_divider_short_16_filled"
     case .dividerShort16Regular: return "ic_fluent_divider_short_16_regular"
     case .dividerShort20Filled: return "ic_fluent_divider_short_20_filled"
@@ -27468,8 +28040,6 @@ import Foundation
     case .document16Color: return "ic_fluent_document_16_color"
     case .document16Filled: return "ic_fluent_document_16_filled"
     case .document16Regular: return "ic_fluent_document_16_regular"
-    default: break }
-    switch self {
     case .document20Color: return "ic_fluent_document_20_color"
     case .document20Filled: return "ic_fluent_document_20_filled"
     case .document20Regular: return "ic_fluent_document_20_regular"
@@ -27513,6 +28083,8 @@ import Foundation
     case .documentArrowDownOff20Filled: return "ic_fluent_document_arrow_down_off_20_filled"
     case .documentArrowDownOff20Regular: return "ic_fluent_document_arrow_down_off_20_regular"
     case .documentArrowDownOff24Filled: return "ic_fluent_document_arrow_down_off_24_filled"
+    default: break }
+    switch self {
     case .documentArrowDownOff24Regular: return "ic_fluent_document_arrow_down_off_24_regular"
     case .documentArrowLeft16Filled: return "ic_fluent_document_arrow_left_16_filled"
     case .documentArrowLeft16Regular: return "ic_fluent_document_arrow_left_16_regular"
@@ -27570,8 +28142,6 @@ import Foundation
     case .documentBulletListArrowLeft20Regular: return "ic_fluent_document_bullet_list_arrow_left_20_regular"
     case .documentBulletListArrowLeft24Filled: return "ic_fluent_document_bullet_list_arrow_left_24_filled"
     case .documentBulletListArrowLeft24Regular: return "ic_fluent_document_bullet_list_arrow_left_24_regular"
-    default: break }
-    switch self {
     case .documentBulletListClock20Filled: return "ic_fluent_document_bullet_list_clock_20_filled"
     case .documentBulletListClock20Regular: return "ic_fluent_document_bullet_list_clock_20_regular"
     case .documentBulletListClock24Filled: return "ic_fluent_document_bullet_list_clock_24_filled"
@@ -27608,9 +28178,15 @@ import Foundation
     case .documentChevronDouble24Regular: return "ic_fluent_document_chevron_double_24_regular"
     case .documentCode16Filled: return "ic_fluent_document_code_16_filled"
     case .documentCode16Regular: return "ic_fluent_document_code_16_regular"
+    case .documentCode20Filled: return "ic_fluent_document_code_20_filled"
+    case .documentCode20Regular: return "ic_fluent_document_code_20_regular"
+    case .documentCode24Filled: return "ic_fluent_document_code_24_filled"
+    case .documentCode24Regular: return "ic_fluent_document_code_24_regular"
     case .documentContract16Filled: return "ic_fluent_document_contract_16_filled"
     case .documentContract16Regular: return "ic_fluent_document_contract_16_regular"
     case .documentCopy16Filled: return "ic_fluent_document_copy_16_filled"
+    default: break }
+    switch self {
     case .documentCopy16Regular: return "ic_fluent_document_copy_16_regular"
     case .documentCopy20Filled: return "ic_fluent_document_copy_20_filled"
     case .documentCopy20Regular: return "ic_fluent_document_copy_20_regular"
@@ -27672,8 +28248,6 @@ import Foundation
     case .documentDismiss24Regular: return "ic_fluent_document_dismiss_24_regular"
     case .documentDismiss48Filled: return "ic_fluent_document_dismiss_48_filled"
     case .documentDismiss48Regular: return "ic_fluent_document_dismiss_48_regular"
-    default: break }
-    switch self {
     case .documentEdit16Color: return "ic_fluent_document_edit_16_color"
     case .documentEdit16Filled: return "ic_fluent_document_edit_16_filled"
     case .documentEdit16Regular: return "ic_fluent_document_edit_16_regular"
@@ -27693,6 +28267,8 @@ import Foundation
     case .documentError20Regular: return "ic_fluent_document_error_20_regular"
     case .documentError24Filled: return "ic_fluent_document_error_24_filled"
     case .documentError24Regular: return "ic_fluent_document_error_24_regular"
+    case .documentExcel20Filled: return "ic_fluent_document_excel_20_filled"
+    case .documentExcel20Regular: return "ic_fluent_document_excel_20_regular"
     case .documentFit16Filled: return "ic_fluent_document_fit_16_filled"
     case .documentFit16Regular: return "ic_fluent_document_fit_16_regular"
     case .documentFit20Filled: return "ic_fluent_document_fit_20_filled"
@@ -27711,6 +28287,8 @@ import Foundation
     case .documentFolder20Regular: return "ic_fluent_document_folder_20_regular"
     case .documentFolder24Color: return "ic_fluent_document_folder_24_color"
     case .documentFolder24Filled: return "ic_fluent_document_folder_24_filled"
+    default: break }
+    switch self {
     case .documentFolder24Regular: return "ic_fluent_document_folder_24_regular"
     case .documentFolder28Filled: return "ic_fluent_document_folder_28_filled"
     case .documentFolder28Regular: return "ic_fluent_document_folder_28_regular"
@@ -27774,8 +28352,6 @@ import Foundation
     case .documentHeart24Regular: return "ic_fluent_document_heart_24_regular"
     case .documentHeartPulse20Filled: return "ic_fluent_document_heart_pulse_20_filled"
     case .documentHeartPulse20Regular: return "ic_fluent_document_heart_pulse_20_regular"
-    default: break }
-    switch self {
     case .documentHeartPulse24Filled: return "ic_fluent_document_heart_pulse_24_filled"
     case .documentHeartPulse24Regular: return "ic_fluent_document_heart_pulse_24_regular"
     case .documentImage16Filled: return "ic_fluent_document_image_16_filled"
@@ -27813,6 +28389,8 @@ import Foundation
     case .documentLandscapeSplitHint24Filled: return "ic_fluent_document_landscape_split_hint_24_filled"
     case .documentLandscapeSplitHint24Regular: return "ic_fluent_document_landscape_split_hint_24_regular"
     case .documentLightning16Filled: return "ic_fluent_document_lightning_16_filled"
+    default: break }
+    switch self {
     case .documentLightning16Regular: return "ic_fluent_document_lightning_16_regular"
     case .documentLightning20Filled: return "ic_fluent_document_lightning_20_filled"
     case .documentLightning20Regular: return "ic_fluent_document_lightning_20_regular"
@@ -27857,6 +28435,8 @@ import Foundation
     case .documentMarkdown16Regular: return "ic_fluent_document_markdown_16_regular"
     case .documentMarkdown20Filled: return "ic_fluent_document_markdown_20_filled"
     case .documentMarkdown20Regular: return "ic_fluent_document_markdown_20_regular"
+    case .documentMarkdown24Filled: return "ic_fluent_document_markdown_24_filled"
+    case .documentMarkdown24Regular: return "ic_fluent_document_markdown_24_regular"
     case .documentMention16Filled: return "ic_fluent_document_mention_16_filled"
     case .documentMention16Regular: return "ic_fluent_document_mention_16_regular"
     case .documentMention20Filled: return "ic_fluent_document_mention_20_filled"
@@ -27876,8 +28456,6 @@ import Foundation
     case .documentMultiplePercent20Filled: return "ic_fluent_document_multiple_percent_20_filled"
     case .documentMultiplePercent20Regular: return "ic_fluent_document_multiple_percent_20_regular"
     case .documentMultiplePercent24Filled: return "ic_fluent_document_multiple_percent_24_filled"
-    default: break }
-    switch self {
     case .documentMultiplePercent24Regular: return "ic_fluent_document_multiple_percent_24_regular"
     case .documentMultipleProhibited20Filled: return "ic_fluent_document_multiple_prohibited_20_filled"
     case .documentMultipleProhibited20Regular: return "ic_fluent_document_multiple_prohibited_20_regular"
@@ -27905,7 +28483,16 @@ import Foundation
     case .documentOnePageAdd20Regular: return "ic_fluent_document_one_page_add_20_regular"
     case .documentOnePageAdd24Filled: return "ic_fluent_document_one_page_add_24_filled"
     case .documentOnePageAdd24Regular: return "ic_fluent_document_one_page_add_24_regular"
+    case .documentOnePageArrowDown16Filled: return "ic_fluent_document_one_page_arrow_down_16_filled"
+    case .documentOnePageArrowDown16Regular: return "ic_fluent_document_one_page_arrow_down_16_regular"
+    case .documentOnePageArrowDown20Filled: return "ic_fluent_document_one_page_arrow_down_20_filled"
+    case .documentOnePageArrowDown20Regular: return "ic_fluent_document_one_page_arrow_down_20_regular"
+    case .documentOnePageArrowDown24Filled: return "ic_fluent_document_one_page_arrow_down_24_filled"
+    case .documentOnePageArrowDown24Light: return "ic_fluent_document_one_page_arrow_down_24_light"
+    case .documentOnePageArrowDown24Regular: return "ic_fluent_document_one_page_arrow_down_24_regular"
     case .documentOnePageBeaker16Filled: return "ic_fluent_document_one_page_beaker_16_filled"
+    default: break }
+    switch self {
     case .documentOnePageBeaker16Regular: return "ic_fluent_document_one_page_beaker_16_regular"
     case .documentOnePageColumns20Filled: return "ic_fluent_document_one_page_columns_20_filled"
     case .documentOnePageColumns20Regular: return "ic_fluent_document_one_page_columns_20_regular"
@@ -27978,8 +28565,6 @@ import Foundation
     case .documentPageTopCenter24Filled: return "ic_fluent_document_page_top_center_24_filled"
     case .documentPageTopCenter24Regular: return "ic_fluent_document_page_top_center_24_regular"
     case .documentPageTopLeft20Filled: return "ic_fluent_document_page_top_left_20_filled"
-    default: break }
-    switch self {
     case .documentPageTopLeft20Regular: return "ic_fluent_document_page_top_left_20_regular"
     case .documentPageTopLeft24Filled: return "ic_fluent_document_page_top_left_24_filled"
     case .documentPageTopLeft24Regular: return "ic_fluent_document_page_top_left_24_regular"
@@ -28008,7 +28593,11 @@ import Foundation
     case .documentPill20Filled: return "ic_fluent_document_pill_20_filled"
     case .documentPill20Regular: return "ic_fluent_document_pill_20_regular"
     case .documentPill24Filled: return "ic_fluent_document_pill_24_filled"
+    default: break }
+    switch self {
     case .documentPill24Regular: return "ic_fluent_document_pill_24_regular"
+    case .documentPowerpoint20Filled: return "ic_fluent_document_powerpoint_20_filled"
+    case .documentPowerpoint20Regular: return "ic_fluent_document_powerpoint_20_regular"
     case .documentPrint20Filled: return "ic_fluent_document_print_20_filled"
     case .documentPrint20Regular: return "ic_fluent_document_print_20_regular"
     case .documentPrint24Filled: return "ic_fluent_document_print_24_filled"
@@ -28070,6 +28659,7 @@ import Foundation
     case .documentSearch20Filled: return "ic_fluent_document_search_20_filled"
     case .documentSearch20Regular: return "ic_fluent_document_search_20_regular"
     case .documentSearch24Filled: return "ic_fluent_document_search_24_filled"
+    case .documentSearch24Light: return "ic_fluent_document_search_24_light"
     case .documentSearch24Regular: return "ic_fluent_document_search_24_regular"
     case .documentSearch32Filled: return "ic_fluent_document_search_32_filled"
     case .documentSearch32Regular: return "ic_fluent_document_search_32_regular"
@@ -28080,8 +28670,6 @@ import Foundation
     case .documentSignature16Filled: return "ic_fluent_document_signature_16_filled"
     case .documentSignature16Regular: return "ic_fluent_document_signature_16_regular"
     case .documentSignature20Filled: return "ic_fluent_document_signature_20_filled"
-    default: break }
-    switch self {
     case .documentSignature20Regular: return "ic_fluent_document_signature_20_regular"
     case .documentSignature24Filled: return "ic_fluent_document_signature_24_filled"
     case .documentSignature24Regular: return "ic_fluent_document_signature_24_regular"
@@ -28107,6 +28695,8 @@ import Foundation
     case .documentSparkle32Regular: return "ic_fluent_document_sparkle_32_regular"
     case .documentSparkle48Filled: return "ic_fluent_document_sparkle_48_filled"
     case .documentSparkle48Light: return "ic_fluent_document_sparkle_48_light"
+    default: break }
+    switch self {
     case .documentSparkle48Regular: return "ic_fluent_document_sparkle_48_regular"
     case .documentSplitHint16Filled: return "ic_fluent_document_split_hint_16_filled"
     case .documentSplitHint16Regular: return "ic_fluent_document_split_hint_16_regular"
@@ -28182,8 +28772,6 @@ import Foundation
     case .documentText20Regular: return "ic_fluent_document_text_20_regular"
     case .documentText24Color: return "ic_fluent_document_text_24_color"
     case .documentText24Filled: return "ic_fluent_document_text_24_filled"
-    default: break }
-    switch self {
     case .documentText24Regular: return "ic_fluent_document_text_24_regular"
     case .documentText28Color: return "ic_fluent_document_text_28_color"
     case .documentText28Filled: return "ic_fluent_document_text_28_filled"
@@ -28209,6 +28797,8 @@ import Foundation
     case .documentTextExtract32Filled: return "ic_fluent_document_text_extract_32_filled"
     case .documentTextExtract32Regular: return "ic_fluent_document_text_extract_32_regular"
     case .documentTextExtract48Filled: return "ic_fluent_document_text_extract_48_filled"
+    default: break }
+    switch self {
     case .documentTextExtract48Regular: return "ic_fluent_document_text_extract_48_regular"
     case .documentTextLink20Filled: return "ic_fluent_document_text_link_20_filled"
     case .documentTextLink20Regular: return "ic_fluent_document_text_link_20_regular"
@@ -28218,12 +28808,23 @@ import Foundation
     case .documentTextToolbox20Regular: return "ic_fluent_document_text_toolbox_20_regular"
     case .documentTextToolbox24Filled: return "ic_fluent_document_text_toolbox_24_filled"
     case .documentTextToolbox24Regular: return "ic_fluent_document_text_toolbox_24_regular"
+    case .documentTheme16Filled: return "ic_fluent_document_theme_16_filled"
+    case .documentTheme16Regular: return "ic_fluent_document_theme_16_regular"
+    case .documentTheme20Filled: return "ic_fluent_document_theme_20_filled"
+    case .documentTheme20Regular: return "ic_fluent_document_theme_20_regular"
+    case .documentTheme24Filled: return "ic_fluent_document_theme_24_filled"
+    case .documentTheme24Light: return "ic_fluent_document_theme_24_light"
+    case .documentTheme24Regular: return "ic_fluent_document_theme_24_regular"
     case .documentToolbox20Filled: return "ic_fluent_document_toolbox_20_filled"
     case .documentToolbox20Regular: return "ic_fluent_document_toolbox_20_regular"
     case .documentToolbox24Filled: return "ic_fluent_document_toolbox_24_filled"
     case .documentToolbox24Regular: return "ic_fluent_document_toolbox_24_regular"
     case .documentTs16Filled: return "ic_fluent_document_ts_16_filled"
     case .documentTs16Regular: return "ic_fluent_document_ts_16_regular"
+    case .documentTs20Filled: return "ic_fluent_document_ts_20_filled"
+    case .documentTs20Regular: return "ic_fluent_document_ts_20_regular"
+    case .documentTs24Filled: return "ic_fluent_document_ts_24_filled"
+    case .documentTs24Regular: return "ic_fluent_document_ts_24_regular"
     case .documentVb16Filled: return "ic_fluent_document_vb_16_filled"
     case .documentVb16Regular: return "ic_fluent_document_vb_16_regular"
     case .documentWidth20Filled: return "ic_fluent_document_width_20_filled"
@@ -28277,6 +28878,13 @@ import Foundation
     case .doorArrowRight32Filled: return "ic_fluent_door_arrow_right_32_filled"
     case .doorArrowRight32Light: return "ic_fluent_door_arrow_right_32_light"
     case .doorArrowRight32Regular: return "ic_fluent_door_arrow_right_32_regular"
+    case .doorSearch16Filled: return "ic_fluent_door_search_16_filled"
+    case .doorSearch16Regular: return "ic_fluent_door_search_16_regular"
+    case .doorSearch20Filled: return "ic_fluent_door_search_20_filled"
+    case .doorSearch20Regular: return "ic_fluent_door_search_20_regular"
+    case .doorSearch24Filled: return "ic_fluent_door_search_24_filled"
+    case .doorSearch24Light: return "ic_fluent_door_search_24_light"
+    case .doorSearch24Regular: return "ic_fluent_door_search_24_regular"
     case .doorTag20Filled: return "ic_fluent_door_tag_20_filled"
     case .doorTag20Regular: return "ic_fluent_door_tag_20_regular"
     case .doorTag24Filled: return "ic_fluent_door_tag_24_filled"
@@ -28284,8 +28892,6 @@ import Foundation
     case .doubleSwipeDown20Filled: return "ic_fluent_double_swipe_down_20_filled"
     case .doubleSwipeDown20Regular: return "ic_fluent_double_swipe_down_20_regular"
     case .doubleSwipeDown24Filled: return "ic_fluent_double_swipe_down_24_filled"
-    default: break }
-    switch self {
     case .doubleSwipeDown24Regular: return "ic_fluent_double_swipe_down_24_regular"
     case .doubleSwipeUp20Filled: return "ic_fluent_double_swipe_up_20_filled"
     case .doubleSwipeUp20Regular: return "ic_fluent_double_swipe_up_20_regular"
@@ -28293,6 +28899,8 @@ import Foundation
     case .doubleSwipeUp24Regular: return "ic_fluent_double_swipe_up_24_regular"
     case .doubleTapSwipeDown16Filled: return "ic_fluent_double_tap_swipe_down_16_filled"
     case .doubleTapSwipeDown16Regular: return "ic_fluent_double_tap_swipe_down_16_regular"
+    default: break }
+    switch self {
     case .doubleTapSwipeDown20Filled: return "ic_fluent_double_tap_swipe_down_20_filled"
     case .doubleTapSwipeDown20Regular: return "ic_fluent_double_tap_swipe_down_20_regular"
     case .doubleTapSwipeDown24Filled: return "ic_fluent_double_tap_swipe_down_24_filled"
@@ -28322,9 +28930,12 @@ import Foundation
     case .drawImage20Regular: return "ic_fluent_draw_image_20_regular"
     case .drawImage24Filled: return "ic_fluent_draw_image_24_filled"
     case .drawImage24Regular: return "ic_fluent_draw_image_24_regular"
+    case .drawShape16Filled: return "ic_fluent_draw_shape_16_filled"
+    case .drawShape16Regular: return "ic_fluent_draw_shape_16_regular"
     case .drawShape20Filled: return "ic_fluent_draw_shape_20_filled"
     case .drawShape20Regular: return "ic_fluent_draw_shape_20_regular"
     case .drawShape24Filled: return "ic_fluent_draw_shape_24_filled"
+    case .drawShape24Light: return "ic_fluent_draw_shape_24_light"
     case .drawShape24Regular: return "ic_fluent_draw_shape_24_regular"
     case .drawText20Filled: return "ic_fluent_draw_text_20_filled"
     case .drawText20Regular: return "ic_fluent_draw_text_20_regular"
@@ -28386,12 +28997,12 @@ import Foundation
     case .drinkToGo24Regular: return "ic_fluent_drink_to_go_24_regular"
     case .drinkWine16Filled: return "ic_fluent_drink_wine_16_filled"
     case .drinkWine16Regular: return "ic_fluent_drink_wine_16_regular"
-    default: break }
-    switch self {
     case .drinkWine20Filled: return "ic_fluent_drink_wine_20_filled"
     case .drinkWine20Regular: return "ic_fluent_drink_wine_20_regular"
     case .drinkWine24Filled: return "ic_fluent_drink_wine_24_filled"
     case .drinkWine24Regular: return "ic_fluent_drink_wine_24_regular"
+    default: break }
+    switch self {
     case .driveTrain20Filled: return "ic_fluent_drive_train_20_filled"
     case .driveTrain20Regular: return "ic_fluent_drive_train_20_regular"
     case .driveTrain24Filled: return "ic_fluent_drive_train_24_filled"
@@ -28488,12 +29099,12 @@ import Foundation
     case .dualScreenUpdate24Regular: return "ic_fluent_dual_screen_update_24_regular"
     case .dualScreenVerticalScroll20Filled: return "ic_fluent_dual_screen_vertical_scroll_20_filled"
     case .dualScreenVerticalScroll20Regular: return "ic_fluent_dual_screen_vertical_scroll_20_regular"
-    default: break }
-    switch self {
     case .dualScreenVerticalScroll24Filled: return "ic_fluent_dual_screen_vertical_scroll_24_filled"
     case .dualScreenVerticalScroll24Regular: return "ic_fluent_dual_screen_vertical_scroll_24_regular"
     case .dualScreenVibrate20Filled: return "ic_fluent_dual_screen_vibrate_20_filled"
     case .dualScreenVibrate20Regular: return "ic_fluent_dual_screen_vibrate_20_regular"
+    default: break }
+    switch self {
     case .dualScreenVibrate24Filled: return "ic_fluent_dual_screen_vibrate_24_filled"
     case .dualScreenVibrate24Regular: return "ic_fluent_dual_screen_vibrate_24_regular"
     case .dumbbell16Filled: return "ic_fluent_dumbbell_16_filled"
@@ -28590,12 +29201,12 @@ import Foundation
     case .editProhibited16Filled: return "ic_fluent_edit_prohibited_16_filled"
     case .editProhibited16Regular: return "ic_fluent_edit_prohibited_16_regular"
     case .editProhibited20Filled: return "ic_fluent_edit_prohibited_20_filled"
-    default: break }
-    switch self {
     case .editProhibited20Regular: return "ic_fluent_edit_prohibited_20_regular"
     case .editProhibited24Filled: return "ic_fluent_edit_prohibited_24_filled"
     case .editProhibited24Regular: return "ic_fluent_edit_prohibited_24_regular"
     case .editProhibited28Filled: return "ic_fluent_edit_prohibited_28_filled"
+    default: break }
+    switch self {
     case .editProhibited28Regular: return "ic_fluent_edit_prohibited_28_regular"
     case .editProhibited32Filled: return "ic_fluent_edit_prohibited_32_filled"
     case .editProhibited32Regular: return "ic_fluent_edit_prohibited_32_regular"
@@ -28692,12 +29303,12 @@ import Foundation
     case .emojiMeme24Regular: return "ic_fluent_emoji_meme_24_regular"
     case .emojiMultiple20Filled: return "ic_fluent_emoji_multiple_20_filled"
     case .emojiMultiple20Regular: return "ic_fluent_emoji_multiple_20_regular"
-    default: break }
-    switch self {
     case .emojiMultiple24Filled: return "ic_fluent_emoji_multiple_24_filled"
     case .emojiMultiple24Regular: return "ic_fluent_emoji_multiple_24_regular"
     case .emojiSad16Filled: return "ic_fluent_emoji_sad_16_filled"
     case .emojiSad16Regular: return "ic_fluent_emoji_sad_16_regular"
+    default: break }
+    switch self {
     case .emojiSad20Filled: return "ic_fluent_emoji_sad_20_filled"
     case .emojiSad20Regular: return "ic_fluent_emoji_sad_20_regular"
     case .emojiSad24Filled: return "ic_fluent_emoji_sad_24_filled"
@@ -28794,12 +29405,12 @@ import Foundation
     case .expandUpLeft20Regular: return "ic_fluent_expand_up_left_20_regular"
     case .expandUpLeft24Filled: return "ic_fluent_expand_up_left_24_filled"
     case .expandUpLeft24Regular: return "ic_fluent_expand_up_left_24_regular"
-    default: break }
-    switch self {
     case .expandUpLeft28Filled: return "ic_fluent_expand_up_left_28_filled"
     case .expandUpLeft28Regular: return "ic_fluent_expand_up_left_28_regular"
     case .expandUpLeft32Filled: return "ic_fluent_expand_up_left_32_filled"
     case .expandUpLeft32Regular: return "ic_fluent_expand_up_left_32_regular"
+    default: break }
+    switch self {
     case .expandUpLeft48Filled: return "ic_fluent_expand_up_left_48_filled"
     case .expandUpLeft48Regular: return "ic_fluent_expand_up_left_48_regular"
     case .expandUpRight16Filled: return "ic_fluent_expand_up_right_16_filled"
@@ -28896,12 +29507,12 @@ import Foundation
     case .fastForward16Regular: return "ic_fluent_fast_forward_16_regular"
     case .fastForward20Filled: return "ic_fluent_fast_forward_20_filled"
     case .fastForward20Regular: return "ic_fluent_fast_forward_20_regular"
-    default: break }
-    switch self {
     case .fastForward24Filled: return "ic_fluent_fast_forward_24_filled"
     case .fastForward24Regular: return "ic_fluent_fast_forward_24_regular"
     case .fastForward28Filled: return "ic_fluent_fast_forward_28_filled"
     case .fastForward28Regular: return "ic_fluent_fast_forward_28_regular"
+    default: break }
+    switch self {
     case .fastForwardCircle24Color: return "ic_fluent_fast_forward_circle_24_color"
     case .fax16Filled: return "ic_fluent_fax_16_filled"
     case .fax16Regular: return "ic_fluent_fax_16_regular"
@@ -28998,12 +29609,12 @@ import Foundation
     case .filterSync16Regular: return "ic_fluent_filter_sync_16_regular"
     case .filterSync20Filled: return "ic_fluent_filter_sync_20_filled"
     case .filterSync20Regular: return "ic_fluent_filter_sync_20_regular"
-    default: break }
-    switch self {
     case .filterSync24Filled: return "ic_fluent_filter_sync_24_filled"
     case .filterSync24Regular: return "ic_fluent_filter_sync_24_regular"
     case .fingerprint16Filled: return "ic_fluent_fingerprint_16_filled"
     case .fingerprint16Regular: return "ic_fluent_fingerprint_16_regular"
+    default: break }
+    switch self {
     case .fingerprint20Filled: return "ic_fluent_fingerprint_20_filled"
     case .fingerprint20Regular: return "ic_fluent_fingerprint_20_regular"
     case .fingerprint24Filled: return "ic_fluent_fingerprint_24_filled"
@@ -29100,12 +29711,12 @@ import Foundation
     case .flagPrideProgress48Filled: return "ic_fluent_flag_pride_progress_48_filled"
     case .flash12Filled: return "ic_fluent_flash_12_filled"
     case .flash12Regular: return "ic_fluent_flash_12_regular"
-    default: break }
-    switch self {
     case .flash16Filled: return "ic_fluent_flash_16_filled"
     case .flash16Regular: return "ic_fluent_flash_16_regular"
     case .flash20Filled: return "ic_fluent_flash_20_filled"
     case .flash20Regular: return "ic_fluent_flash_20_regular"
+    default: break }
+    switch self {
     case .flash24Filled: return "ic_fluent_flash_24_filled"
     case .flash24Regular: return "ic_fluent_flash_24_regular"
     case .flash28Filled: return "ic_fluent_flash_28_filled"
@@ -29202,12 +29813,12 @@ import Foundation
     case .flowArrow28Filled: return "ic_fluent_flow_arrow_28_filled"
     case .flowArrow28Regular: return "ic_fluent_flow_arrow_28_regular"
     case .flowArrow32Filled: return "ic_fluent_flow_arrow_32_filled"
-    default: break }
-    switch self {
     case .flowArrow32Regular: return "ic_fluent_flow_arrow_32_regular"
     case .flowArrow48Filled: return "ic_fluent_flow_arrow_48_filled"
     case .flowArrow48Regular: return "ic_fluent_flow_arrow_48_regular"
     case .flowDot16Filled: return "ic_fluent_flow_dot_16_filled"
+    default: break }
+    switch self {
     case .flowDot16Regular: return "ic_fluent_flow_dot_16_regular"
     case .flowDot20Filled: return "ic_fluent_flow_dot_20_filled"
     case .flowDot20Regular: return "ic_fluent_flow_dot_20_regular"
@@ -29304,12 +29915,12 @@ import Foundation
     case .folderArrowUp28Regular: return "ic_fluent_folder_arrow_up_28_regular"
     case .folderArrowUp32Filled: return "ic_fluent_folder_arrow_up_32_filled"
     case .folderArrowUp32Regular: return "ic_fluent_folder_arrow_up_32_regular"
-    default: break }
-    switch self {
     case .folderArrowUp48Filled: return "ic_fluent_folder_arrow_up_48_filled"
     case .folderArrowUp48Regular: return "ic_fluent_folder_arrow_up_48_regular"
     case .folderBriefcase20Filled: return "ic_fluent_folder_briefcase_20_filled"
     case .folderBriefcase20Regular: return "ic_fluent_folder_briefcase_20_regular"
+    default: break }
+    switch self {
     case .folderDataBar20Filled: return "ic_fluent_folder_data_bar_20_filled"
     case .folderDataBar20Regular: return "ic_fluent_folder_data_bar_20_regular"
     case .folderDismiss16Filled: return "ic_fluent_folder_dismiss_16_filled"
@@ -29330,6 +29941,10 @@ import Foundation
     case .folderGlobe16Regular: return "ic_fluent_folder_globe_16_regular"
     case .folderGlobe20Filled: return "ic_fluent_folder_globe_20_filled"
     case .folderGlobe20Regular: return "ic_fluent_folder_globe_20_regular"
+    case .folderGlobe24Filled: return "ic_fluent_folder_globe_24_filled"
+    case .folderGlobe24Regular: return "ic_fluent_folder_globe_24_regular"
+    case .folderGlobe28Filled: return "ic_fluent_folder_globe_28_filled"
+    case .folderGlobe28Regular: return "ic_fluent_folder_globe_28_regular"
     case .folderHint20Filled: return "ic_fluent_folder_hint_20_filled"
     case .folderHint20Regular: return "ic_fluent_folder_hint_20_regular"
     case .folderHolder20Filled: return "ic_fluent_folder_holder_20_filled"
@@ -29379,6 +29994,13 @@ import Foundation
     case .folderMultiple32Regular: return "ic_fluent_folder_multiple_32_regular"
     case .folderMultiple48Filled: return "ic_fluent_folder_multiple_48_filled"
     case .folderMultiple48Regular: return "ic_fluent_folder_multiple_48_regular"
+    case .folderMultipleCheckmark16Filled: return "ic_fluent_folder_multiple_checkmark_16_filled"
+    case .folderMultipleCheckmark16Regular: return "ic_fluent_folder_multiple_checkmark_16_regular"
+    case .folderMultipleCheckmark20Filled: return "ic_fluent_folder_multiple_checkmark_20_filled"
+    case .folderMultipleCheckmark20Regular: return "ic_fluent_folder_multiple_checkmark_20_regular"
+    case .folderMultipleCheckmark24Filled: return "ic_fluent_folder_multiple_checkmark_24_filled"
+    case .folderMultipleCheckmark24Light: return "ic_fluent_folder_multiple_checkmark_24_light"
+    case .folderMultipleCheckmark24Regular: return "ic_fluent_folder_multiple_checkmark_24_regular"
     case .folderOpen16Filled: return "ic_fluent_folder_open_16_filled"
     case .folderOpen16Regular: return "ic_fluent_folder_open_16_regular"
     case .folderOpen20Filled: return "ic_fluent_folder_open_20_filled"
@@ -29387,14 +30009,27 @@ import Foundation
     case .folderOpen24Regular: return "ic_fluent_folder_open_24_regular"
     case .folderOpen28Filled: return "ic_fluent_folder_open_28_filled"
     case .folderOpen28Regular: return "ic_fluent_folder_open_28_regular"
+    case .folderOpenArrowRight16Filled: return "ic_fluent_folder_open_arrow_right_16_filled"
+    case .folderOpenArrowRight16Regular: return "ic_fluent_folder_open_arrow_right_16_regular"
+    case .folderOpenArrowRight20Filled: return "ic_fluent_folder_open_arrow_right_20_filled"
+    case .folderOpenArrowRight20Regular: return "ic_fluent_folder_open_arrow_right_20_regular"
+    case .folderOpenArrowRight24Filled: return "ic_fluent_folder_open_arrow_right_24_filled"
+    case .folderOpenArrowRight24Light: return "ic_fluent_folder_open_arrow_right_24_light"
+    case .folderOpenArrowRight24Regular: return "ic_fluent_folder_open_arrow_right_24_regular"
     case .folderOpenDown16Filled: return "ic_fluent_folder_open_down_16_filled"
     case .folderOpenDown16Regular: return "ic_fluent_folder_open_down_16_regular"
     case .folderOpenDown20Filled: return "ic_fluent_folder_open_down_20_filled"
     case .folderOpenDown20Regular: return "ic_fluent_folder_open_down_20_regular"
     case .folderOpenDown24Filled: return "ic_fluent_folder_open_down_24_filled"
+    default: break }
+    switch self {
     case .folderOpenDown24Regular: return "ic_fluent_folder_open_down_24_regular"
     case .folderOpenDown28Filled: return "ic_fluent_folder_open_down_28_filled"
     case .folderOpenDown28Regular: return "ic_fluent_folder_open_down_28_regular"
+    case .folderOpenPeople16Filled: return "ic_fluent_folder_open_people_16_filled"
+    case .folderOpenPeople16Regular: return "ic_fluent_folder_open_people_16_regular"
+    case .folderOpenPeople20Filled: return "ic_fluent_folder_open_people_20_filled"
+    case .folderOpenPeople20Regular: return "ic_fluent_folder_open_people_20_regular"
     case .folderOpenVertical16Filled: return "ic_fluent_folder_open_vertical_16_filled"
     case .folderOpenVertical16Regular: return "ic_fluent_folder_open_vertical_16_regular"
     case .folderOpenVertical20Filled: return "ic_fluent_folder_open_vertical_20_filled"
@@ -29406,8 +30041,6 @@ import Foundation
     case .folderPeople24Filled: return "ic_fluent_folder_people_24_filled"
     case .folderPeople24Regular: return "ic_fluent_folder_people_24_regular"
     case .folderPerson16Filled: return "ic_fluent_folder_person_16_filled"
-    default: break }
-    switch self {
     case .folderPerson16Regular: return "ic_fluent_folder_person_16_regular"
     case .folderPerson20Filled: return "ic_fluent_folder_person_20_filled"
     case .folderPerson20Regular: return "ic_fluent_folder_person_20_regular"
@@ -29449,6 +30082,10 @@ import Foundation
     case .folderSync20Regular: return "ic_fluent_folder_sync_20_regular"
     case .folderSync24Filled: return "ic_fluent_folder_sync_24_filled"
     case .folderSync24Regular: return "ic_fluent_folder_sync_24_regular"
+    case .folderWarning16Filled: return "ic_fluent_folder_warning_16_filled"
+    case .folderWarning16Regular: return "ic_fluent_folder_warning_16_regular"
+    case .folderWarning20Filled: return "ic_fluent_folder_warning_20_filled"
+    case .folderWarning20Regular: return "ic_fluent_folder_warning_20_regular"
     case .folderZip16Filled: return "ic_fluent_folder_zip_16_filled"
     case .folderZip16Regular: return "ic_fluent_folder_zip_16_regular"
     case .folderZip20Filled: return "ic_fluent_folder_zip_20_filled"
@@ -29486,6 +30123,8 @@ import Foundation
     case .food20Filled: return "ic_fluent_food_20_filled"
     case .food20Regular: return "ic_fluent_food_20_regular"
     case .food24Color: return "ic_fluent_food_24_color"
+    default: break }
+    switch self {
     case .food24Filled: return "ic_fluent_food_24_filled"
     case .food24Regular: return "ic_fluent_food_24_regular"
     case .food28Color: return "ic_fluent_food_28_color"
@@ -29508,8 +30147,6 @@ import Foundation
     case .foodCake20Filled: return "ic_fluent_food_cake_20_filled"
     case .foodCake20Regular: return "ic_fluent_food_cake_20_regular"
     case .foodCake24Filled: return "ic_fluent_food_cake_24_filled"
-    default: break }
-    switch self {
     case .foodCake24Regular: return "ic_fluent_food_cake_24_regular"
     case .foodCarrot20Filled: return "ic_fluent_food_carrot_20_filled"
     case .foodCarrot20Regular: return "ic_fluent_food_carrot_20_regular"
@@ -29588,6 +30225,8 @@ import Foundation
     case .formNew48Filled: return "ic_fluent_form_new_48_filled"
     case .formNew48Regular: return "ic_fluent_form_new_48_regular"
     case .formSparkle20Filled: return "ic_fluent_form_sparkle_20_filled"
+    default: break }
+    switch self {
     case .formSparkle20Regular: return "ic_fluent_form_sparkle_20_regular"
     case .fps12020Filled: return "ic_fluent_fps_120_20_filled"
     case .fps12020Regular: return "ic_fluent_fps_120_20_regular"
@@ -29610,8 +30249,6 @@ import Foundation
     case .fps6016Filled: return "ic_fluent_fps_60_16_filled"
     case .fps6016Regular: return "ic_fluent_fps_60_16_regular"
     case .fps6020Filled: return "ic_fluent_fps_60_20_filled"
-    default: break }
-    switch self {
     case .fps6020Regular: return "ic_fluent_fps_60_20_regular"
     case .fps6024Filled: return "ic_fluent_fps_60_24_filled"
     case .fps6024Regular: return "ic_fluent_fps_60_24_regular"
@@ -29690,6 +30327,8 @@ import Foundation
     case .gas16Regular: return "ic_fluent_gas_16_regular"
     case .gas20Filled: return "ic_fluent_gas_20_filled"
     case .gas20Regular: return "ic_fluent_gas_20_regular"
+    default: break }
+    switch self {
     case .gas24Filled: return "ic_fluent_gas_24_filled"
     case .gas24Regular: return "ic_fluent_gas_24_regular"
     case .gasPropane16Filled: return "ic_fluent_gas_propane_16_filled"
@@ -29712,8 +30351,6 @@ import Foundation
     case .gauge24Regular: return "ic_fluent_gauge_24_regular"
     case .gauge32Color: return "ic_fluent_gauge_32_color"
     case .gauge32Filled: return "ic_fluent_gauge_32_filled"
-    default: break }
-    switch self {
     case .gauge32Regular: return "ic_fluent_gauge_32_regular"
     case .gaugeAdd20Filled: return "ic_fluent_gauge_add_20_filled"
     case .gaugeAdd20Regular: return "ic_fluent_gauge_add_20_regular"
@@ -29792,6 +30429,8 @@ import Foundation
     case .giftCardMoney20Filled: return "ic_fluent_gift_card_money_20_filled"
     case .giftCardMoney20Regular: return "ic_fluent_gift_card_money_20_regular"
     case .giftCardMoney24Filled: return "ic_fluent_gift_card_money_24_filled"
+    default: break }
+    switch self {
     case .giftCardMoney24Regular: return "ic_fluent_gift_card_money_24_regular"
     case .giftCardMultiple20Filled: return "ic_fluent_gift_card_multiple_20_filled"
     case .giftCardMultiple20Regular: return "ic_fluent_gift_card_multiple_20_regular"
@@ -29814,8 +30453,6 @@ import Foundation
     case .glance24Filled: return "ic_fluent_glance_24_filled"
     case .glance24Regular: return "ic_fluent_glance_24_regular"
     case .glance28Filled: return "ic_fluent_glance_28_filled"
-    default: break }
-    switch self {
     case .glance28Regular: return "ic_fluent_glance_28_regular"
     case .glance32Filled: return "ic_fluent_glance_32_filled"
     case .glance32Regular: return "ic_fluent_glance_32_regular"
@@ -29894,6 +30531,8 @@ import Foundation
     case .globeArrowForward16Regular: return "ic_fluent_globe_arrow_forward_16_regular"
     case .globeArrowForward20Filled: return "ic_fluent_globe_arrow_forward_20_filled"
     case .globeArrowForward20Regular: return "ic_fluent_globe_arrow_forward_20_regular"
+    default: break }
+    switch self {
     case .globeArrowForward24Filled: return "ic_fluent_globe_arrow_forward_24_filled"
     case .globeArrowForward24Regular: return "ic_fluent_globe_arrow_forward_24_regular"
     case .globeArrowForward32Filled: return "ic_fluent_globe_arrow_forward_32_filled"
@@ -29916,8 +30555,6 @@ import Foundation
     case .globeDesktop24Regular: return "ic_fluent_globe_desktop_24_regular"
     case .globeError16Filled: return "ic_fluent_globe_error_16_filled"
     case .globeError16Regular: return "ic_fluent_globe_error_16_regular"
-    default: break }
-    switch self {
     case .globeError20Filled: return "ic_fluent_globe_error_20_filled"
     case .globeError20Regular: return "ic_fluent_globe_error_20_regular"
     case .globeError24Filled: return "ic_fluent_globe_error_24_filled"
@@ -29996,6 +30633,8 @@ import Foundation
     case .globeWarning20Filled: return "ic_fluent_globe_warning_20_filled"
     case .globeWarning20Regular: return "ic_fluent_globe_warning_20_regular"
     case .globeWarning24Filled: return "ic_fluent_globe_warning_24_filled"
+    default: break }
+    switch self {
     case .globeWarning24Regular: return "ic_fluent_globe_warning_24_regular"
     case .grid16Filled: return "ic_fluent_grid_16_filled"
     case .grid16Regular: return "ic_fluent_grid_16_regular"
@@ -30018,8 +30657,6 @@ import Foundation
     case .gridDots28Filled: return "ic_fluent_grid_dots_28_filled"
     case .gridDots28Regular: return "ic_fluent_grid_dots_28_regular"
     case .gridKanban16Filled: return "ic_fluent_grid_kanban_16_filled"
-    default: break }
-    switch self {
     case .gridKanban16Regular: return "ic_fluent_grid_kanban_16_regular"
     case .gridKanban20Filled: return "ic_fluent_grid_kanban_20_filled"
     case .gridKanban20Regular: return "ic_fluent_grid_kanban_20_regular"
@@ -30098,6 +30735,8 @@ import Foundation
     case .handLeft24Regular: return "ic_fluent_hand_left_24_regular"
     case .handLeft28Filled: return "ic_fluent_hand_left_28_filled"
     case .handLeft28Regular: return "ic_fluent_hand_left_28_regular"
+    default: break }
+    switch self {
     case .handLeftChat16Filled: return "ic_fluent_hand_left_chat_16_filled"
     case .handLeftChat16Regular: return "ic_fluent_hand_left_chat_16_regular"
     case .handLeftChat20Filled: return "ic_fluent_hand_left_chat_20_filled"
@@ -30120,8 +30759,6 @@ import Foundation
     case .handMultipleStack24Regular: return "ic_fluent_hand_multiple_stack_24_regular"
     case .handMultipleStack28Filled: return "ic_fluent_hand_multiple_stack_28_filled"
     case .handMultipleStack28Regular: return "ic_fluent_hand_multiple_stack_28_regular"
-    default: break }
-    switch self {
     case .handOpenHeart20Filled: return "ic_fluent_hand_open_heart_20_filled"
     case .handOpenHeart20Regular: return "ic_fluent_hand_open_heart_20_regular"
     case .handOpenHeart32Filled: return "ic_fluent_hand_open_heart_32_filled"
@@ -30200,6 +30837,8 @@ import Foundation
     case .hatGraduation12Regular: return "ic_fluent_hat_graduation_12_regular"
     case .hatGraduation16Filled: return "ic_fluent_hat_graduation_16_filled"
     case .hatGraduation16Regular: return "ic_fluent_hat_graduation_16_regular"
+    default: break }
+    switch self {
     case .hatGraduation20Filled: return "ic_fluent_hat_graduation_20_filled"
     case .hatGraduation20Regular: return "ic_fluent_hat_graduation_20_regular"
     case .hatGraduation24Filled: return "ic_fluent_hat_graduation_24_filled"
@@ -30222,8 +30861,6 @@ import Foundation
     case .hatGraduationSparkle20Regular: return "ic_fluent_hat_graduation_sparkle_20_regular"
     case .hatGraduationSparkle24Filled: return "ic_fluent_hat_graduation_sparkle_24_filled"
     case .hatGraduationSparkle24Regular: return "ic_fluent_hat_graduation_sparkle_24_regular"
-    default: break }
-    switch self {
     case .hatGraduationSparkle28Filled: return "ic_fluent_hat_graduation_sparkle_28_filled"
     case .hatGraduationSparkle28Regular: return "ic_fluent_hat_graduation_sparkle_28_regular"
     case .hd16Filled: return "ic_fluent_hd_16_filled"
@@ -30302,6 +30939,8 @@ import Foundation
     case .headset32Color: return "ic_fluent_headset_32_color"
     case .headset32Filled: return "ic_fluent_headset_32_filled"
     case .headset32Regular: return "ic_fluent_headset_32_regular"
+    default: break }
+    switch self {
     case .headset48Color: return "ic_fluent_headset_48_color"
     case .headset48Filled: return "ic_fluent_headset_48_filled"
     case .headset48Regular: return "ic_fluent_headset_48_regular"
@@ -30324,8 +30963,6 @@ import Foundation
     case .heart16Regular: return "ic_fluent_heart_16_regular"
     case .heart20Color: return "ic_fluent_heart_20_color"
     case .heart20Filled: return "ic_fluent_heart_20_filled"
-    default: break }
-    switch self {
     case .heart20Regular: return "ic_fluent_heart_20_regular"
     case .heart24Color: return "ic_fluent_heart_24_color"
     case .heart24Filled: return "ic_fluent_heart_24_filled"
@@ -30404,6 +31041,8 @@ import Foundation
     case .hexagonSparkle28Filled: return "ic_fluent_hexagon_sparkle_28_filled"
     case .hexagonSparkle28Regular: return "ic_fluent_hexagon_sparkle_28_regular"
     case .hexagonSparkle32Filled: return "ic_fluent_hexagon_sparkle_32_filled"
+    default: break }
+    switch self {
     case .hexagonSparkle32Regular: return "ic_fluent_hexagon_sparkle_32_regular"
     case .hexagonSparkle48Filled: return "ic_fluent_hexagon_sparkle_48_filled"
     case .hexagonSparkle48Regular: return "ic_fluent_hexagon_sparkle_48_regular"
@@ -30426,8 +31065,6 @@ import Foundation
     case .highlightAccent24Filled: return "ic_fluent_highlight_accent_24_filled"
     case .highlightLink20Filled: return "ic_fluent_highlight_link_20_filled"
     case .highlightLink20Regular: return "ic_fluent_highlight_link_20_regular"
-    default: break }
-    switch self {
     case .highway20Filled: return "ic_fluent_highway_20_filled"
     case .highway20Regular: return "ic_fluent_highway_20_regular"
     case .highway24Filled: return "ic_fluent_highway_24_filled"
@@ -30491,6 +31128,12 @@ import Foundation
     case .homeCheckmark20Regular: return "ic_fluent_home_checkmark_20_regular"
     case .homeCheckmark24Filled: return "ic_fluent_home_checkmark_24_filled"
     case .homeCheckmark24Regular: return "ic_fluent_home_checkmark_24_regular"
+    case .homeCheckmark28Filled: return "ic_fluent_home_checkmark_28_filled"
+    case .homeCheckmark28Regular: return "ic_fluent_home_checkmark_28_regular"
+    case .homeCheckmark32Filled: return "ic_fluent_home_checkmark_32_filled"
+    case .homeCheckmark32Regular: return "ic_fluent_home_checkmark_32_regular"
+    case .homeCheckmark48Filled: return "ic_fluent_home_checkmark_48_filled"
+    case .homeCheckmark48Regular: return "ic_fluent_home_checkmark_48_regular"
     case .homeDatabase20Filled: return "ic_fluent_home_database_20_filled"
     case .homeDatabase20Regular: return "ic_fluent_home_database_20_regular"
     case .homeDatabase24Filled: return "ic_fluent_home_database_24_filled"
@@ -30500,6 +31143,8 @@ import Foundation
     case .homeEmpty16Filled: return "ic_fluent_home_empty_16_filled"
     case .homeEmpty16Regular: return "ic_fluent_home_empty_16_regular"
     case .homeEmpty20Filled: return "ic_fluent_home_empty_20_filled"
+    default: break }
+    switch self {
     case .homeEmpty20Regular: return "ic_fluent_home_empty_20_regular"
     case .homeEmpty24Filled: return "ic_fluent_home_empty_24_filled"
     case .homeEmpty24Regular: return "ic_fluent_home_empty_24_regular"
@@ -30528,8 +31173,6 @@ import Foundation
     case .homeMore24Filled: return "ic_fluent_home_more_24_filled"
     case .homeMore24Regular: return "ic_fluent_home_more_24_regular"
     case .homeMore32Filled: return "ic_fluent_home_more_32_filled"
-    default: break }
-    switch self {
     case .homeMore32Regular: return "ic_fluent_home_more_32_regular"
     case .homeMore48Filled: return "ic_fluent_home_more_48_filled"
     case .homeMore48Regular: return "ic_fluent_home_more_48_regular"
@@ -30602,6 +31245,8 @@ import Foundation
     case .imageAdd20Filled: return "ic_fluent_image_add_20_filled"
     case .imageAdd20Regular: return "ic_fluent_image_add_20_regular"
     case .imageAdd24Filled: return "ic_fluent_image_add_24_filled"
+    default: break }
+    switch self {
     case .imageAdd24Regular: return "ic_fluent_image_add_24_regular"
     case .imageAdd28Filled: return "ic_fluent_image_add_28_filled"
     case .imageAdd28Regular: return "ic_fluent_image_add_28_regular"
@@ -30630,8 +31275,6 @@ import Foundation
     case .imageArrowForward24Filled: return "ic_fluent_image_arrow_forward_24_filled"
     case .imageArrowForward24Regular: return "ic_fluent_image_arrow_forward_24_regular"
     case .imageBorder16Filled: return "ic_fluent_image_border_16_filled"
-    default: break }
-    switch self {
     case .imageBorder16Regular: return "ic_fluent_image_border_16_regular"
     case .imageBorder20Filled: return "ic_fluent_image_border_20_filled"
     case .imageBorder20Regular: return "ic_fluent_image_border_20_regular"
@@ -30662,6 +31305,13 @@ import Foundation
     case .imageCopy28Filled: return "ic_fluent_image_copy_28_filled"
     case .imageCopy28Regular: return "ic_fluent_image_copy_28_regular"
     case .imageCopy32Light: return "ic_fluent_image_copy_32_light"
+    case .imageDesktop16Filled: return "ic_fluent_image_desktop_16_filled"
+    case .imageDesktop16Regular: return "ic_fluent_image_desktop_16_regular"
+    case .imageDesktop20Filled: return "ic_fluent_image_desktop_20_filled"
+    case .imageDesktop20Regular: return "ic_fluent_image_desktop_20_regular"
+    case .imageDesktop24Filled: return "ic_fluent_image_desktop_24_filled"
+    case .imageDesktop24Light: return "ic_fluent_image_desktop_24_light"
+    case .imageDesktop24Regular: return "ic_fluent_image_desktop_24_regular"
     case .imageDismiss20Filled: return "ic_fluent_image_dismiss_20_filled"
     case .imageDismiss20Regular: return "ic_fluent_image_dismiss_20_regular"
     case .imageEdit16Filled: return "ic_fluent_image_edit_16_filled"
@@ -30697,6 +31347,8 @@ import Foundation
     case .imageOff24Filled: return "ic_fluent_image_off_24_filled"
     case .imageOff24Regular: return "ic_fluent_image_off_24_regular"
     case .imageOff28Color: return "ic_fluent_image_off_28_color"
+    default: break }
+    switch self {
     case .imageOff28Filled: return "ic_fluent_image_off_28_filled"
     case .imageOff28Regular: return "ic_fluent_image_off_28_regular"
     case .imageOff32Color: return "ic_fluent_image_off_32_color"
@@ -30732,8 +31384,6 @@ import Foundation
     case .imageSparkle24Filled: return "ic_fluent_image_sparkle_24_filled"
     case .imageSparkle24Regular: return "ic_fluent_image_sparkle_24_regular"
     case .imageSplit20Filled: return "ic_fluent_image_split_20_filled"
-    default: break }
-    switch self {
     case .imageSplit20Regular: return "ic_fluent_image_split_20_regular"
     case .imageSplit24Filled: return "ic_fluent_image_split_24_filled"
     case .imageSplit24Regular: return "ic_fluent_image_split_24_regular"
@@ -30799,6 +31449,8 @@ import Foundation
     case .incognito48Regular: return "ic_fluent_incognito_48_regular"
     case .info12Filled: return "ic_fluent_info_12_filled"
     case .info12Regular: return "ic_fluent_info_12_regular"
+    default: break }
+    switch self {
     case .info16Filled: return "ic_fluent_info_16_filled"
     case .info16Regular: return "ic_fluent_info_16_regular"
     case .info20Filled: return "ic_fluent_info_20_filled"
@@ -30834,8 +31486,6 @@ import Foundation
     case .inkStrokeArrowDown24Filled: return "ic_fluent_ink_stroke_arrow_down_24_filled"
     case .inkStrokeArrowDown24Regular: return "ic_fluent_ink_stroke_arrow_down_24_regular"
     case .inkStrokeArrowUpDown20Filled: return "ic_fluent_ink_stroke_arrow_up_down_20_filled"
-    default: break }
-    switch self {
     case .inkStrokeArrowUpDown20Regular: return "ic_fluent_ink_stroke_arrow_up_down_20_regular"
     case .inkStrokeArrowUpDown24Filled: return "ic_fluent_ink_stroke_arrow_up_down_24_filled"
     case .inkStrokeArrowUpDown24Regular: return "ic_fluent_ink_stroke_arrow_up_down_24_regular"
@@ -30901,6 +31551,8 @@ import Foundation
     case .key16Regular: return "ic_fluent_key_16_regular"
     case .key20Filled: return "ic_fluent_key_20_filled"
     case .key20Regular: return "ic_fluent_key_20_regular"
+    default: break }
+    switch self {
     case .key24Filled: return "ic_fluent_key_24_filled"
     case .key24Regular: return "ic_fluent_key_24_regular"
     case .key32Filled: return "ic_fluent_key_32_filled"
@@ -30936,8 +31588,6 @@ import Foundation
     case .keyboardDock24Filled: return "ic_fluent_keyboard_dock_24_filled"
     case .keyboardDock24Regular: return "ic_fluent_keyboard_dock_24_regular"
     case .keyboardLayoutFloat20Filled: return "ic_fluent_keyboard_layout_float_20_filled"
-    default: break }
-    switch self {
     case .keyboardLayoutFloat20Regular: return "ic_fluent_keyboard_layout_float_20_regular"
     case .keyboardLayoutFloat24Filled: return "ic_fluent_keyboard_layout_float_24_filled"
     case .keyboardLayoutFloat24Regular: return "ic_fluent_keyboard_layout_float_24_regular"
@@ -31003,6 +31653,8 @@ import Foundation
     case .laptop48Regular: return "ic_fluent_laptop_48_regular"
     case .laptopBriefcase20Filled: return "ic_fluent_laptop_briefcase_20_filled"
     case .laptopBriefcase20Regular: return "ic_fluent_laptop_briefcase_20_regular"
+    default: break }
+    switch self {
     case .laptopBriefcase24Filled: return "ic_fluent_laptop_briefcase_24_filled"
     case .laptopBriefcase24Regular: return "ic_fluent_laptop_briefcase_24_regular"
     case .laptopBriefcase32Filled: return "ic_fluent_laptop_briefcase_32_filled"
@@ -31038,8 +31690,6 @@ import Foundation
     case .laptopShield20Filled: return "ic_fluent_laptop_shield_20_filled"
     case .laptopShield20Regular: return "ic_fluent_laptop_shield_20_regular"
     case .laserTool20Filled: return "ic_fluent_laser_tool_20_filled"
-    default: break }
-    switch self {
     case .laserTool20Regular: return "ic_fluent_laser_tool_20_regular"
     case .lasso20Filled: return "ic_fluent_lasso_20_filled"
     case .lasso20Regular: return "ic_fluent_lasso_20_regular"
@@ -31105,6 +31755,8 @@ import Foundation
     case .layoutCellFour20Regular: return "ic_fluent_layout_cell_four_20_regular"
     case .layoutCellFour24Filled: return "ic_fluent_layout_cell_four_24_filled"
     case .layoutCellFour24Regular: return "ic_fluent_layout_cell_four_24_regular"
+    default: break }
+    switch self {
     case .layoutCellFourFocusBottomLeft16Filled: return "ic_fluent_layout_cell_four_focus_bottom_left_16_filled"
     case .layoutCellFourFocusBottomLeft20Filled: return "ic_fluent_layout_cell_four_focus_bottom_left_20_filled"
     case .layoutCellFourFocusBottomLeft24Filled: return "ic_fluent_layout_cell_four_focus_bottom_left_24_filled"
@@ -31140,8 +31792,6 @@ import Foundation
     case .layoutColumnOneThirdLeft20Filled: return "ic_fluent_layout_column_one_third_left_20_filled"
     case .layoutColumnOneThirdLeft20Regular: return "ic_fluent_layout_column_one_third_left_20_regular"
     case .layoutColumnOneThirdLeft24Filled: return "ic_fluent_layout_column_one_third_left_24_filled"
-    default: break }
-    switch self {
     case .layoutColumnOneThirdLeft24Regular: return "ic_fluent_layout_column_one_third_left_24_regular"
     case .layoutColumnOneThirdRight16Filled: return "ic_fluent_layout_column_one_third_right_16_filled"
     case .layoutColumnOneThirdRight16Regular: return "ic_fluent_layout_column_one_third_right_16_regular"
@@ -31207,6 +31857,8 @@ import Foundation
     case .layoutColumnTwoSplitLeftFocusBottomLeft20Filled: return "ic_fluent_layout_column_two_split_left_focus_bottom_left_20_filled"
     case .layoutColumnTwoSplitLeftFocusBottomLeft24Filled: return "ic_fluent_layout_column_two_split_left_focus_bottom_left_24_filled"
     case .layoutColumnTwoSplitLeftFocusRight16Filled: return "ic_fluent_layout_column_two_split_left_focus_right_16_filled"
+    default: break }
+    switch self {
     case .layoutColumnTwoSplitLeftFocusRight20Filled: return "ic_fluent_layout_column_two_split_left_focus_right_20_filled"
     case .layoutColumnTwoSplitLeftFocusRight24Filled: return "ic_fluent_layout_column_two_split_left_focus_right_24_filled"
     case .layoutColumnTwoSplitLeftFocusTopLeft16Filled: return "ic_fluent_layout_column_two_split_left_focus_top_left_16_filled"
@@ -31242,8 +31894,6 @@ import Foundation
     case .layoutInfographic32Filled: return "ic_fluent_layout_infographic_32_filled"
     case .layoutInfographic32Regular: return "ic_fluent_layout_infographic_32_regular"
     case .layoutInfographicTwoSparkle16Filled: return "ic_fluent_layout_infographic_two_sparkle_16_filled"
-    default: break }
-    switch self {
     case .layoutInfographicTwoSparkle16Regular: return "ic_fluent_layout_infographic_two_sparkle_16_regular"
     case .layoutInfographicTwoSparkle20Filled: return "ic_fluent_layout_infographic_two_sparkle_20_filled"
     case .layoutInfographicTwoSparkle20Regular: return "ic_fluent_layout_infographic_two_sparkle_20_regular"
@@ -31309,6 +31959,8 @@ import Foundation
     case .layoutRowTwoSettings20Filled: return "ic_fluent_layout_row_two_settings_20_filled"
     case .layoutRowTwoSettings20Regular: return "ic_fluent_layout_row_two_settings_20_regular"
     case .layoutRowTwoSettings24Filled: return "ic_fluent_layout_row_two_settings_24_filled"
+    default: break }
+    switch self {
     case .layoutRowTwoSettings24Regular: return "ic_fluent_layout_row_two_settings_24_regular"
     case .layoutRowTwoSettings28Filled: return "ic_fluent_layout_row_two_settings_28_filled"
     case .layoutRowTwoSettings28Regular: return "ic_fluent_layout_row_two_settings_28_regular"
@@ -31344,8 +31996,6 @@ import Foundation
     case .layoutRowTwoSplitTopFocusTopLeft24Filled: return "ic_fluent_layout_row_two_split_top_focus_top_left_24_filled"
     case .layoutRowTwoSplitTopFocusTopRight16Filled: return "ic_fluent_layout_row_two_split_top_focus_top_right_16_filled"
     case .layoutRowTwoSplitTopFocusTopRight20Filled: return "ic_fluent_layout_row_two_split_top_focus_top_right_20_filled"
-    default: break }
-    switch self {
     case .layoutRowTwoSplitTopFocusTopRight24Filled: return "ic_fluent_layout_row_two_split_top_focus_top_right_24_filled"
     case .leafOne16Filled: return "ic_fluent_leaf_one_16_filled"
     case .leafOne16Regular: return "ic_fluent_leaf_one_16_regular"
@@ -31411,6 +32061,8 @@ import Foundation
     case .lightbulb48Color: return "ic_fluent_lightbulb_48_color"
     case .lightbulb48Filled: return "ic_fluent_lightbulb_48_filled"
     case .lightbulb48Regular: return "ic_fluent_lightbulb_48_regular"
+    default: break }
+    switch self {
     case .lightbulbCheckmark20Color: return "ic_fluent_lightbulb_checkmark_20_color"
     case .lightbulbCheckmark20Filled: return "ic_fluent_lightbulb_checkmark_20_filled"
     case .lightbulbCheckmark20Regular: return "ic_fluent_lightbulb_checkmark_20_regular"
@@ -31446,8 +32098,6 @@ import Foundation
     case .lightbulbPerson20Regular: return "ic_fluent_lightbulb_person_20_regular"
     case .lightbulbPerson24Filled: return "ic_fluent_lightbulb_person_24_filled"
     case .lightbulbPerson24Regular: return "ic_fluent_lightbulb_person_24_regular"
-    default: break }
-    switch self {
     case .lightbulbPerson28Filled: return "ic_fluent_lightbulb_person_28_filled"
     case .lightbulbPerson28Regular: return "ic_fluent_lightbulb_person_28_regular"
     case .lightbulbPerson32Filled: return "ic_fluent_lightbulb_person_32_filled"
@@ -31513,6 +32163,8 @@ import Foundation
     case .lineHorizontal1DashDotDash20Filled: return "ic_fluent_line_horizontal_1_dash_dot_dash_20_filled"
     case .lineHorizontal1DashDotDash20Regular: return "ic_fluent_line_horizontal_1_dash_dot_dash_20_regular"
     case .lineHorizontal1Dashes16Filled: return "ic_fluent_line_horizontal_1_dashes_16_filled"
+    default: break }
+    switch self {
     case .lineHorizontal1Dashes16Regular: return "ic_fluent_line_horizontal_1_dashes_16_regular"
     case .lineHorizontal1Dashes20Filled: return "ic_fluent_line_horizontal_1_dashes_20_filled"
     case .lineHorizontal1Dashes20Regular: return "ic_fluent_line_horizontal_1_dashes_20_regular"
@@ -31546,12 +32198,22 @@ import Foundation
     case .lineHorizontal416Regular: return "ic_fluent_line_horizontal_4_16_regular"
     case .lineHorizontal420Filled: return "ic_fluent_line_horizontal_4_20_filled"
     case .lineHorizontal420Regular: return "ic_fluent_line_horizontal_4_20_regular"
+    case .lineHorizontal424Filled: return "ic_fluent_line_horizontal_4_24_filled"
+    case .lineHorizontal424Regular: return "ic_fluent_line_horizontal_4_24_regular"
+    case .lineHorizontal428Filled: return "ic_fluent_line_horizontal_4_28_filled"
+    case .lineHorizontal428Regular: return "ic_fluent_line_horizontal_4_28_regular"
+    case .lineHorizontal432Filled: return "ic_fluent_line_horizontal_4_32_filled"
+    case .lineHorizontal432Light: return "ic_fluent_line_horizontal_4_32_light"
+    case .lineHorizontal432Regular: return "ic_fluent_line_horizontal_4_32_regular"
+    case .lineHorizontal448Filled: return "ic_fluent_line_horizontal_4_48_filled"
+    case .lineHorizontal448Regular: return "ic_fluent_line_horizontal_4_48_regular"
     case .lineHorizontal4Search16Filled: return "ic_fluent_line_horizontal_4_search_16_filled"
     case .lineHorizontal4Search16Regular: return "ic_fluent_line_horizontal_4_search_16_regular"
-    default: break }
-    switch self {
     case .lineHorizontal4Search20Filled: return "ic_fluent_line_horizontal_4_search_20_filled"
     case .lineHorizontal4Search20Regular: return "ic_fluent_line_horizontal_4_search_20_regular"
+    case .lineHorizontal4Search32Filled: return "ic_fluent_line_horizontal_4_search_32_filled"
+    case .lineHorizontal4Search32Light: return "ic_fluent_line_horizontal_4_search_32_light"
+    case .lineHorizontal4Search32Regular: return "ic_fluent_line_horizontal_4_search_32_regular"
     case .lineHorizontal520Filled: return "ic_fluent_line_horizontal_5_20_filled"
     case .lineHorizontal520Regular: return "ic_fluent_line_horizontal_5_20_regular"
     case .lineHorizontal5Error20Filled: return "ic_fluent_line_horizontal_5_error_20_filled"
@@ -31603,6 +32265,8 @@ import Foundation
     case .linkDismiss16Regular: return "ic_fluent_link_dismiss_16_regular"
     case .linkDismiss20Filled: return "ic_fluent_link_dismiss_20_filled"
     case .linkDismiss20Regular: return "ic_fluent_link_dismiss_20_regular"
+    default: break }
+    switch self {
     case .linkDismiss24Filled: return "ic_fluent_link_dismiss_24_filled"
     case .linkDismiss24Regular: return "ic_fluent_link_dismiss_24_regular"
     case .linkEdit16Filled: return "ic_fluent_link_edit_16_filled"
@@ -31650,8 +32314,6 @@ import Foundation
     case .linkSquare24Regular: return "ic_fluent_link_square_24_regular"
     case .linkToolbox20Filled: return "ic_fluent_link_toolbox_20_filled"
     case .linkToolbox20Regular: return "ic_fluent_link_toolbox_20_regular"
-    default: break }
-    switch self {
     case .list16Filled: return "ic_fluent_list_16_filled"
     case .list16Regular: return "ic_fluent_list_16_regular"
     case .list20Filled: return "ic_fluent_list_20_filled"
@@ -31705,6 +32367,8 @@ import Foundation
     case .location12Filled: return "ic_fluent_location_12_filled"
     case .location12Regular: return "ic_fluent_location_12_regular"
     case .location16Filled: return "ic_fluent_location_16_filled"
+    default: break }
+    switch self {
     case .location16Regular: return "ic_fluent_location_16_regular"
     case .location20Filled: return "ic_fluent_location_20_filled"
     case .location20Regular: return "ic_fluent_location_20_regular"
@@ -31752,8 +32416,6 @@ import Foundation
     case .locationArrowRight20Regular: return "ic_fluent_location_arrow_right_20_regular"
     case .locationArrowRight48Filled: return "ic_fluent_location_arrow_right_48_filled"
     case .locationArrowRight48Regular: return "ic_fluent_location_arrow_right_48_regular"
-    default: break }
-    switch self {
     case .locationArrowUp16Filled: return "ic_fluent_location_arrow_up_16_filled"
     case .locationArrowUp16Regular: return "ic_fluent_location_arrow_up_16_regular"
     case .locationArrowUp20Filled: return "ic_fluent_location_arrow_up_20_filled"
@@ -31807,6 +32469,8 @@ import Foundation
     case .locationSettings28Regular: return "ic_fluent_location_settings_28_regular"
     case .locationSettings48Filled: return "ic_fluent_location_settings_48_filled"
     case .locationSettings48Regular: return "ic_fluent_location_settings_48_regular"
+    default: break }
+    switch self {
     case .locationTargetSquare16Filled: return "ic_fluent_location_target_square_16_filled"
     case .locationTargetSquare16Regular: return "ic_fluent_location_target_square_16_regular"
     case .locationTargetSquare20Filled: return "ic_fluent_location_target_square_20_filled"
@@ -31854,8 +32518,6 @@ import Foundation
     case .lockClosedRibbon32Regular: return "ic_fluent_lock_closed_ribbon_32_regular"
     case .lockClosedRibbon48Filled: return "ic_fluent_lock_closed_ribbon_48_filled"
     case .lockClosedRibbon48Regular: return "ic_fluent_lock_closed_ribbon_48_regular"
-    default: break }
-    switch self {
     case .lockMultiple20Filled: return "ic_fluent_lock_multiple_20_filled"
     case .lockMultiple20Regular: return "ic_fluent_lock_multiple_20_regular"
     case .lockMultiple24Filled: return "ic_fluent_lock_multiple_24_filled"
@@ -31909,6 +32571,8 @@ import Foundation
     case .luggage32Regular: return "ic_fluent_luggage_32_regular"
     case .luggage48Filled: return "ic_fluent_luggage_48_filled"
     case .luggage48Regular: return "ic_fluent_luggage_48_regular"
+    default: break }
+    switch self {
     case .mail12Filled: return "ic_fluent_mail_12_filled"
     case .mail12Regular: return "ic_fluent_mail_12_regular"
     case .mail16Color: return "ic_fluent_mail_16_color"
@@ -31956,8 +32620,6 @@ import Foundation
     case .mailAllRead16Regular: return "ic_fluent_mail_all_read_16_regular"
     case .mailAllRead20Filled: return "ic_fluent_mail_all_read_20_filled"
     case .mailAllRead20Regular: return "ic_fluent_mail_all_read_20_regular"
-    default: break }
-    switch self {
     case .mailAllRead24Filled: return "ic_fluent_mail_all_read_24_filled"
     case .mailAllRead24Regular: return "ic_fluent_mail_all_read_24_regular"
     case .mailAllRead28Filled: return "ic_fluent_mail_all_read_28_filled"
@@ -32011,6 +32673,8 @@ import Foundation
     case .mailCheckmark20Filled: return "ic_fluent_mail_checkmark_20_filled"
     case .mailCheckmark20Regular: return "ic_fluent_mail_checkmark_20_regular"
     case .mailCheckmark24Filled: return "ic_fluent_mail_checkmark_24_filled"
+    default: break }
+    switch self {
     case .mailCheckmark24Regular: return "ic_fluent_mail_checkmark_24_regular"
     case .mailClock16Color: return "ic_fluent_mail_clock_16_color"
     case .mailClock16Filled: return "ic_fluent_mail_clock_16_filled"
@@ -32058,8 +32722,6 @@ import Foundation
     case .mailError20Regular: return "ic_fluent_mail_error_20_regular"
     case .mailError24Filled: return "ic_fluent_mail_error_24_filled"
     case .mailError24Regular: return "ic_fluent_mail_error_24_regular"
-    default: break }
-    switch self {
     case .mailFishHook16Filled: return "ic_fluent_mail_fish_hook_16_filled"
     case .mailFishHook16Regular: return "ic_fluent_mail_fish_hook_16_regular"
     case .mailFishHook20Filled: return "ic_fluent_mail_fish_hook_20_filled"
@@ -32077,6 +32739,7 @@ import Foundation
     case .mailInbox20Filled: return "ic_fluent_mail_inbox_20_filled"
     case .mailInbox20Regular: return "ic_fluent_mail_inbox_20_regular"
     case .mailInbox24Filled: return "ic_fluent_mail_inbox_24_filled"
+    case .mailInbox24Light: return "ic_fluent_mail_inbox_24_light"
     case .mailInbox24Regular: return "ic_fluent_mail_inbox_24_regular"
     case .mailInbox28Filled: return "ic_fluent_mail_inbox_28_filled"
     case .mailInbox28Regular: return "ic_fluent_mail_inbox_28_regular"
@@ -32112,6 +32775,8 @@ import Foundation
     case .mailInboxCheckmark16Regular: return "ic_fluent_mail_inbox_checkmark_16_regular"
     case .mailInboxCheckmark20Filled: return "ic_fluent_mail_inbox_checkmark_20_filled"
     case .mailInboxCheckmark20Regular: return "ic_fluent_mail_inbox_checkmark_20_regular"
+    default: break }
+    switch self {
     case .mailInboxCheckmark24Filled: return "ic_fluent_mail_inbox_checkmark_24_filled"
     case .mailInboxCheckmark24Regular: return "ic_fluent_mail_inbox_checkmark_24_regular"
     case .mailInboxCheckmark28Filled: return "ic_fluent_mail_inbox_checkmark_28_filled"
@@ -32160,8 +32825,6 @@ import Foundation
     case .mailMultiple28Filled: return "ic_fluent_mail_multiple_28_filled"
     case .mailMultiple28Regular: return "ic_fluent_mail_multiple_28_regular"
     case .mailMultiple32Color: return "ic_fluent_mail_multiple_32_color"
-    default: break }
-    switch self {
     case .mailMultiple32Filled: return "ic_fluent_mail_multiple_32_filled"
     case .mailMultiple32Light: return "ic_fluent_mail_multiple_32_light"
     case .mailMultiple32Regular: return "ic_fluent_mail_multiple_32_regular"
@@ -32177,6 +32840,11 @@ import Foundation
     case .mailOpenPerson20Regular: return "ic_fluent_mail_open_person_20_regular"
     case .mailOpenPerson24Filled: return "ic_fluent_mail_open_person_24_filled"
     case .mailOpenPerson24Regular: return "ic_fluent_mail_open_person_24_regular"
+    case .mailOpenPerson28Filled: return "ic_fluent_mail_open_person_28_filled"
+    case .mailOpenPerson28Regular: return "ic_fluent_mail_open_person_28_regular"
+    case .mailOpenPerson32Filled: return "ic_fluent_mail_open_person_32_filled"
+    case .mailOpenPerson32Light: return "ic_fluent_mail_open_person_32_light"
+    case .mailOpenPerson32Regular: return "ic_fluent_mail_open_person_32_regular"
     case .mailPause16Filled: return "ic_fluent_mail_pause_16_filled"
     case .mailPause16Regular: return "ic_fluent_mail_pause_16_regular"
     case .mailPause20Filled: return "ic_fluent_mail_pause_20_filled"
@@ -32209,6 +32877,8 @@ import Foundation
     case .mailReadBriefcase48Filled: return "ic_fluent_mail_read_briefcase_48_filled"
     case .mailReadBriefcase48Regular: return "ic_fluent_mail_read_briefcase_48_regular"
     case .mailReadMultiple16Filled: return "ic_fluent_mail_read_multiple_16_filled"
+    default: break }
+    switch self {
     case .mailReadMultiple16Regular: return "ic_fluent_mail_read_multiple_16_regular"
     case .mailReadMultiple20Filled: return "ic_fluent_mail_read_multiple_20_filled"
     case .mailReadMultiple20Regular: return "ic_fluent_mail_read_multiple_20_regular"
@@ -32230,6 +32900,8 @@ import Foundation
     case .mailSettings16Regular: return "ic_fluent_mail_settings_16_regular"
     case .mailSettings20Filled: return "ic_fluent_mail_settings_20_filled"
     case .mailSettings20Regular: return "ic_fluent_mail_settings_20_regular"
+    case .mailSettings24Filled: return "ic_fluent_mail_settings_24_filled"
+    case .mailSettings24Regular: return "ic_fluent_mail_settings_24_regular"
     case .mailSettings28Filled: return "ic_fluent_mail_settings_28_filled"
     case .mailSettings28Regular: return "ic_fluent_mail_settings_28_regular"
     case .mailSettings32Filled: return "ic_fluent_mail_settings_32_filled"
@@ -32262,8 +32934,6 @@ import Foundation
     case .mailUnread24Regular: return "ic_fluent_mail_unread_24_regular"
     case .mailUnread28Filled: return "ic_fluent_mail_unread_28_filled"
     case .mailUnread28Regular: return "ic_fluent_mail_unread_28_regular"
-    default: break }
-    switch self {
     case .mailUnread32Filled: return "ic_fluent_mail_unread_32_filled"
     case .mailUnread32Light: return "ic_fluent_mail_unread_32_light"
     case .mailUnread32Regular: return "ic_fluent_mail_unread_32_regular"
@@ -32309,6 +32979,8 @@ import Foundation
     case .matchAppLayout20Filled: return "ic_fluent_match_app_layout_20_filled"
     case .matchAppLayout20Regular: return "ic_fluent_match_app_layout_20_regular"
     case .matchAppLayout24Filled: return "ic_fluent_match_app_layout_24_filled"
+    default: break }
+    switch self {
     case .matchAppLayout24Regular: return "ic_fluent_match_app_layout_24_regular"
     case .mathFormatLinear20Filled: return "ic_fluent_math_format_linear_20_filled"
     case .mathFormatLinear20Regular: return "ic_fluent_math_format_linear_20_regular"
@@ -32364,8 +33036,6 @@ import Foundation
     case .meetNow16Regular: return "ic_fluent_meet_now_16_regular"
     case .meetNow20Filled: return "ic_fluent_meet_now_20_filled"
     case .meetNow20Regular: return "ic_fluent_meet_now_20_regular"
-    default: break }
-    switch self {
     case .meetNow24Filled: return "ic_fluent_meet_now_24_filled"
     case .meetNow24Regular: return "ic_fluent_meet_now_24_regular"
     case .meetNow28Filled: return "ic_fluent_meet_now_28_filled"
@@ -32411,6 +33081,8 @@ import Foundation
     case .megaphoneOff20Regular: return "ic_fluent_megaphone_off_20_regular"
     case .megaphoneOff24Filled: return "ic_fluent_megaphone_off_24_filled"
     case .megaphoneOff24Regular: return "ic_fluent_megaphone_off_24_regular"
+    default: break }
+    switch self {
     case .megaphoneOff28Filled: return "ic_fluent_megaphone_off_28_filled"
     case .megaphoneOff28Regular: return "ic_fluent_megaphone_off_28_regular"
     case .memory16Filled: return "ic_fluent_memory_16_filled"
@@ -32466,8 +33138,6 @@ import Foundation
     case .micLink24Filled: return "ic_fluent_mic_link_24_filled"
     case .micLink24Regular: return "ic_fluent_mic_link_24_regular"
     case .micLink28Filled: return "ic_fluent_mic_link_28_filled"
-    default: break }
-    switch self {
     case .micLink28Regular: return "ic_fluent_mic_link_28_regular"
     case .micLink32Filled: return "ic_fluent_mic_link_32_filled"
     case .micLink32Regular: return "ic_fluent_mic_link_32_regular"
@@ -32513,6 +33183,8 @@ import Foundation
     case .micPulseOff16Regular: return "ic_fluent_mic_pulse_off_16_regular"
     case .micPulseOff20Filled: return "ic_fluent_mic_pulse_off_20_filled"
     case .micPulseOff20Regular: return "ic_fluent_mic_pulse_off_20_regular"
+    default: break }
+    switch self {
     case .micPulseOff24Filled: return "ic_fluent_mic_pulse_off_24_filled"
     case .micPulseOff24Regular: return "ic_fluent_mic_pulse_off_24_regular"
     case .micPulseOff28Filled: return "ic_fluent_mic_pulse_off_28_filled"
@@ -32568,8 +33240,6 @@ import Foundation
     case .microphoneChat32Filled: return "ic_fluent_microphone_chat_32_filled"
     case .microphoneChat32Regular: return "ic_fluent_microphone_chat_32_regular"
     case .microphoneChat48Filled: return "ic_fluent_microphone_chat_48_filled"
-    default: break }
-    switch self {
     case .microphoneChat48Regular: return "ic_fluent_microphone_chat_48_regular"
     case .microscope20Filled: return "ic_fluent_microscope_20_filled"
     case .microscope20Regular: return "ic_fluent_microscope_20_regular"
@@ -32615,6 +33285,8 @@ import Foundation
     case .molecule20Color: return "ic_fluent_molecule_20_color"
     case .molecule20Filled: return "ic_fluent_molecule_20_filled"
     case .molecule20Regular: return "ic_fluent_molecule_20_regular"
+    default: break }
+    switch self {
     case .molecule24Color: return "ic_fluent_molecule_24_color"
     case .molecule24Filled: return "ic_fluent_molecule_24_filled"
     case .molecule24Regular: return "ic_fluent_molecule_24_regular"
@@ -32670,8 +33342,6 @@ import Foundation
     case .moreCircle32Regular: return "ic_fluent_more_circle_32_regular"
     case .moreCircle48Filled: return "ic_fluent_more_circle_48_filled"
     case .moreCircle48Regular: return "ic_fluent_more_circle_48_regular"
-    default: break }
-    switch self {
     case .moreHorizontal16Filled: return "ic_fluent_more_horizontal_16_filled"
     case .moreHorizontal16Regular: return "ic_fluent_more_horizontal_16_regular"
     case .moreHorizontal20Filled: return "ic_fluent_more_horizontal_20_filled"
@@ -32717,6 +33387,8 @@ import Foundation
     case .moviesAndTv16Filled: return "ic_fluent_movies_and_tv_16_filled"
     case .moviesAndTv16Regular: return "ic_fluent_movies_and_tv_16_regular"
     case .moviesAndTv20Filled: return "ic_fluent_movies_and_tv_20_filled"
+    default: break }
+    switch self {
     case .moviesAndTv20Regular: return "ic_fluent_movies_and_tv_20_regular"
     case .moviesAndTv24Filled: return "ic_fluent_movies_and_tv_24_filled"
     case .moviesAndTv24Regular: return "ic_fluent_movies_and_tv_24_regular"
@@ -32772,8 +33444,6 @@ import Foundation
     case .multiplier2X48Regular: return "ic_fluent_multiplier_2x_48_regular"
     case .multiplier5X20Filled: return "ic_fluent_multiplier_5x_20_filled"
     case .multiplier5X20Regular: return "ic_fluent_multiplier_5x_20_regular"
-    default: break }
-    switch self {
     case .multiplier5X24Filled: return "ic_fluent_multiplier_5x_24_filled"
     case .multiplier5X24Regular: return "ic_fluent_multiplier_5x_24_regular"
     case .multiplier5X28Filled: return "ic_fluent_multiplier_5x_28_filled"
@@ -32819,6 +33489,8 @@ import Foundation
     case .myLocation24Filled: return "ic_fluent_my_location_24_filled"
     case .myLocation24Regular: return "ic_fluent_my_location_24_regular"
     case .navigation16Filled: return "ic_fluent_navigation_16_filled"
+    default: break }
+    switch self {
     case .navigation16Regular: return "ic_fluent_navigation_16_regular"
     case .navigation20Filled: return "ic_fluent_navigation_20_filled"
     case .navigation20Regular: return "ic_fluent_navigation_20_regular"
@@ -32874,8 +33546,6 @@ import Foundation
     case .news24Filled: return "ic_fluent_news_24_filled"
     case .news24Regular: return "ic_fluent_news_24_regular"
     case .news28Color: return "ic_fluent_news_28_color"
-    default: break }
-    switch self {
     case .news28Filled: return "ic_fluent_news_28_filled"
     case .news28Regular: return "ic_fluent_news_28_regular"
     case .next16Filled: return "ic_fluent_next_16_filled"
@@ -32919,6 +33589,12 @@ import Foundation
     case .noteEdit20Regular: return "ic_fluent_note_edit_20_regular"
     case .noteEdit24Filled: return "ic_fluent_note_edit_24_filled"
     case .noteEdit24Regular: return "ic_fluent_note_edit_24_regular"
+    case .notePeople16Filled: return "ic_fluent_note_people_16_filled"
+    case .notePeople16Regular: return "ic_fluent_note_people_16_regular"
+    default: break }
+    switch self {
+    case .notePeople20Filled: return "ic_fluent_note_people_20_filled"
+    case .notePeople20Regular: return "ic_fluent_note_people_20_regular"
     case .notePin16Filled: return "ic_fluent_note_pin_16_filled"
     case .notePin16Regular: return "ic_fluent_note_pin_16_regular"
     case .notePin20Filled: return "ic_fluent_note_pin_20_filled"
@@ -32951,6 +33627,10 @@ import Foundation
     case .notebookLightning20Regular: return "ic_fluent_notebook_lightning_20_regular"
     case .notebookLightning24Filled: return "ic_fluent_notebook_lightning_24_filled"
     case .notebookLightning24Regular: return "ic_fluent_notebook_lightning_24_regular"
+    case .notebookPeople16Filled: return "ic_fluent_notebook_people_16_filled"
+    case .notebookPeople16Regular: return "ic_fluent_notebook_people_16_regular"
+    case .notebookPeople20Filled: return "ic_fluent_notebook_people_20_filled"
+    case .notebookPeople20Regular: return "ic_fluent_notebook_people_20_regular"
     case .notebookQuestionMark20Color: return "ic_fluent_notebook_question_mark_20_color"
     case .notebookQuestionMark20Filled: return "ic_fluent_notebook_question_mark_20_filled"
     case .notebookQuestionMark20Regular: return "ic_fluent_notebook_question_mark_20_regular"
@@ -32976,8 +33656,6 @@ import Foundation
     case .notepad12Filled: return "ic_fluent_notepad_12_filled"
     case .notepad12Regular: return "ic_fluent_notepad_12_regular"
     case .notepad16Filled: return "ic_fluent_notepad_16_filled"
-    default: break }
-    switch self {
     case .notepad16Regular: return "ic_fluent_notepad_16_regular"
     case .notepad20Filled: return "ic_fluent_notepad_20_filled"
     case .notepad20Regular: return "ic_fluent_notepad_20_regular"
@@ -33015,6 +33693,8 @@ import Foundation
     case .notepadPersonOff28Regular: return "ic_fluent_notepad_person_off_28_regular"
     case .notepadPersonOff32Filled: return "ic_fluent_notepad_person_off_32_filled"
     case .notepadPersonOff32Regular: return "ic_fluent_notepad_person_off_32_regular"
+    default: break }
+    switch self {
     case .notepadPersonOff48Filled: return "ic_fluent_notepad_person_off_48_filled"
     case .notepadPersonOff48Regular: return "ic_fluent_notepad_person_off_48_regular"
     case .notepadSparkle16Filled: return "ic_fluent_notepad_sparkle_16_filled"
@@ -33078,8 +33758,6 @@ import Foundation
     case .numberCircle416Filled: return "ic_fluent_number_circle_4_16_filled"
     case .numberCircle416Regular: return "ic_fluent_number_circle_4_16_regular"
     case .numberCircle420Filled: return "ic_fluent_number_circle_4_20_filled"
-    default: break }
-    switch self {
     case .numberCircle420Regular: return "ic_fluent_number_circle_4_20_regular"
     case .numberCircle424Filled: return "ic_fluent_number_circle_4_24_filled"
     case .numberCircle424Regular: return "ic_fluent_number_circle_4_24_regular"
@@ -33117,6 +33795,8 @@ import Foundation
     case .numberCircle716Regular: return "ic_fluent_number_circle_7_16_regular"
     case .numberCircle720Filled: return "ic_fluent_number_circle_7_20_filled"
     case .numberCircle720Regular: return "ic_fluent_number_circle_7_20_regular"
+    default: break }
+    switch self {
     case .numberCircle724Filled: return "ic_fluent_number_circle_7_24_filled"
     case .numberCircle724Regular: return "ic_fluent_number_circle_7_24_regular"
     case .numberCircle728Filled: return "ic_fluent_number_circle_7_28_filled"
@@ -33180,8 +33860,6 @@ import Foundation
     case .numberSymbolSquare32Color: return "ic_fluent_number_symbol_square_32_color"
     case .numberSymbolSquare32Filled: return "ic_fluent_number_symbol_square_32_filled"
     case .numberSymbolSquare32Regular: return "ic_fluent_number_symbol_square_32_regular"
-    default: break }
-    switch self {
     case .omega16Filled: return "ic_fluent_omega_16_filled"
     case .omega16Regular: return "ic_fluent_omega_16_regular"
     case .omega20Filled: return "ic_fluent_omega_20_filled"
@@ -33207,6 +33885,10 @@ import Foundation
     case .open32Regular: return "ic_fluent_open_32_regular"
     case .open48Filled: return "ic_fluent_open_48_filled"
     case .open48Regular: return "ic_fluent_open_48_regular"
+    case .openDialog12Filled: return "ic_fluent_open_dialog_12_filled"
+    case .openDialog12Regular: return "ic_fluent_open_dialog_12_regular"
+    case .openDialog16Filled: return "ic_fluent_open_dialog_16_filled"
+    case .openDialog16Regular: return "ic_fluent_open_dialog_16_regular"
     case .openFolder16Filled: return "ic_fluent_open_folder_16_filled"
     case .openFolder16Regular: return "ic_fluent_open_folder_16_regular"
     case .openFolder20Filled: return "ic_fluent_open_folder_20_filled"
@@ -33215,6 +33897,8 @@ import Foundation
     case .openFolder24Regular: return "ic_fluent_open_folder_24_regular"
     case .openFolder28Filled: return "ic_fluent_open_folder_28_filled"
     case .openFolder28Regular: return "ic_fluent_open_folder_28_regular"
+    default: break }
+    switch self {
     case .openFolder48Filled: return "ic_fluent_open_folder_48_filled"
     case .openFolder48Regular: return "ic_fluent_open_folder_48_regular"
     case .openOff16Filled: return "ic_fluent_open_off_16_filled"
@@ -33282,8 +33966,6 @@ import Foundation
     case .organizationAdd24Regular: return "ic_fluent_organization_add_24_regular"
     case .organizationHorizontal16Filled: return "ic_fluent_organization_horizontal_16_filled"
     case .organizationHorizontal16Regular: return "ic_fluent_organization_horizontal_16_regular"
-    default: break }
-    switch self {
     case .organizationHorizontal20Filled: return "ic_fluent_organization_horizontal_20_filled"
     case .organizationHorizontal20Regular: return "ic_fluent_organization_horizontal_20_regular"
     case .organizationHorizontal24Filled: return "ic_fluent_organization_horizontal_24_filled"
@@ -33317,6 +33999,8 @@ import Foundation
     case .oven48Filled: return "ic_fluent_oven_48_filled"
     case .oven48Regular: return "ic_fluent_oven_48_regular"
     case .paddingDown20Filled: return "ic_fluent_padding_down_20_filled"
+    default: break }
+    switch self {
     case .paddingDown20Regular: return "ic_fluent_padding_down_20_regular"
     case .paddingDown24Filled: return "ic_fluent_padding_down_24_filled"
     case .paddingDown24Regular: return "ic_fluent_padding_down_24_regular"
@@ -33384,8 +34068,6 @@ import Foundation
     case .paintBucket20Regular: return "ic_fluent_paint_bucket_20_regular"
     case .paintBucket24Filled: return "ic_fluent_paint_bucket_24_filled"
     case .paintBucket24Regular: return "ic_fluent_paint_bucket_24_regular"
-    default: break }
-    switch self {
     case .paintBucketBrush16Filled: return "ic_fluent_paint_bucket_brush_16_filled"
     case .paintBucketBrush16Regular: return "ic_fluent_paint_bucket_brush_16_regular"
     case .paintBucketBrush20Filled: return "ic_fluent_paint_bucket_brush_20_filled"
@@ -33419,6 +34101,8 @@ import Foundation
     case .panelLeft48Filled: return "ic_fluent_panel_left_48_filled"
     case .panelLeft48Regular: return "ic_fluent_panel_left_48_regular"
     case .panelLeftAdd16Filled: return "ic_fluent_panel_left_add_16_filled"
+    default: break }
+    switch self {
     case .panelLeftAdd16Regular: return "ic_fluent_panel_left_add_16_regular"
     case .panelLeftAdd20Filled: return "ic_fluent_panel_left_add_20_filled"
     case .panelLeftAdd20Regular: return "ic_fluent_panel_left_add_20_regular"
@@ -33486,8 +34170,6 @@ import Foundation
     case .panelLeftHeaderKey24Filled: return "ic_fluent_panel_left_header_key_24_filled"
     case .panelLeftHeaderKey24Regular: return "ic_fluent_panel_left_header_key_24_regular"
     case .panelLeftKey16Filled: return "ic_fluent_panel_left_key_16_filled"
-    default: break }
-    switch self {
     case .panelLeftKey16Regular: return "ic_fluent_panel_left_key_16_regular"
     case .panelLeftKey20Filled: return "ic_fluent_panel_left_key_20_filled"
     case .panelLeftKey20Regular: return "ic_fluent_panel_left_key_20_regular"
@@ -33521,6 +34203,8 @@ import Foundation
     case .panelLeftTextAdd48Regular: return "ic_fluent_panel_left_text_add_48_regular"
     case .panelLeftTextDismiss16Filled: return "ic_fluent_panel_left_text_dismiss_16_filled"
     case .panelLeftTextDismiss16Regular: return "ic_fluent_panel_left_text_dismiss_16_regular"
+    default: break }
+    switch self {
     case .panelLeftTextDismiss20Filled: return "ic_fluent_panel_left_text_dismiss_20_filled"
     case .panelLeftTextDismiss20Regular: return "ic_fluent_panel_left_text_dismiss_20_regular"
     case .panelLeftTextDismiss24Filled: return "ic_fluent_panel_left_text_dismiss_24_filled"
@@ -33575,6 +34259,12 @@ import Foundation
     case .panelRightGallery28Regular: return "ic_fluent_panel_right_gallery_28_regular"
     case .panelSeparateWindow20Filled: return "ic_fluent_panel_separate_window_20_filled"
     case .panelSeparateWindow20Regular: return "ic_fluent_panel_separate_window_20_regular"
+    case .panelSquareRightText16Filled: return "ic_fluent_panel_square_right_text_16_filled"
+    case .panelSquareRightText16Regular: return "ic_fluent_panel_square_right_text_16_regular"
+    case .panelSquareRightText20Filled: return "ic_fluent_panel_square_right_text_20_filled"
+    case .panelSquareRightText20Regular: return "ic_fluent_panel_square_right_text_20_regular"
+    case .panelSquareRightText24Filled: return "ic_fluent_panel_square_right_text_24_filled"
+    case .panelSquareRightText24Regular: return "ic_fluent_panel_square_right_text_24_regular"
     case .panelTopContract20Filled: return "ic_fluent_panel_top_contract_20_filled"
     case .panelTopContract20Regular: return "ic_fluent_panel_top_contract_20_regular"
     case .panelTopExpand20Filled: return "ic_fluent_panel_top_expand_20_filled"
@@ -33588,8 +34278,6 @@ import Foundation
     case .panelTopGallery28Filled: return "ic_fluent_panel_top_gallery_28_filled"
     case .panelTopGallery28Regular: return "ic_fluent_panel_top_gallery_28_regular"
     case .password16Filled: return "ic_fluent_password_16_filled"
-    default: break }
-    switch self {
     case .password16Regular: return "ic_fluent_password_16_regular"
     case .password20Filled: return "ic_fluent_password_20_filled"
     case .password20Regular: return "ic_fluent_password_20_regular"
@@ -33617,6 +34305,8 @@ import Foundation
     case .patient20Filled: return "ic_fluent_patient_20_filled"
     case .patient20Regular: return "ic_fluent_patient_20_regular"
     case .patient24Color: return "ic_fluent_patient_24_color"
+    default: break }
+    switch self {
     case .patient24Filled: return "ic_fluent_patient_24_filled"
     case .patient24Regular: return "ic_fluent_patient_24_regular"
     case .patient32Color: return "ic_fluent_patient_32_color"
@@ -33690,8 +34380,6 @@ import Foundation
     case .pen16Regular: return "ic_fluent_pen_16_regular"
     case .pen20Filled: return "ic_fluent_pen_20_filled"
     case .pen20Regular: return "ic_fluent_pen_20_regular"
-    default: break }
-    switch self {
     case .pen24Filled: return "ic_fluent_pen_24_filled"
     case .pen24Regular: return "ic_fluent_pen_24_regular"
     case .pen28Filled: return "ic_fluent_pen_28_filled"
@@ -33719,6 +34407,8 @@ import Foundation
     case .penOff24Filled: return "ic_fluent_pen_off_24_filled"
     case .penOff24Regular: return "ic_fluent_pen_off_24_regular"
     case .penOff28Filled: return "ic_fluent_pen_off_28_filled"
+    default: break }
+    switch self {
     case .penOff28Regular: return "ic_fluent_pen_off_28_regular"
     case .penOff32Filled: return "ic_fluent_pen_off_32_filled"
     case .penOff32Regular: return "ic_fluent_pen_off_32_regular"
@@ -33792,8 +34482,6 @@ import Foundation
     case .peopleAdd16Regular: return "ic_fluent_people_add_16_regular"
     case .peopleAdd20Color: return "ic_fluent_people_add_20_color"
     case .peopleAdd20Filled: return "ic_fluent_people_add_20_filled"
-    default: break }
-    switch self {
     case .peopleAdd20Regular: return "ic_fluent_people_add_20_regular"
     case .peopleAdd24Color: return "ic_fluent_people_add_24_color"
     case .peopleAdd24Filled: return "ic_fluent_people_add_24_filled"
@@ -33821,6 +34509,8 @@ import Foundation
     case .peopleChat16Regular: return "ic_fluent_people_chat_16_regular"
     case .peopleChat20Color: return "ic_fluent_people_chat_20_color"
     case .peopleChat20Filled: return "ic_fluent_people_chat_20_filled"
+    default: break }
+    switch self {
     case .peopleChat20Regular: return "ic_fluent_people_chat_20_regular"
     case .peopleChat24Color: return "ic_fluent_people_chat_24_color"
     case .peopleChat24Filled: return "ic_fluent_people_chat_24_filled"
@@ -33894,8 +34584,6 @@ import Foundation
     case .peopleError16Filled: return "ic_fluent_people_error_16_filled"
     case .peopleError16Regular: return "ic_fluent_people_error_16_regular"
     case .peopleError20Filled: return "ic_fluent_people_error_20_filled"
-    default: break }
-    switch self {
     case .peopleError20Regular: return "ic_fluent_people_error_20_regular"
     case .peopleError24Filled: return "ic_fluent_people_error_24_filled"
     case .peopleError24Regular: return "ic_fluent_people_error_24_regular"
@@ -33923,6 +34611,8 @@ import Foundation
     case .peopleInterwoven28Color: return "ic_fluent_people_interwoven_28_color"
     case .peopleInterwoven28Filled: return "ic_fluent_people_interwoven_28_filled"
     case .peopleInterwoven28Regular: return "ic_fluent_people_interwoven_28_regular"
+    default: break }
+    switch self {
     case .peopleInterwoven32Color: return "ic_fluent_people_interwoven_32_color"
     case .peopleInterwoven32Filled: return "ic_fluent_people_interwoven_32_filled"
     case .peopleInterwoven32Regular: return "ic_fluent_people_interwoven_32_regular"
@@ -33996,8 +34686,6 @@ import Foundation
     case .peopleSearch24Regular: return "ic_fluent_people_search_24_regular"
     case .peopleSettings20Filled: return "ic_fluent_people_settings_20_filled"
     case .peopleSettings20Regular: return "ic_fluent_people_settings_20_regular"
-    default: break }
-    switch self {
     case .peopleSettings24Filled: return "ic_fluent_people_settings_24_filled"
     case .peopleSettings24Regular: return "ic_fluent_people_settings_24_regular"
     case .peopleSettings28Filled: return "ic_fluent_people_settings_28_filled"
@@ -34025,6 +34713,8 @@ import Foundation
     case .peopleSubtract32Regular: return "ic_fluent_people_subtract_32_regular"
     case .peopleSwap16Filled: return "ic_fluent_people_swap_16_filled"
     case .peopleSwap16Regular: return "ic_fluent_people_swap_16_regular"
+    default: break }
+    switch self {
     case .peopleSwap20Filled: return "ic_fluent_people_swap_20_filled"
     case .peopleSwap20Regular: return "ic_fluent_people_swap_20_regular"
     case .peopleSwap24Filled: return "ic_fluent_people_swap_24_filled"
@@ -34098,8 +34788,6 @@ import Foundation
     case .person24Color: return "ic_fluent_person_24_color"
     case .person24Filled: return "ic_fluent_person_24_filled"
     case .person24Regular: return "ic_fluent_person_24_regular"
-    default: break }
-    switch self {
     case .person28Color: return "ic_fluent_person_28_color"
     case .person28Filled: return "ic_fluent_person_28_filled"
     case .person28Regular: return "ic_fluent_person_28_regular"
@@ -34127,6 +34815,8 @@ import Foundation
     case .personAdd16Filled: return "ic_fluent_person_add_16_filled"
     case .personAdd16Regular: return "ic_fluent_person_add_16_regular"
     case .personAdd20Color: return "ic_fluent_person_add_20_color"
+    default: break }
+    switch self {
     case .personAdd20Filled: return "ic_fluent_person_add_20_filled"
     case .personAdd20Regular: return "ic_fluent_person_add_20_regular"
     case .personAdd24Color: return "ic_fluent_person_add_24_color"
@@ -34200,8 +34890,6 @@ import Foundation
     case .personBoard20Regular: return "ic_fluent_person_board_20_regular"
     case .personBoard24Filled: return "ic_fluent_person_board_24_filled"
     case .personBoard24Regular: return "ic_fluent_person_board_24_regular"
-    default: break }
-    switch self {
     case .personBoard28Filled: return "ic_fluent_person_board_28_filled"
     case .personBoard28Regular: return "ic_fluent_person_board_28_regular"
     case .personBoard32Filled: return "ic_fluent_person_board_32_filled"
@@ -34229,6 +34917,8 @@ import Foundation
     case .personCall24Filled: return "ic_fluent_person_call_24_filled"
     case .personCall24Regular: return "ic_fluent_person_call_24_regular"
     case .personChat16Filled: return "ic_fluent_person_chat_16_filled"
+    default: break }
+    switch self {
     case .personChat16Regular: return "ic_fluent_person_chat_16_regular"
     case .personChat20Filled: return "ic_fluent_person_chat_20_filled"
     case .personChat20Regular: return "ic_fluent_person_chat_20_regular"
@@ -34302,8 +34992,6 @@ import Foundation
     case .personFeedback28Filled: return "ic_fluent_person_feedback_28_filled"
     case .personFeedback28Regular: return "ic_fluent_person_feedback_28_regular"
     case .personFeedback32Color: return "ic_fluent_person_feedback_32_color"
-    default: break }
-    switch self {
     case .personFeedback32Filled: return "ic_fluent_person_feedback_32_filled"
     case .personFeedback32Light: return "ic_fluent_person_feedback_32_light"
     case .personFeedback32Regular: return "ic_fluent_person_feedback_32_regular"
@@ -34331,6 +35019,8 @@ import Foundation
     case .personHeart28Color: return "ic_fluent_person_heart_28_color"
     case .personHeart28Filled: return "ic_fluent_person_heart_28_filled"
     case .personHeart28Regular: return "ic_fluent_person_heart_28_regular"
+    default: break }
+    switch self {
     case .personHeart32Color: return "ic_fluent_person_heart_32_color"
     case .personHeart32Filled: return "ic_fluent_person_heart_32_filled"
     case .personHeart32Regular: return "ic_fluent_person_heart_32_regular"
@@ -34404,8 +35094,6 @@ import Foundation
     case .personMail32Light: return "ic_fluent_person_mail_32_light"
     case .personMail32Regular: return "ic_fluent_person_mail_32_regular"
     case .personMail48Filled: return "ic_fluent_person_mail_48_filled"
-    default: break }
-    switch self {
     case .personMail48Regular: return "ic_fluent_person_mail_48_regular"
     case .personMoney20Filled: return "ic_fluent_person_money_20_filled"
     case .personMoney20Regular: return "ic_fluent_person_money_20_regular"
@@ -34433,6 +35121,8 @@ import Foundation
     case .personPhone24Regular: return "ic_fluent_person_phone_24_regular"
     case .personPill20Filled: return "ic_fluent_person_pill_20_filled"
     case .personPill20Regular: return "ic_fluent_person_pill_20_regular"
+    default: break }
+    switch self {
     case .personPill24Filled: return "ic_fluent_person_pill_24_filled"
     case .personPill24Regular: return "ic_fluent_person_pill_24_regular"
     case .personProhibited16Filled: return "ic_fluent_person_prohibited_16_filled"
@@ -34506,8 +35196,6 @@ import Foundation
     case .personSquare32Regular: return "ic_fluent_person_square_32_regular"
     case .personSquareAdd16Filled: return "ic_fluent_person_square_add_16_filled"
     case .personSquareAdd16Regular: return "ic_fluent_person_square_add_16_regular"
-    default: break }
-    switch self {
     case .personSquareAdd20Filled: return "ic_fluent_person_square_add_20_filled"
     case .personSquareAdd20Regular: return "ic_fluent_person_square_add_20_regular"
     case .personSquareAdd24Filled: return "ic_fluent_person_square_add_24_filled"
@@ -34535,6 +35223,8 @@ import Foundation
     case .personStar48Filled: return "ic_fluent_person_star_48_filled"
     case .personStar48Regular: return "ic_fluent_person_star_48_regular"
     case .personStarburst16Color: return "ic_fluent_person_starburst_16_color"
+    default: break }
+    switch self {
     case .personStarburst16Filled: return "ic_fluent_person_starburst_16_filled"
     case .personStarburst16Regular: return "ic_fluent_person_starburst_16_regular"
     case .personStarburst20Color: return "ic_fluent_person_starburst_20_color"
@@ -34608,8 +35298,6 @@ import Foundation
     case .personTentative24Regular: return "ic_fluent_person_tentative_24_regular"
     case .personTentative32Color: return "ic_fluent_person_tentative_32_color"
     case .personTentative32Filled: return "ic_fluent_person_tentative_32_filled"
-    default: break }
-    switch self {
     case .personTentative32Regular: return "ic_fluent_person_tentative_32_regular"
     case .personVoice16Filled: return "ic_fluent_person_voice_16_filled"
     case .personVoice16Regular: return "ic_fluent_person_voice_16_regular"
@@ -34637,6 +35325,8 @@ import Foundation
     case .personWarning24Filled: return "ic_fluent_person_warning_24_filled"
     case .personWarning24Regular: return "ic_fluent_person_warning_24_regular"
     case .personWarning28Color: return "ic_fluent_person_warning_28_color"
+    default: break }
+    switch self {
     case .personWarning28Filled: return "ic_fluent_person_warning_28_filled"
     case .personWarning28Regular: return "ic_fluent_person_warning_28_regular"
     case .personWarning32Color: return "ic_fluent_person_warning_32_color"
@@ -34710,8 +35400,6 @@ import Foundation
     case .phoneDismiss20Regular: return "ic_fluent_phone_dismiss_20_regular"
     case .phoneDismiss24Filled: return "ic_fluent_phone_dismiss_24_filled"
     case .phoneDismiss24Regular: return "ic_fluent_phone_dismiss_24_regular"
-    default: break }
-    switch self {
     case .phoneEdit20Filled: return "ic_fluent_phone_edit_20_filled"
     case .phoneEdit20Regular: return "ic_fluent_phone_edit_20_regular"
     case .phoneEdit24Filled: return "ic_fluent_phone_edit_24_filled"
@@ -34739,6 +35427,8 @@ import Foundation
     case .phoneLaptop20Filled: return "ic_fluent_phone_laptop_20_filled"
     case .phoneLaptop20Regular: return "ic_fluent_phone_laptop_20_regular"
     case .phoneLaptop24Color: return "ic_fluent_phone_laptop_24_color"
+    default: break }
+    switch self {
     case .phoneLaptop24Filled: return "ic_fluent_phone_laptop_24_filled"
     case .phoneLaptop24Regular: return "ic_fluent_phone_laptop_24_regular"
     case .phoneLaptop32Color: return "ic_fluent_phone_laptop_32_color"
@@ -34812,8 +35502,6 @@ import Foundation
     case .phoneUpdateCheckmark20Regular: return "ic_fluent_phone_update_checkmark_20_regular"
     case .phoneUpdateCheckmark24Filled: return "ic_fluent_phone_update_checkmark_24_filled"
     case .phoneUpdateCheckmark24Regular: return "ic_fluent_phone_update_checkmark_24_regular"
-    default: break }
-    switch self {
     case .phoneVerticalScroll20Filled: return "ic_fluent_phone_vertical_scroll_20_filled"
     case .phoneVerticalScroll20Regular: return "ic_fluent_phone_vertical_scroll_20_regular"
     case .phoneVerticalScroll24Filled: return "ic_fluent_phone_vertical_scroll_24_filled"
@@ -34841,6 +35529,8 @@ import Foundation
     case .pictureInPicture32Filled: return "ic_fluent_picture_in_picture_32_filled"
     case .pictureInPicture32Light: return "ic_fluent_picture_in_picture_32_light"
     case .pictureInPicture32Regular: return "ic_fluent_picture_in_picture_32_regular"
+    default: break }
+    switch self {
     case .pictureInPictureEnter16Filled: return "ic_fluent_picture_in_picture_enter_16_filled"
     case .pictureInPictureEnter16Regular: return "ic_fluent_picture_in_picture_enter_16_regular"
     case .pictureInPictureEnter20Filled: return "ic_fluent_picture_in_picture_enter_20_filled"
@@ -34914,8 +35604,6 @@ import Foundation
     case .pipelinePlay20Filled: return "ic_fluent_pipeline_play_20_filled"
     case .pipelinePlay20Regular: return "ic_fluent_pipeline_play_20_regular"
     case .pivot16Filled: return "ic_fluent_pivot_16_filled"
-    default: break }
-    switch self {
     case .pivot16Regular: return "ic_fluent_pivot_16_regular"
     case .pivot20Filled: return "ic_fluent_pivot_20_filled"
     case .pivot20Regular: return "ic_fluent_pivot_20_regular"
@@ -34943,6 +35631,8 @@ import Foundation
     case .plantGrass24Regular: return "ic_fluent_plant_grass_24_regular"
     case .plantGrass28Filled: return "ic_fluent_plant_grass_28_filled"
     case .plantGrass28Regular: return "ic_fluent_plant_grass_28_regular"
+    default: break }
+    switch self {
     case .plantRagweed20Filled: return "ic_fluent_plant_ragweed_20_filled"
     case .plantRagweed20Regular: return "ic_fluent_plant_ragweed_20_regular"
     case .plantRagweed24Filled: return "ic_fluent_plant_ragweed_24_filled"
@@ -35016,8 +35706,6 @@ import Foundation
     case .plugConnectedSettings24Filled: return "ic_fluent_plug_connected_settings_24_filled"
     case .plugConnectedSettings24Regular: return "ic_fluent_plug_connected_settings_24_regular"
     case .plugDisconnected16Filled: return "ic_fluent_plug_disconnected_16_filled"
-    default: break }
-    switch self {
     case .plugDisconnected16Regular: return "ic_fluent_plug_disconnected_16_regular"
     case .plugDisconnected20Filled: return "ic_fluent_plug_disconnected_20_filled"
     case .plugDisconnected20Regular: return "ic_fluent_plug_disconnected_20_regular"
@@ -35045,6 +35733,8 @@ import Foundation
     case .poll20Color: return "ic_fluent_poll_20_color"
     case .poll20Filled: return "ic_fluent_poll_20_filled"
     case .poll20Regular: return "ic_fluent_poll_20_regular"
+    default: break }
+    switch self {
     case .poll24Color: return "ic_fluent_poll_24_color"
     case .poll24Filled: return "ic_fluent_poll_24_filled"
     case .poll24Regular: return "ic_fluent_poll_24_regular"
@@ -35118,8 +35808,6 @@ import Foundation
     case .premium20Color: return "ic_fluent_premium_20_color"
     case .premium20Filled: return "ic_fluent_premium_20_filled"
     case .premium20Regular: return "ic_fluent_premium_20_regular"
-    default: break }
-    switch self {
     case .premium24Color: return "ic_fluent_premium_24_color"
     case .premium24Filled: return "ic_fluent_premium_24_filled"
     case .premium24Regular: return "ic_fluent_premium_24_regular"
@@ -35147,6 +35835,8 @@ import Foundation
     case .presenceAvailable24Regular: return "ic_fluent_presence_available_24_regular"
     case .presenceAway10Filled: return "ic_fluent_presence_away_10_filled"
     case .presenceAway10Regular: return "ic_fluent_presence_away_10_regular"
+    default: break }
+    switch self {
     case .presenceAway12Filled: return "ic_fluent_presence_away_12_filled"
     case .presenceAway12Regular: return "ic_fluent_presence_away_12_regular"
     case .presenceAway16Filled: return "ic_fluent_presence_away_16_filled"
@@ -35220,8 +35910,6 @@ import Foundation
     case .previewLink24Regular: return "ic_fluent_preview_link_24_regular"
     case .previewLink28Filled: return "ic_fluent_preview_link_28_filled"
     case .previewLink28Regular: return "ic_fluent_preview_link_28_regular"
-    default: break }
-    switch self {
     case .previewLink32Filled: return "ic_fluent_preview_link_32_filled"
     case .previewLink32Light: return "ic_fluent_preview_link_32_light"
     case .previewLink32Regular: return "ic_fluent_preview_link_32_regular"
@@ -35249,6 +35937,8 @@ import Foundation
     case .print24Regular: return "ic_fluent_print_24_regular"
     case .print28Filled: return "ic_fluent_print_28_filled"
     case .print28Regular: return "ic_fluent_print_28_regular"
+    default: break }
+    switch self {
     case .print32Filled: return "ic_fluent_print_32_filled"
     case .print32Light: return "ic_fluent_print_32_light"
     case .print32Regular: return "ic_fluent_print_32_regular"
@@ -35322,8 +36012,6 @@ import Foundation
     case .projectionScreenTextSparkle20Regular: return "ic_fluent_projection_screen_text_sparkle_20_regular"
     case .prompt16Filled: return "ic_fluent_prompt_16_filled"
     case .prompt16Regular: return "ic_fluent_prompt_16_regular"
-    default: break }
-    switch self {
     case .prompt20Filled: return "ic_fluent_prompt_20_filled"
     case .prompt20Regular: return "ic_fluent_prompt_20_regular"
     case .prompt24Filled: return "ic_fluent_prompt_24_filled"
@@ -35351,6 +36039,8 @@ import Foundation
     case .pulseSquare20Filled: return "ic_fluent_pulse_square_20_filled"
     case .pulseSquare20Regular: return "ic_fluent_pulse_square_20_regular"
     case .pulseSquare24Filled: return "ic_fluent_pulse_square_24_filled"
+    default: break }
+    switch self {
     case .pulseSquare24Regular: return "ic_fluent_pulse_square_24_regular"
     case .puzzleCube16Filled: return "ic_fluent_puzzle_cube_16_filled"
     case .puzzleCube16Regular: return "ic_fluent_puzzle_cube_16_regular"
@@ -35424,8 +36114,6 @@ import Foundation
     case .questionCircle16Regular: return "ic_fluent_question_circle_16_regular"
     case .questionCircle20Color: return "ic_fluent_question_circle_20_color"
     case .questionCircle20Filled: return "ic_fluent_question_circle_20_filled"
-    default: break }
-    switch self {
     case .questionCircle20Regular: return "ic_fluent_question_circle_20_regular"
     case .questionCircle24Color: return "ic_fluent_question_circle_24_color"
     case .questionCircle24Filled: return "ic_fluent_question_circle_24_filled"
@@ -35453,6 +36141,8 @@ import Foundation
     case .quizNew24Regular: return "ic_fluent_quiz_new_24_regular"
     case .quizNew28Filled: return "ic_fluent_quiz_new_28_filled"
     case .quizNew28Regular: return "ic_fluent_quiz_new_28_regular"
+    default: break }
+    switch self {
     case .quizNew48Filled: return "ic_fluent_quiz_new_48_filled"
     case .quizNew48Regular: return "ic_fluent_quiz_new_48_regular"
     case .radar20Filled: return "ic_fluent_radar_20_filled"
@@ -35526,8 +36216,6 @@ import Foundation
     case .readingList28Regular: return "ic_fluent_reading_list_28_regular"
     case .readingListAdd16Filled: return "ic_fluent_reading_list_add_16_filled"
     case .readingListAdd16Regular: return "ic_fluent_reading_list_add_16_regular"
-    default: break }
-    switch self {
     case .readingListAdd20Filled: return "ic_fluent_reading_list_add_20_filled"
     case .readingListAdd20Regular: return "ic_fluent_reading_list_add_20_regular"
     case .readingListAdd24Filled: return "ic_fluent_reading_list_add_24_filled"
@@ -35555,6 +36243,8 @@ import Foundation
     case .receipt28Filled: return "ic_fluent_receipt_28_filled"
     case .receipt28Regular: return "ic_fluent_receipt_28_regular"
     case .receipt32Color: return "ic_fluent_receipt_32_color"
+    default: break }
+    switch self {
     case .receipt32Filled: return "ic_fluent_receipt_32_filled"
     case .receipt32Regular: return "ic_fluent_receipt_32_regular"
     case .receipt48Filled: return "ic_fluent_receipt_48_filled"
@@ -35628,8 +36318,6 @@ import Foundation
     case .rectangleLandscape28Filled: return "ic_fluent_rectangle_landscape_28_filled"
     case .rectangleLandscape28Regular: return "ic_fluent_rectangle_landscape_28_regular"
     case .rectangleLandscape32Filled: return "ic_fluent_rectangle_landscape_32_filled"
-    default: break }
-    switch self {
     case .rectangleLandscape32Light: return "ic_fluent_rectangle_landscape_32_light"
     case .rectangleLandscape32Regular: return "ic_fluent_rectangle_landscape_32_regular"
     case .rectangleLandscape48Filled: return "ic_fluent_rectangle_landscape_48_filled"
@@ -35657,6 +36345,8 @@ import Foundation
     case .rectangleLandscapeSparkle32Filled: return "ic_fluent_rectangle_landscape_sparkle_32_filled"
     case .rectangleLandscapeSparkle32Regular: return "ic_fluent_rectangle_landscape_sparkle_32_regular"
     case .rectangleLandscapeSparkle48Filled: return "ic_fluent_rectangle_landscape_sparkle_48_filled"
+    default: break }
+    switch self {
     case .rectangleLandscapeSparkle48Regular: return "ic_fluent_rectangle_landscape_sparkle_48_regular"
     case .rectangleLandscapeSync16Filled: return "ic_fluent_rectangle_landscape_sync_16_filled"
     case .rectangleLandscapeSync16Regular: return "ic_fluent_rectangle_landscape_sync_16_regular"
@@ -35690,6 +36380,20 @@ import Foundation
     case .rectanglePortrait48Regular: return "ic_fluent_rectangle_portrait_48_regular"
     case .rectanglePortraitLocationTarget20Filled: return "ic_fluent_rectangle_portrait_location_target_20_filled"
     case .rectanglePortraitLocationTarget20Regular: return "ic_fluent_rectangle_portrait_location_target_20_regular"
+    case .rectanglePortraitSlash16Filled: return "ic_fluent_rectangle_portrait_slash_16_filled"
+    case .rectanglePortraitSlash16Regular: return "ic_fluent_rectangle_portrait_slash_16_regular"
+    case .rectanglePortraitSlash20Filled: return "ic_fluent_rectangle_portrait_slash_20_filled"
+    case .rectanglePortraitSlash20Regular: return "ic_fluent_rectangle_portrait_slash_20_regular"
+    case .rectanglePortraitSlash24Filled: return "ic_fluent_rectangle_portrait_slash_24_filled"
+    case .rectanglePortraitSlash24Light: return "ic_fluent_rectangle_portrait_slash_24_light"
+    case .rectanglePortraitSlash24Regular: return "ic_fluent_rectangle_portrait_slash_24_regular"
+    case .rectanglePortraitSlashMultiple16Filled: return "ic_fluent_rectangle_portrait_slash_multiple_16_filled"
+    case .rectanglePortraitSlashMultiple16Regular: return "ic_fluent_rectangle_portrait_slash_multiple_16_regular"
+    case .rectanglePortraitSlashMultiple20Filled: return "ic_fluent_rectangle_portrait_slash_multiple_20_filled"
+    case .rectanglePortraitSlashMultiple20Regular: return "ic_fluent_rectangle_portrait_slash_multiple_20_regular"
+    case .rectanglePortraitSlashMultiple24Filled: return "ic_fluent_rectangle_portrait_slash_multiple_24_filled"
+    case .rectanglePortraitSlashMultiple24Light: return "ic_fluent_rectangle_portrait_slash_multiple_24_light"
+    case .rectanglePortraitSlashMultiple24Regular: return "ic_fluent_rectangle_portrait_slash_multiple_24_regular"
     case .recycle20Filled: return "ic_fluent_recycle_20_filled"
     case .recycle20Regular: return "ic_fluent_recycle_20_regular"
     case .recycle32Filled: return "ic_fluent_recycle_32_filled"
@@ -35730,8 +36434,6 @@ import Foundation
     case .reorder20Regular: return "ic_fluent_reorder_20_regular"
     case .replay16Filled: return "ic_fluent_replay_16_filled"
     case .replay16Regular: return "ic_fluent_replay_16_regular"
-    default: break }
-    switch self {
     case .replay20Filled: return "ic_fluent_replay_20_filled"
     case .replay20Regular: return "ic_fluent_replay_20_regular"
     case .replay24Filled: return "ic_fluent_replay_24_filled"
@@ -35745,6 +36447,8 @@ import Foundation
     case .resize20Filled: return "ic_fluent_resize_20_filled"
     case .resize20Regular: return "ic_fluent_resize_20_regular"
     case .resize24Filled: return "ic_fluent_resize_24_filled"
+    default: break }
+    switch self {
     case .resize24Regular: return "ic_fluent_resize_24_regular"
     case .resize28Filled: return "ic_fluent_resize_28_filled"
     case .resize28Regular: return "ic_fluent_resize_28_regular"
@@ -35832,8 +36536,6 @@ import Foundation
     case .ribbonAdd24Filled: return "ic_fluent_ribbon_add_24_filled"
     case .ribbonAdd24Regular: return "ic_fluent_ribbon_add_24_regular"
     case .ribbonOff12Filled: return "ic_fluent_ribbon_off_12_filled"
-    default: break }
-    switch self {
     case .ribbonOff12Regular: return "ic_fluent_ribbon_off_12_regular"
     case .ribbonOff16Filled: return "ic_fluent_ribbon_off_16_filled"
     case .ribbonOff16Regular: return "ic_fluent_ribbon_off_16_regular"
@@ -35847,6 +36549,8 @@ import Foundation
     case .ribbonOff32Regular: return "ic_fluent_ribbon_off_32_regular"
     case .ribbonStar20Color: return "ic_fluent_ribbon_star_20_color"
     case .ribbonStar20Filled: return "ic_fluent_ribbon_star_20_filled"
+    default: break }
+    switch self {
     case .ribbonStar20Regular: return "ic_fluent_ribbon_star_20_regular"
     case .ribbonStar24Color: return "ic_fluent_ribbon_star_24_color"
     case .ribbonStar24Filled: return "ic_fluent_ribbon_star_24_filled"
@@ -35909,6 +36613,20 @@ import Foundation
     case .rowChild28Regular: return "ic_fluent_row_child_28_regular"
     case .rowChild32Filled: return "ic_fluent_row_child_32_filled"
     case .rowChild32Regular: return "ic_fluent_row_child_32_regular"
+    case .rowThreeFocusBottomPerson16Filled: return "ic_fluent_row_three_focus_bottom_person_16_filled"
+    case .rowThreeFocusBottomPerson16Regular: return "ic_fluent_row_three_focus_bottom_person_16_regular"
+    case .rowThreeFocusBottomPerson20Filled: return "ic_fluent_row_three_focus_bottom_person_20_filled"
+    case .rowThreeFocusBottomPerson20Regular: return "ic_fluent_row_three_focus_bottom_person_20_regular"
+    case .rowThreeFocusBottomPerson24Filled: return "ic_fluent_row_three_focus_bottom_person_24_filled"
+    case .rowThreeFocusBottomPerson24Light: return "ic_fluent_row_three_focus_bottom_person_24_light"
+    case .rowThreeFocusBottomPerson24Regular: return "ic_fluent_row_three_focus_bottom_person_24_regular"
+    case .rowThreeFocusTopPerson16Filled: return "ic_fluent_row_three_focus_top_person_16_filled"
+    case .rowThreeFocusTopPerson16Regular: return "ic_fluent_row_three_focus_top_person_16_regular"
+    case .rowThreeFocusTopPerson20Filled: return "ic_fluent_row_three_focus_top_person_20_filled"
+    case .rowThreeFocusTopPerson20Regular: return "ic_fluent_row_three_focus_top_person_20_regular"
+    case .rowThreeFocusTopPerson24Filled: return "ic_fluent_row_three_focus_top_person_24_filled"
+    case .rowThreeFocusTopPerson24Light: return "ic_fluent_row_three_focus_top_person_24_light"
+    case .rowThreeFocusTopPerson24Regular: return "ic_fluent_row_three_focus_top_person_24_regular"
     case .rowTriple20Filled: return "ic_fluent_row_triple_20_filled"
     case .rowTriple20Regular: return "ic_fluent_row_triple_20_regular"
     case .rowTriple24Filled: return "ic_fluent_row_triple_24_filled"
@@ -35933,9 +36651,9 @@ import Foundation
     case .ruler32Regular: return "ic_fluent_ruler_32_regular"
     case .ruler48Filled: return "ic_fluent_ruler_48_filled"
     case .ruler48Regular: return "ic_fluent_ruler_48_regular"
-    case .run16Filled: return "ic_fluent_run_16_filled"
     default: break }
     switch self {
+    case .run16Filled: return "ic_fluent_run_16_filled"
     case .run16Regular: return "ic_fluent_run_16_regular"
     case .run20Filled: return "ic_fluent_run_20_filled"
     case .run20Regular: return "ic_fluent_run_20_regular"
@@ -35974,6 +36692,11 @@ import Foundation
     case .saveEdit20Regular: return "ic_fluent_save_edit_20_regular"
     case .saveEdit24Filled: return "ic_fluent_save_edit_24_filled"
     case .saveEdit24Regular: return "ic_fluent_save_edit_24_regular"
+    case .saveEdit28Filled: return "ic_fluent_save_edit_28_filled"
+    case .saveEdit28Regular: return "ic_fluent_save_edit_28_regular"
+    case .saveEdit32Filled: return "ic_fluent_save_edit_32_filled"
+    case .saveEdit32Light: return "ic_fluent_save_edit_32_light"
+    case .saveEdit32Regular: return "ic_fluent_save_edit_32_regular"
     case .saveImage20Filled: return "ic_fluent_save_image_20_filled"
     case .saveImage20Regular: return "ic_fluent_save_image_20_regular"
     case .saveMultiple16Filled: return "ic_fluent_save_multiple_16_filled"
@@ -36030,14 +36753,14 @@ import Foundation
     case .scan24Regular: return "ic_fluent_scan_24_regular"
     case .scanCamera16Filled: return "ic_fluent_scan_camera_16_filled"
     case .scanCamera16Regular: return "ic_fluent_scan_camera_16_regular"
+    default: break }
+    switch self {
     case .scanCamera20Filled: return "ic_fluent_scan_camera_20_filled"
     case .scanCamera20Regular: return "ic_fluent_scan_camera_20_regular"
     case .scanCamera24Filled: return "ic_fluent_scan_camera_24_filled"
     case .scanCamera24Regular: return "ic_fluent_scan_camera_24_regular"
     case .scanCamera28Filled: return "ic_fluent_scan_camera_28_filled"
     case .scanCamera28Regular: return "ic_fluent_scan_camera_28_regular"
-    default: break }
-    switch self {
     case .scanCamera48Filled: return "ic_fluent_scan_camera_48_filled"
     case .scanCamera48Regular: return "ic_fluent_scan_camera_48_regular"
     case .scanDash12Filled: return "ic_fluent_scan_dash_12_filled"
@@ -36132,14 +36855,14 @@ import Foundation
     case .screenCut20Filled: return "ic_fluent_screen_cut_20_filled"
     case .screenCut20Regular: return "ic_fluent_screen_cut_20_regular"
     case .screenPerson20Filled: return "ic_fluent_screen_person_20_filled"
+    default: break }
+    switch self {
     case .screenPerson20Regular: return "ic_fluent_screen_person_20_regular"
     case .screenSearch20Filled: return "ic_fluent_screen_search_20_filled"
     case .screenSearch20Regular: return "ic_fluent_screen_search_20_regular"
     case .screenSearch24Filled: return "ic_fluent_screen_search_24_filled"
     case .screenSearch24Regular: return "ic_fluent_screen_search_24_regular"
     case .screenshot16Filled: return "ic_fluent_screenshot_16_filled"
-    default: break }
-    switch self {
     case .screenshot16Regular: return "ic_fluent_screenshot_16_regular"
     case .screenshot20Filled: return "ic_fluent_screenshot_20_filled"
     case .screenshot20Regular: return "ic_fluent_screenshot_20_regular"
@@ -36220,6 +36943,12 @@ import Foundation
     case .searchVisual24Color: return "ic_fluent_search_visual_24_color"
     case .searchVisual24Filled: return "ic_fluent_search_visual_24_filled"
     case .searchVisual24Regular: return "ic_fluent_search_visual_24_regular"
+    case .searchVisual28Filled: return "ic_fluent_search_visual_28_filled"
+    case .searchVisual28Regular: return "ic_fluent_search_visual_28_regular"
+    case .searchVisual32Filled: return "ic_fluent_search_visual_32_filled"
+    case .searchVisual32Regular: return "ic_fluent_search_visual_32_regular"
+    case .searchVisual48Filled: return "ic_fluent_search_visual_48_filled"
+    case .searchVisual48Regular: return "ic_fluent_search_visual_48_regular"
     case .seat16Filled: return "ic_fluent_seat_16_filled"
     case .seat16Regular: return "ic_fluent_seat_16_regular"
     case .seat20Filled: return "ic_fluent_seat_20_filled"
@@ -36228,6 +36957,8 @@ import Foundation
     case .seat24Regular: return "ic_fluent_seat_24_regular"
     case .seatAdd16Filled: return "ic_fluent_seat_add_16_filled"
     case .seatAdd16Regular: return "ic_fluent_seat_add_16_regular"
+    default: break }
+    switch self {
     case .seatAdd20Filled: return "ic_fluent_seat_add_20_filled"
     case .seatAdd20Regular: return "ic_fluent_seat_add_20_regular"
     case .seatAdd24Filled: return "ic_fluent_seat_add_24_filled"
@@ -36240,8 +36971,6 @@ import Foundation
     case .selectAllOff16Regular: return "ic_fluent_select_all_off_16_regular"
     case .selectAllOff20Filled: return "ic_fluent_select_all_off_20_filled"
     case .selectAllOff20Regular: return "ic_fluent_select_all_off_20_regular"
-    default: break }
-    switch self {
     case .selectAllOff24Filled: return "ic_fluent_select_all_off_24_filled"
     case .selectAllOff24Regular: return "ic_fluent_select_all_off_24_regular"
     case .selectAllOn16Filled: return "ic_fluent_select_all_on_16_filled"
@@ -36330,6 +37059,8 @@ import Foundation
     case .serialPort24Regular: return "ic_fluent_serial_port_24_regular"
     case .serialPortOff16Filled: return "ic_fluent_serial_port_off_16_filled"
     case .serialPortOff16Regular: return "ic_fluent_serial_port_off_16_regular"
+    default: break }
+    switch self {
     case .serialPortOff20Filled: return "ic_fluent_serial_port_off_20_filled"
     case .serialPortOff20Regular: return "ic_fluent_serial_port_off_20_regular"
     case .serialPortOff24Filled: return "ic_fluent_serial_port_off_24_filled"
@@ -36342,8 +37073,6 @@ import Foundation
     case .server20Regular: return "ic_fluent_server_20_regular"
     case .server24Filled: return "ic_fluent_server_24_filled"
     case .server24Regular: return "ic_fluent_server_24_regular"
-    default: break }
-    switch self {
     case .serverLink16Filled: return "ic_fluent_server_link_16_filled"
     case .serverLink16Regular: return "ic_fluent_server_link_16_regular"
     case .serverLink20Filled: return "ic_fluent_server_link_20_filled"
@@ -36432,6 +37161,8 @@ import Foundation
     case .shapeUnion24Filled: return "ic_fluent_shape_union_24_filled"
     case .shapeUnion24Regular: return "ic_fluent_shape_union_24_regular"
     case .shapes16Filled: return "ic_fluent_shapes_16_filled"
+    default: break }
+    switch self {
     case .shapes16Regular: return "ic_fluent_shapes_16_regular"
     case .shapes20Filled: return "ic_fluent_shapes_20_filled"
     case .shapes20Regular: return "ic_fluent_shapes_20_regular"
@@ -36443,9 +37174,16 @@ import Foundation
     case .shapes32Regular: return "ic_fluent_shapes_32_regular"
     case .shapes48Filled: return "ic_fluent_shapes_48_filled"
     case .shapes48Regular: return "ic_fluent_shapes_48_regular"
+    case .shapesBrush16Filled: return "ic_fluent_shapes_brush_16_filled"
+    case .shapesBrush16Regular: return "ic_fluent_shapes_brush_16_regular"
+    case .shapesBrush20Filled: return "ic_fluent_shapes_brush_20_filled"
+    case .shapesBrush20Regular: return "ic_fluent_shapes_brush_20_regular"
+    case .shapesBrush24Filled: return "ic_fluent_shapes_brush_24_filled"
+    case .shapesBrush24Light: return "ic_fluent_shapes_brush_24_light"
+    case .shapesBrush24Regular: return "ic_fluent_shapes_brush_24_regular"
+    case .share12Filled: return "ic_fluent_share_12_filled"
+    case .share12Regular: return "ic_fluent_share_12_regular"
     case .share16Filled: return "ic_fluent_share_16_filled"
-    default: break }
-    switch self {
     case .share16Regular: return "ic_fluent_share_16_regular"
     case .share20Filled: return "ic_fluent_share_20_filled"
     case .share20Regular: return "ic_fluent_share_20_regular"
@@ -36525,6 +37263,8 @@ import Foundation
     case .shareScreenPersonP20Regular: return "ic_fluent_share_screen_person_p_20_regular"
     case .shareScreenPersonP24Filled: return "ic_fluent_share_screen_person_p_24_filled"
     case .shareScreenPersonP24Regular: return "ic_fluent_share_screen_person_p_24_regular"
+    default: break }
+    switch self {
     case .shareScreenPersonP28Filled: return "ic_fluent_share_screen_person_p_28_filled"
     case .shareScreenPersonP28Regular: return "ic_fluent_share_screen_person_p_28_regular"
     case .shareScreenStart16Filled: return "ic_fluent_share_screen_start_16_filled"
@@ -36546,8 +37286,6 @@ import Foundation
     case .shareScreenStop28Filled: return "ic_fluent_share_screen_stop_28_filled"
     case .shareScreenStop28Regular: return "ic_fluent_share_screen_stop_28_regular"
     case .shareScreenStop48Filled: return "ic_fluent_share_screen_stop_48_filled"
-    default: break }
-    switch self {
     case .shareScreenStop48Regular: return "ic_fluent_share_screen_stop_48_regular"
     case .shield12Filled: return "ic_fluent_shield_12_filled"
     case .shield12Regular: return "ic_fluent_shield_12_regular"
@@ -36565,6 +37303,7 @@ import Foundation
     case .shield28Regular: return "ic_fluent_shield_28_regular"
     case .shield32Color: return "ic_fluent_shield_32_color"
     case .shield32Filled: return "ic_fluent_shield_32_filled"
+    case .shield32Light: return "ic_fluent_shield_32_light"
     case .shield32Regular: return "ic_fluent_shield_32_regular"
     case .shield48Color: return "ic_fluent_shield_48_color"
     case .shield48Filled: return "ic_fluent_shield_48_filled"
@@ -36626,6 +37365,8 @@ import Foundation
     case .shieldDismissShield20Regular: return "ic_fluent_shield_dismiss_shield_20_regular"
     case .shieldError16Filled: return "ic_fluent_shield_error_16_filled"
     case .shieldError16Regular: return "ic_fluent_shield_error_16_regular"
+    default: break }
+    switch self {
     case .shieldError20Filled: return "ic_fluent_shield_error_20_filled"
     case .shieldError20Regular: return "ic_fluent_shield_error_20_regular"
     case .shieldError24Filled: return "ic_fluent_shield_error_24_filled"
@@ -36648,8 +37389,6 @@ import Foundation
     case .shieldKeyhole20Filled: return "ic_fluent_shield_keyhole_20_filled"
     case .shieldKeyhole20Regular: return "ic_fluent_shield_keyhole_20_regular"
     case .shieldKeyhole24Filled: return "ic_fluent_shield_keyhole_24_filled"
-    default: break }
-    switch self {
     case .shieldKeyhole24Regular: return "ic_fluent_shield_keyhole_24_regular"
     case .shieldLock16Filled: return "ic_fluent_shield_lock_16_filled"
     case .shieldLock16Regular: return "ic_fluent_shield_lock_16_regular"
@@ -36685,6 +37424,8 @@ import Foundation
     case .shieldSettings24Regular: return "ic_fluent_shield_settings_24_regular"
     case .shieldSettings28Filled: return "ic_fluent_shield_settings_28_filled"
     case .shieldSettings28Regular: return "ic_fluent_shield_settings_28_regular"
+    case .shieldTask12Filled: return "ic_fluent_shield_task_12_filled"
+    case .shieldTask12Regular: return "ic_fluent_shield_task_12_regular"
     case .shieldTask16Filled: return "ic_fluent_shield_task_16_filled"
     case .shieldTask16Regular: return "ic_fluent_shield_task_16_regular"
     case .shieldTask20Filled: return "ic_fluent_shield_task_20_filled"
@@ -36726,6 +37467,8 @@ import Foundation
     case .shiftsAdd20Regular: return "ic_fluent_shifts_add_20_regular"
     case .shiftsAdd24Filled: return "ic_fluent_shifts_add_24_filled"
     case .shiftsAdd24Regular: return "ic_fluent_shifts_add_24_regular"
+    default: break }
+    switch self {
     case .shiftsAvailability20Filled: return "ic_fluent_shifts_availability_20_filled"
     case .shiftsAvailability20Regular: return "ic_fluent_shifts_availability_20_regular"
     case .shiftsAvailability24Filled: return "ic_fluent_shifts_availability_24_filled"
@@ -36750,8 +37493,6 @@ import Foundation
     case .shiftsQuestionMark20Regular: return "ic_fluent_shifts_question_mark_20_regular"
     case .shiftsQuestionMark24Filled: return "ic_fluent_shifts_question_mark_24_filled"
     case .shiftsQuestionMark24Regular: return "ic_fluent_shifts_question_mark_24_regular"
-    default: break }
-    switch self {
     case .shiftsTeam20Filled: return "ic_fluent_shifts_team_20_filled"
     case .shiftsTeam20Regular: return "ic_fluent_shifts_team_20_regular"
     case .shiftsTeam24Filled: return "ic_fluent_shifts_team_24_filled"
@@ -36828,6 +37569,8 @@ import Foundation
     case .showerhead20Regular: return "ic_fluent_showerhead_20_regular"
     case .showerhead24Filled: return "ic_fluent_showerhead_24_filled"
     case .showerhead24Regular: return "ic_fluent_showerhead_24_regular"
+    default: break }
+    switch self {
     case .showerhead32Filled: return "ic_fluent_showerhead_32_filled"
     case .showerhead32Regular: return "ic_fluent_showerhead_32_regular"
     case .sidebarSearch20Filled: return "ic_fluent_sidebar_search_20_filled"
@@ -36852,8 +37595,6 @@ import Foundation
     case .sim20Filled: return "ic_fluent_sim_20_filled"
     case .sim20Regular: return "ic_fluent_sim_20_regular"
     case .sim24Filled: return "ic_fluent_sim_24_filled"
-    default: break }
-    switch self {
     case .sim24Regular: return "ic_fluent_sim_24_regular"
     case .sineWaveDots16Filled: return "ic_fluent_sine_wave_dots_16_filled"
     case .sineWaveDots16Regular: return "ic_fluent_sine_wave_dots_16_regular"
@@ -36930,6 +37671,8 @@ import Foundation
     case .slashForward24Filled: return "ic_fluent_slash_forward_24_filled"
     case .slashForward24Regular: return "ic_fluent_slash_forward_24_regular"
     case .sleep20Filled: return "ic_fluent_sleep_20_filled"
+    default: break }
+    switch self {
     case .sleep20Regular: return "ic_fluent_sleep_20_regular"
     case .sleep24Filled: return "ic_fluent_sleep_24_filled"
     case .sleep24Regular: return "ic_fluent_sleep_24_regular"
@@ -36954,8 +37697,6 @@ import Foundation
     case .slideArrowRight24Filled: return "ic_fluent_slide_arrow_right_24_filled"
     case .slideArrowRight24Regular: return "ic_fluent_slide_arrow_right_24_regular"
     case .slideContent20Filled: return "ic_fluent_slide_content_20_filled"
-    default: break }
-    switch self {
     case .slideContent20Regular: return "ic_fluent_slide_content_20_regular"
     case .slideContent24Filled: return "ic_fluent_slide_content_24_filled"
     case .slideContent24Regular: return "ic_fluent_slide_content_24_regular"
@@ -37022,6 +37763,7 @@ import Foundation
     case .slideSearch20Filled: return "ic_fluent_slide_search_20_filled"
     case .slideSearch20Regular: return "ic_fluent_slide_search_20_regular"
     case .slideSearch24Filled: return "ic_fluent_slide_search_24_filled"
+    case .slideSearch24Light: return "ic_fluent_slide_search_24_light"
     case .slideSearch24Regular: return "ic_fluent_slide_search_24_regular"
     case .slideSearch28Filled: return "ic_fluent_slide_search_28_filled"
     case .slideSearch28Regular: return "ic_fluent_slide_search_28_regular"
@@ -37031,6 +37773,8 @@ import Foundation
     case .slideSettings20Regular: return "ic_fluent_slide_settings_20_regular"
     case .slideSettings24Filled: return "ic_fluent_slide_settings_24_filled"
     case .slideSettings24Regular: return "ic_fluent_slide_settings_24_regular"
+    default: break }
+    switch self {
     case .slideSize20Filled: return "ic_fluent_slide_size_20_filled"
     case .slideSize20Regular: return "ic_fluent_slide_size_20_regular"
     case .slideSize24Filled: return "ic_fluent_slide_size_24_filled"
@@ -37056,8 +37800,6 @@ import Foundation
     case .slideTextCall28Filled: return "ic_fluent_slide_text_call_28_filled"
     case .slideTextCall28Regular: return "ic_fluent_slide_text_call_28_regular"
     case .slideTextCall48Filled: return "ic_fluent_slide_text_call_48_filled"
-    default: break }
-    switch self {
     case .slideTextCall48Regular: return "ic_fluent_slide_text_call_48_regular"
     case .slideTextCursor20Filled: return "ic_fluent_slide_text_cursor_20_filled"
     case .slideTextCursor20Regular: return "ic_fluent_slide_text_cursor_20_regular"
@@ -37133,6 +37875,8 @@ import Foundation
     case .slideTextTitleEdit20Regular: return "ic_fluent_slide_text_title_edit_20_regular"
     case .slideTextTitleEdit24Filled: return "ic_fluent_slide_text_title_edit_24_filled"
     case .slideTextTitleEdit24Regular: return "ic_fluent_slide_text_title_edit_24_regular"
+    default: break }
+    switch self {
     case .slideTopicAdd16Filled: return "ic_fluent_slide_topic_add_16_filled"
     case .slideTopicAdd16Regular: return "ic_fluent_slide_topic_add_16_regular"
     case .slideTopicAdd20Filled: return "ic_fluent_slide_topic_add_20_filled"
@@ -37158,8 +37902,6 @@ import Foundation
     case .snooze24Filled: return "ic_fluent_snooze_24_filled"
     case .snooze24Regular: return "ic_fluent_snooze_24_regular"
     case .soundSource20Filled: return "ic_fluent_sound_source_20_filled"
-    default: break }
-    switch self {
     case .soundSource20Regular: return "ic_fluent_sound_source_20_regular"
     case .soundSource24Filled: return "ic_fluent_sound_source_24_filled"
     case .soundSource24Regular: return "ic_fluent_sound_source_24_regular"
@@ -37235,6 +37977,8 @@ import Foundation
     case .sparkle24Regular: return "ic_fluent_sparkle_24_regular"
     case .sparkle28Filled: return "ic_fluent_sparkle_28_filled"
     case .sparkle28Regular: return "ic_fluent_sparkle_28_regular"
+    default: break }
+    switch self {
     case .sparkle32Filled: return "ic_fluent_sparkle_32_filled"
     case .sparkle32Regular: return "ic_fluent_sparkle_32_regular"
     case .sparkle48Filled: return "ic_fluent_sparkle_48_filled"
@@ -37260,8 +38004,6 @@ import Foundation
     case .sparkleCircleOff16Filled: return "ic_fluent_sparkle_circle_off_16_filled"
     case .sparkleCircleOff16Regular: return "ic_fluent_sparkle_circle_off_16_regular"
     case .sparkleCircleOff20Filled: return "ic_fluent_sparkle_circle_off_20_filled"
-    default: break }
-    switch self {
     case .sparkleCircleOff20Regular: return "ic_fluent_sparkle_circle_off_20_regular"
     case .sparkleCircleOff24Filled: return "ic_fluent_sparkle_circle_off_24_filled"
     case .sparkleCircleOff24Regular: return "ic_fluent_sparkle_circle_off_24_regular"
@@ -37337,6 +38079,8 @@ import Foundation
     case .speakerBluetooth20Regular: return "ic_fluent_speaker_bluetooth_20_regular"
     case .speakerBluetooth24Filled: return "ic_fluent_speaker_bluetooth_24_filled"
     case .speakerBluetooth24Regular: return "ic_fluent_speaker_bluetooth_24_regular"
+    default: break }
+    switch self {
     case .speakerBluetooth28Filled: return "ic_fluent_speaker_bluetooth_28_filled"
     case .speakerBluetooth28Regular: return "ic_fluent_speaker_bluetooth_28_regular"
     case .speakerBox16Filled: return "ic_fluent_speaker_box_16_filled"
@@ -37362,8 +38106,6 @@ import Foundation
     case .speakerMute28Filled: return "ic_fluent_speaker_mute_28_filled"
     case .speakerMute28Regular: return "ic_fluent_speaker_mute_28_regular"
     case .speakerMute32Filled: return "ic_fluent_speaker_mute_32_filled"
-    default: break }
-    switch self {
     case .speakerMute32Light: return "ic_fluent_speaker_mute_32_light"
     case .speakerMute32Regular: return "ic_fluent_speaker_mute_32_regular"
     case .speakerMute48Filled: return "ic_fluent_speaker_mute_48_filled"
@@ -37439,6 +38181,8 @@ import Foundation
     case .sportAmericanFootball24Regular: return "ic_fluent_sport_american_football_24_regular"
     case .sportBaseball20Filled: return "ic_fluent_sport_baseball_20_filled"
     case .sportBaseball20Regular: return "ic_fluent_sport_baseball_20_regular"
+    default: break }
+    switch self {
     case .sportBaseball24Filled: return "ic_fluent_sport_baseball_24_filled"
     case .sportBaseball24Regular: return "ic_fluent_sport_baseball_24_regular"
     case .sportBasketball20Filled: return "ic_fluent_sport_basketball_20_filled"
@@ -37464,8 +38208,6 @@ import Foundation
     case .sportSoccer16Filled: return "ic_fluent_sport_soccer_16_filled"
     case .sportSoccer16Regular: return "ic_fluent_sport_soccer_16_regular"
     case .sportSoccer20Filled: return "ic_fluent_sport_soccer_20_filled"
-    default: break }
-    switch self {
     case .sportSoccer20Regular: return "ic_fluent_sport_soccer_20_regular"
     case .sportSoccer24Filled: return "ic_fluent_sport_soccer_24_filled"
     case .sportSoccer24Regular: return "ic_fluent_sport_soccer_24_regular"
@@ -37541,6 +38283,8 @@ import Foundation
     case .squareHintArrowBack16Filled: return "ic_fluent_square_hint_arrow_back_16_filled"
     case .squareHintArrowBack16Regular: return "ic_fluent_square_hint_arrow_back_16_regular"
     case .squareHintArrowBack20Filled: return "ic_fluent_square_hint_arrow_back_20_filled"
+    default: break }
+    switch self {
     case .squareHintArrowBack20Regular: return "ic_fluent_square_hint_arrow_back_20_regular"
     case .squareHintHexagon12Filled: return "ic_fluent_square_hint_hexagon_12_filled"
     case .squareHintHexagon12Regular: return "ic_fluent_square_hint_hexagon_12_regular"
@@ -37566,8 +38310,6 @@ import Foundation
     case .squareHintSparkles28Regular: return "ic_fluent_square_hint_sparkles_28_regular"
     case .squareHintSparkles32Filled: return "ic_fluent_square_hint_sparkles_32_filled"
     case .squareHintSparkles32Regular: return "ic_fluent_square_hint_sparkles_32_regular"
-    default: break }
-    switch self {
     case .squareHintSparkles48Filled: return "ic_fluent_square_hint_sparkles_48_filled"
     case .squareHintSparkles48Regular: return "ic_fluent_square_hint_sparkles_48_regular"
     case .squareMultiple16Filled: return "ic_fluent_square_multiple_16_filled"
@@ -37598,6 +38340,13 @@ import Foundation
     case .squareTextArrowRepeatAll24Regular: return "ic_fluent_square_text_arrow_repeat_all_24_regular"
     case .squareTextArrowRepeatAll32Filled: return "ic_fluent_square_text_arrow_repeat_all_32_filled"
     case .squareTextArrowRepeatAll32Regular: return "ic_fluent_square_text_arrow_repeat_all_32_regular"
+    case .squareWidthHeight16Filled: return "ic_fluent_square_width_height_16_filled"
+    case .squareWidthHeight16Regular: return "ic_fluent_square_width_height_16_regular"
+    case .squareWidthHeight20Filled: return "ic_fluent_square_width_height_20_filled"
+    case .squareWidthHeight20Regular: return "ic_fluent_square_width_height_20_regular"
+    case .squareWidthHeight24Filled: return "ic_fluent_square_width_height_24_filled"
+    case .squareWidthHeight24Light: return "ic_fluent_square_width_height_24_light"
+    case .squareWidthHeight24Regular: return "ic_fluent_square_width_height_24_regular"
     case .squaresNested20Filled: return "ic_fluent_squares_nested_20_filled"
     case .squaresNested20Regular: return "ic_fluent_squares_nested_20_regular"
     case .stack16Filled: return "ic_fluent_stack_16_filled"
@@ -37636,6 +38385,8 @@ import Foundation
     case .stackStar16Regular: return "ic_fluent_stack_star_16_regular"
     case .stackStar20Filled: return "ic_fluent_stack_star_20_filled"
     case .stackStar20Regular: return "ic_fluent_stack_star_20_regular"
+    default: break }
+    switch self {
     case .stackStar24Filled: return "ic_fluent_stack_star_24_filled"
     case .stackStar24Regular: return "ic_fluent_stack_star_24_regular"
     case .stackVertical16Filled: return "ic_fluent_stack_vertical_16_filled"
@@ -37668,8 +38419,6 @@ import Foundation
     case .star32Regular: return "ic_fluent_star_32_regular"
     case .star48Color: return "ic_fluent_star_48_color"
     case .star48Filled: return "ic_fluent_star_48_filled"
-    default: break }
-    switch self {
     case .star48Regular: return "ic_fluent_star_48_regular"
     case .starAdd16Filled: return "ic_fluent_star_add_16_filled"
     case .starAdd16Regular: return "ic_fluent_star_add_16_regular"
@@ -37738,6 +38487,8 @@ import Foundation
     case .starLineHorizontal316Filled: return "ic_fluent_star_line_horizontal_3_16_filled"
     case .starLineHorizontal316Regular: return "ic_fluent_star_line_horizontal_3_16_regular"
     case .starLineHorizontal320Filled: return "ic_fluent_star_line_horizontal_3_20_filled"
+    default: break }
+    switch self {
     case .starLineHorizontal320Regular: return "ic_fluent_star_line_horizontal_3_20_regular"
     case .starLineHorizontal324Filled: return "ic_fluent_star_line_horizontal_3_24_filled"
     case .starLineHorizontal324Regular: return "ic_fluent_star_line_horizontal_3_24_regular"
@@ -37770,8 +38521,6 @@ import Foundation
     case .starSettings20Color: return "ic_fluent_star_settings_20_color"
     case .starSettings20Filled: return "ic_fluent_star_settings_20_filled"
     case .starSettings20Regular: return "ic_fluent_star_settings_20_regular"
-    default: break }
-    switch self {
     case .starSettings24Color: return "ic_fluent_star_settings_24_color"
     case .starSettings24Filled: return "ic_fluent_star_settings_24_filled"
     case .starSettings24Regular: return "ic_fluent_star_settings_24_regular"
@@ -37840,6 +38589,8 @@ import Foundation
     case .stop20Filled: return "ic_fluent_stop_20_filled"
     case .stop20Regular: return "ic_fluent_stop_20_regular"
     case .stop24Filled: return "ic_fluent_stop_24_filled"
+    default: break }
+    switch self {
     case .stop24Regular: return "ic_fluent_stop_24_regular"
     case .storage16Filled: return "ic_fluent_storage_16_filled"
     case .storage16Regular: return "ic_fluent_storage_16_regular"
@@ -37872,8 +38623,6 @@ import Foundation
     case .stream48Filled: return "ic_fluent_stream_48_filled"
     case .stream48Regular: return "ic_fluent_stream_48_regular"
     case .streamInput20Filled: return "ic_fluent_stream_input_20_filled"
-    default: break }
-    switch self {
     case .streamInput20Regular: return "ic_fluent_stream_input_20_regular"
     case .streamInputOutput20Filled: return "ic_fluent_stream_input_output_20_filled"
     case .streamInputOutput20Regular: return "ic_fluent_stream_input_output_20_regular"
@@ -37942,6 +38691,8 @@ import Foundation
     case .subtractParentheses28Filled: return "ic_fluent_subtract_parentheses_28_filled"
     case .subtractParentheses28Regular: return "ic_fluent_subtract_parentheses_28_regular"
     case .subtractParentheses32Filled: return "ic_fluent_subtract_parentheses_32_filled"
+    default: break }
+    switch self {
     case .subtractParentheses32Regular: return "ic_fluent_subtract_parentheses_32_regular"
     case .subtractParentheses48Filled: return "ic_fluent_subtract_parentheses_48_filled"
     case .subtractParentheses48Regular: return "ic_fluent_subtract_parentheses_48_regular"
@@ -37974,8 +38725,6 @@ import Foundation
     case .swipeDown20Filled: return "ic_fluent_swipe_down_20_filled"
     case .swipeDown20Regular: return "ic_fluent_swipe_down_20_regular"
     case .swipeDown24Filled: return "ic_fluent_swipe_down_24_filled"
-    default: break }
-    switch self {
     case .swipeDown24Regular: return "ic_fluent_swipe_down_24_regular"
     case .swipeRight20Filled: return "ic_fluent_swipe_right_20_filled"
     case .swipeRight20Regular: return "ic_fluent_swipe_right_20_regular"
@@ -38044,6 +38793,8 @@ import Foundation
     case .tabDesktopBottom24Regular: return "ic_fluent_tab_desktop_bottom_24_regular"
     case .tabDesktopBottom28Filled: return "ic_fluent_tab_desktop_bottom_28_filled"
     case .tabDesktopBottom28Regular: return "ic_fluent_tab_desktop_bottom_28_regular"
+    default: break }
+    switch self {
     case .tabDesktopClock20Filled: return "ic_fluent_tab_desktop_clock_20_filled"
     case .tabDesktopClock20Regular: return "ic_fluent_tab_desktop_clock_20_regular"
     case .tabDesktopCopy20Filled: return "ic_fluent_tab_desktop_copy_20_filled"
@@ -38076,8 +38827,6 @@ import Foundation
     case .tabDesktopMultipleBottom20Regular: return "ic_fluent_tab_desktop_multiple_bottom_20_regular"
     case .tabDesktopMultipleBottom24Filled: return "ic_fluent_tab_desktop_multiple_bottom_24_filled"
     case .tabDesktopMultipleBottom24Regular: return "ic_fluent_tab_desktop_multiple_bottom_24_regular"
-    default: break }
-    switch self {
     case .tabDesktopMultipleBottom28Filled: return "ic_fluent_tab_desktop_multiple_bottom_28_filled"
     case .tabDesktopMultipleBottom28Regular: return "ic_fluent_tab_desktop_multiple_bottom_28_regular"
     case .tabDesktopMultipleSparkle16Filled: return "ic_fluent_tab_desktop_multiple_sparkle_16_filled"
@@ -38146,6 +38895,8 @@ import Foundation
     case .tableAdd24Filled: return "ic_fluent_table_add_24_filled"
     case .tableAdd24Regular: return "ic_fluent_table_add_24_regular"
     case .tableAdd28Filled: return "ic_fluent_table_add_28_filled"
+    default: break }
+    switch self {
     case .tableAdd28Regular: return "ic_fluent_table_add_28_regular"
     case .tableAltText20Filled: return "ic_fluent_table_alt_text_20_filled"
     case .tableAltText20Regular: return "ic_fluent_table_alt_text_20_regular"
@@ -38178,8 +38929,6 @@ import Foundation
     case .tableBottomRow48Regular: return "ic_fluent_table_bottom_row_48_regular"
     case .tableCalculator16Filled: return "ic_fluent_table_calculator_16_filled"
     case .tableCalculator16Regular: return "ic_fluent_table_calculator_16_regular"
-    default: break }
-    switch self {
     case .tableCalculator20Filled: return "ic_fluent_table_calculator_20_filled"
     case .tableCalculator20Regular: return "ic_fluent_table_calculator_20_regular"
     case .tableCellAdd16Filled: return "ic_fluent_table_cell_add_16_filled"
@@ -38248,6 +38997,8 @@ import Foundation
     case .tableCellsMerge20Regular: return "ic_fluent_table_cells_merge_20_regular"
     case .tableCellsMerge24Filled: return "ic_fluent_table_cells_merge_24_filled"
     case .tableCellsMerge24Regular: return "ic_fluent_table_cells_merge_24_regular"
+    default: break }
+    switch self {
     case .tableCellsMerge28Filled: return "ic_fluent_table_cells_merge_28_filled"
     case .tableCellsMerge28Regular: return "ic_fluent_table_cells_merge_28_regular"
     case .tableCellsMerge32Light: return "ic_fluent_table_cells_merge_32_light"
@@ -38262,6 +39013,13 @@ import Foundation
     case .tableCellsSplit32Light: return "ic_fluent_table_cells_split_32_light"
     case .tableChecker20Filled: return "ic_fluent_table_checker_20_filled"
     case .tableChecker20Regular: return "ic_fluent_table_checker_20_regular"
+    case .tableColumnAdd16Filled: return "ic_fluent_table_column_add_16_filled"
+    case .tableColumnAdd16Regular: return "ic_fluent_table_column_add_16_regular"
+    case .tableColumnAdd20Filled: return "ic_fluent_table_column_add_20_filled"
+    case .tableColumnAdd20Regular: return "ic_fluent_table_column_add_20_regular"
+    case .tableColumnAdd24Filled: return "ic_fluent_table_column_add_24_filled"
+    case .tableColumnAdd24Light: return "ic_fluent_table_column_add_24_light"
+    case .tableColumnAdd24Regular: return "ic_fluent_table_column_add_24_regular"
     case .tableColumnTopBottom16Filled: return "ic_fluent_table_column_top_bottom_16_filled"
     case .tableColumnTopBottom16Regular: return "ic_fluent_table_column_top_bottom_16_regular"
     case .tableColumnTopBottom20Filled: return "ic_fluent_table_column_top_bottom_20_filled"
@@ -38280,8 +39038,6 @@ import Foundation
     case .tableColumnTopBottomEdit16Regular: return "ic_fluent_table_column_top_bottom_edit_16_regular"
     case .tableColumnTopBottomEdit20Filled: return "ic_fluent_table_column_top_bottom_edit_20_filled"
     case .tableColumnTopBottomEdit20Regular: return "ic_fluent_table_column_top_bottom_edit_20_regular"
-    default: break }
-    switch self {
     case .tableColumnTopBottomEdit24Filled: return "ic_fluent_table_column_top_bottom_edit_24_filled"
     case .tableColumnTopBottomEdit24Regular: return "ic_fluent_table_column_top_bottom_edit_24_regular"
     case .tableColumnTopBottomEdit28Filled: return "ic_fluent_table_column_top_bottom_edit_28_filled"
@@ -38343,6 +39099,8 @@ import Foundation
     case .tableEdit28Regular: return "ic_fluent_table_edit_28_regular"
     case .tableFreezeColumn16Filled: return "ic_fluent_table_freeze_column_16_filled"
     case .tableFreezeColumn16Regular: return "ic_fluent_table_freeze_column_16_regular"
+    default: break }
+    switch self {
     case .tableFreezeColumn20Filled: return "ic_fluent_table_freeze_column_20_filled"
     case .tableFreezeColumn20Regular: return "ic_fluent_table_freeze_column_20_regular"
     case .tableFreezeColumn24Filled: return "ic_fluent_table_freeze_column_24_filled"
@@ -38382,8 +39140,6 @@ import Foundation
     case .tableInsertColumn16Filled: return "ic_fluent_table_insert_column_16_filled"
     case .tableInsertColumn16Regular: return "ic_fluent_table_insert_column_16_regular"
     case .tableInsertColumn20Filled: return "ic_fluent_table_insert_column_20_filled"
-    default: break }
-    switch self {
     case .tableInsertColumn20Regular: return "ic_fluent_table_insert_column_20_regular"
     case .tableInsertColumn24Filled: return "ic_fluent_table_insert_column_24_filled"
     case .tableInsertColumn24Regular: return "ic_fluent_table_insert_column_24_regular"
@@ -38445,6 +39201,8 @@ import Foundation
     case .tableMoveBelow32Light: return "ic_fluent_table_move_below_32_light"
     case .tableMoveLeft16Filled: return "ic_fluent_table_move_left_16_filled"
     case .tableMoveLeft16Regular: return "ic_fluent_table_move_left_16_regular"
+    default: break }
+    switch self {
     case .tableMoveLeft20Filled: return "ic_fluent_table_move_left_20_filled"
     case .tableMoveLeft20Regular: return "ic_fluent_table_move_left_20_regular"
     case .tableMoveLeft24Filled: return "ic_fluent_table_move_left_24_filled"
@@ -38473,9 +39231,12 @@ import Foundation
     case .tableMultiple32Regular: return "ic_fluent_table_multiple_32_regular"
     case .tableMultiple48Filled: return "ic_fluent_table_multiple_48_filled"
     case .tableMultiple48Regular: return "ic_fluent_table_multiple_48_regular"
+    case .tableOffset16Filled: return "ic_fluent_table_offset_16_filled"
+    case .tableOffset16Regular: return "ic_fluent_table_offset_16_regular"
     case .tableOffset20Filled: return "ic_fluent_table_offset_20_filled"
     case .tableOffset20Regular: return "ic_fluent_table_offset_20_regular"
     case .tableOffset24Filled: return "ic_fluent_table_offset_24_filled"
+    case .tableOffset24Light: return "ic_fluent_table_offset_24_light"
     case .tableOffset24Regular: return "ic_fluent_table_offset_24_regular"
     case .tableOffsetAdd20Filled: return "ic_fluent_table_offset_add_20_filled"
     case .tableOffsetAdd20Regular: return "ic_fluent_table_offset_add_20_regular"
@@ -38484,8 +39245,6 @@ import Foundation
     case .tableOffsetLessThanOrEqualTo20Filled: return "ic_fluent_table_offset_less_than_or_equal_to_20_filled"
     case .tableOffsetLessThanOrEqualTo20Regular: return "ic_fluent_table_offset_less_than_or_equal_to_20_regular"
     case .tableOffsetLessThanOrEqualTo24Filled: return "ic_fluent_table_offset_less_than_or_equal_to_24_filled"
-    default: break }
-    switch self {
     case .tableOffsetLessThanOrEqualTo24Regular: return "ic_fluent_table_offset_less_than_or_equal_to_24_regular"
     case .tableOffsetSettings20Filled: return "ic_fluent_table_offset_settings_20_filled"
     case .tableOffsetSettings20Regular: return "ic_fluent_table_offset_settings_20_regular"
@@ -38544,6 +39303,8 @@ import Foundation
     case .tableSimple32Light: return "ic_fluent_table_simple_32_light"
     case .tableSimple32Regular: return "ic_fluent_table_simple_32_regular"
     case .tableSimple48Filled: return "ic_fluent_table_simple_48_filled"
+    default: break }
+    switch self {
     case .tableSimple48Regular: return "ic_fluent_table_simple_48_regular"
     case .tableSimpleCheckmark16Filled: return "ic_fluent_table_simple_checkmark_16_filled"
     case .tableSimpleCheckmark16Regular: return "ic_fluent_table_simple_checkmark_16_regular"
@@ -38586,8 +39347,6 @@ import Foundation
     case .tableSimpleMultiple24Filled: return "ic_fluent_table_simple_multiple_24_filled"
     case .tableSimpleMultiple24Regular: return "ic_fluent_table_simple_multiple_24_regular"
     case .tableSparkle20Filled: return "ic_fluent_table_sparkle_20_filled"
-    default: break }
-    switch self {
     case .tableSparkle20Regular: return "ic_fluent_table_sparkle_20_regular"
     case .tableSparkle24Filled: return "ic_fluent_table_sparkle_24_filled"
     case .tableSparkle24Regular: return "ic_fluent_table_sparkle_24_regular"
@@ -38646,6 +39405,8 @@ import Foundation
     case .tablet48Filled: return "ic_fluent_tablet_48_filled"
     case .tablet48Regular: return "ic_fluent_tablet_48_regular"
     case .tabletLaptop20Filled: return "ic_fluent_tablet_laptop_20_filled"
+    default: break }
+    switch self {
     case .tabletLaptop20Regular: return "ic_fluent_tablet_laptop_20_regular"
     case .tabletLaptop24Filled: return "ic_fluent_tablet_laptop_24_filled"
     case .tabletLaptop24Regular: return "ic_fluent_tablet_laptop_24_regular"
@@ -38688,8 +39449,6 @@ import Foundation
     case .tagAdd48Regular: return "ic_fluent_tag_add_48_regular"
     case .tagCircle20Filled: return "ic_fluent_tag_circle_20_filled"
     case .tagCircle20Regular: return "ic_fluent_tag_circle_20_regular"
-    default: break }
-    switch self {
     case .tagDismiss16Filled: return "ic_fluent_tag_dismiss_16_filled"
     case .tagDismiss16Regular: return "ic_fluent_tag_dismiss_16_regular"
     case .tagDismiss20Filled: return "ic_fluent_tag_dismiss_20_filled"
@@ -38748,6 +39507,8 @@ import Foundation
     case .tagPercent28Regular: return "ic_fluent_tag_percent_28_regular"
     case .tagPercent32Filled: return "ic_fluent_tag_percent_32_filled"
     case .tagPercent32Regular: return "ic_fluent_tag_percent_32_regular"
+    default: break }
+    switch self {
     case .tagPercent48Filled: return "ic_fluent_tag_percent_48_filled"
     case .tagPercent48Regular: return "ic_fluent_tag_percent_48_regular"
     case .tagQuestionMark16Filled: return "ic_fluent_tag_question_mark_16_filled"
@@ -38790,8 +39551,6 @@ import Foundation
     case .target24Regular: return "ic_fluent_target_24_regular"
     case .target32Filled: return "ic_fluent_target_32_filled"
     case .target32Regular: return "ic_fluent_target_32_regular"
-    default: break }
-    switch self {
     case .targetAdd20Filled: return "ic_fluent_target_add_20_filled"
     case .targetAdd20Regular: return "ic_fluent_target_add_20_regular"
     case .targetAdd24Filled: return "ic_fluent_target_add_24_filled"
@@ -38850,6 +39609,8 @@ import Foundation
     case .taskListSquarePerson48Regular: return "ic_fluent_task_list_square_person_48_regular"
     case .taskListSquareSettings20Filled: return "ic_fluent_task_list_square_settings_20_filled"
     case .taskListSquareSettings20Regular: return "ic_fluent_task_list_square_settings_20_regular"
+    default: break }
+    switch self {
     case .taskListSquareSparkle16Filled: return "ic_fluent_task_list_square_sparkle_16_filled"
     case .taskListSquareSparkle16Regular: return "ic_fluent_task_list_square_sparkle_16_regular"
     case .taskListSquareSparkle20Filled: return "ic_fluent_task_list_square_sparkle_20_filled"
@@ -38892,8 +39653,6 @@ import Foundation
     case .teddy24Regular: return "ic_fluent_teddy_24_regular"
     case .temperature16Filled: return "ic_fluent_temperature_16_filled"
     case .temperature16Regular: return "ic_fluent_temperature_16_regular"
-    default: break }
-    switch self {
     case .temperature20Filled: return "ic_fluent_temperature_20_filled"
     case .temperature20Regular: return "ic_fluent_temperature_20_regular"
     case .temperature24Filled: return "ic_fluent_temperature_24_filled"
@@ -38952,6 +39711,8 @@ import Foundation
     case .tetrisApp48Regular: return "ic_fluent_tetris_app_48_regular"
     case .text12Filled: return "ic_fluent_text_12_filled"
     case .text12Regular: return "ic_fluent_text_12_regular"
+    default: break }
+    switch self {
     case .text16Filled: return "ic_fluent_text_16_filled"
     case .text16Regular: return "ic_fluent_text_16_regular"
     case .text32Filled: return "ic_fluent_text_32_filled"
@@ -38961,9 +39722,12 @@ import Foundation
     case .textAbcUnderlineDouble32Regular: return "ic_fluent_text_abc_underline_double_32_regular"
     case .textAdd20Filled: return "ic_fluent_text_add_20_filled"
     case .textAdd20Regular: return "ic_fluent_text_add_20_regular"
+    case .textAddSpaceAfter16Filled: return "ic_fluent_text_add_space_after_16_filled"
+    case .textAddSpaceAfter16Regular: return "ic_fluent_text_add_space_after_16_regular"
     case .textAddSpaceAfter20Filled: return "ic_fluent_text_add_space_after_20_filled"
     case .textAddSpaceAfter20Regular: return "ic_fluent_text_add_space_after_20_regular"
     case .textAddSpaceAfter24Filled: return "ic_fluent_text_add_space_after_24_filled"
+    case .textAddSpaceAfter24Light: return "ic_fluent_text_add_space_after_24_light"
     case .textAddSpaceAfter24Regular: return "ic_fluent_text_add_space_after_24_regular"
     case .textAddSpaceBefore20Filled: return "ic_fluent_text_add_space_before_20_filled"
     case .textAddSpaceBefore20Regular: return "ic_fluent_text_add_space_before_20_regular"
@@ -38994,8 +39758,6 @@ import Foundation
     case .textAlignCenterRotate9016Regular: return "ic_fluent_text_align_center_rotate_90_16_regular"
     case .textAlignCenterRotate9020Filled: return "ic_fluent_text_align_center_rotate_90_20_filled"
     case .textAlignCenterRotate9020Regular: return "ic_fluent_text_align_center_rotate_90_20_regular"
-    default: break }
-    switch self {
     case .textAlignCenterRotate9024Filled: return "ic_fluent_text_align_center_rotate_90_24_filled"
     case .textAlignCenterRotate9024Regular: return "ic_fluent_text_align_center_rotate_90_24_regular"
     case .textAlignDistributed20Filled: return "ic_fluent_text_align_distributed_20_filled"
@@ -39051,6 +39813,8 @@ import Foundation
     case .textAlignLeftRotate27024Filled: return "ic_fluent_text_align_left_rotate_270_24_filled"
     case .textAlignLeftRotate27024Regular: return "ic_fluent_text_align_left_rotate_270_24_regular"
     case .textAlignLeftRotate9016Filled: return "ic_fluent_text_align_left_rotate_90_16_filled"
+    default: break }
+    switch self {
     case .textAlignLeftRotate9016Regular: return "ic_fluent_text_align_left_rotate_90_16_regular"
     case .textAlignLeftRotate9020Filled: return "ic_fluent_text_align_left_rotate_90_20_filled"
     case .textAlignLeftRotate9020Regular: return "ic_fluent_text_align_left_rotate_90_20_regular"
@@ -39096,8 +39860,6 @@ import Foundation
     case .textBold16Regular: return "ic_fluent_text_bold_16_regular"
     case .textBold20Filled: return "ic_fluent_text_bold_20_filled"
     case .textBold20Regular: return "ic_fluent_text_bold_20_regular"
-    default: break }
-    switch self {
     case .textBold24Filled: return "ic_fluent_text_bold_24_filled"
     case .textBold24Regular: return "ic_fluent_text_bold_24_regular"
     case .textBold28Filled: return "ic_fluent_text_bold_28_filled"
@@ -39153,6 +39915,8 @@ import Foundation
     case .textBulletListSquareClock24Filled: return "ic_fluent_text_bullet_list_square_clock_24_filled"
     case .textBulletListSquareClock24Regular: return "ic_fluent_text_bullet_list_square_clock_24_regular"
     case .textBulletListSquareClock28Filled: return "ic_fluent_text_bullet_list_square_clock_28_filled"
+    default: break }
+    switch self {
     case .textBulletListSquareClock28Regular: return "ic_fluent_text_bullet_list_square_clock_28_regular"
     case .textBulletListSquareEdit20Filled: return "ic_fluent_text_bullet_list_square_edit_20_filled"
     case .textBulletListSquareEdit20Regular: return "ic_fluent_text_bullet_list_square_edit_20_regular"
@@ -39198,8 +39962,6 @@ import Foundation
     case .textBulletListTree24Regular: return "ic_fluent_text_bullet_list_tree_24_regular"
     case .textCaseLowercase16Filled: return "ic_fluent_text_case_lowercase_16_filled"
     case .textCaseLowercase16Regular: return "ic_fluent_text_case_lowercase_16_regular"
-    default: break }
-    switch self {
     case .textCaseLowercase20Filled: return "ic_fluent_text_case_lowercase_20_filled"
     case .textCaseLowercase20Regular: return "ic_fluent_text_case_lowercase_20_regular"
     case .textCaseLowercase24Filled: return "ic_fluent_text_case_lowercase_24_filled"
@@ -39255,6 +40017,8 @@ import Foundation
     case .textColumnOne20Regular: return "ic_fluent_text_column_one_20_regular"
     case .textColumnOne24Filled: return "ic_fluent_text_column_one_24_filled"
     case .textColumnOne24Regular: return "ic_fluent_text_column_one_24_regular"
+    default: break }
+    switch self {
     case .textColumnOneNarrow20Filled: return "ic_fluent_text_column_one_narrow_20_filled"
     case .textColumnOneNarrow20Regular: return "ic_fluent_text_column_one_narrow_20_regular"
     case .textColumnOneNarrow24Filled: return "ic_fluent_text_column_one_narrow_24_filled"
@@ -39300,8 +40064,6 @@ import Foundation
     case .textDensity16Filled: return "ic_fluent_text_density_16_filled"
     case .textDensity16Regular: return "ic_fluent_text_density_16_regular"
     case .textDensity20Filled: return "ic_fluent_text_density_20_filled"
-    default: break }
-    switch self {
     case .textDensity20Regular: return "ic_fluent_text_density_20_regular"
     case .textDensity24Filled: return "ic_fluent_text_density_24_filled"
     case .textDensity24Regular: return "ic_fluent_text_density_24_regular"
@@ -39357,6 +40119,8 @@ import Foundation
     case .textDirectionRotate90Left24Filled: return "ic_fluent_text_direction_rotate_90_left_24_filled"
     case .textDirectionRotate90Left24Regular: return "ic_fluent_text_direction_rotate_90_left_24_regular"
     case .textDirectionRotate90Right16Filled: return "ic_fluent_text_direction_rotate_90_right_16_filled"
+    default: break }
+    switch self {
     case .textDirectionRotate90Right16Regular: return "ic_fluent_text_direction_rotate_90_right_16_regular"
     case .textDirectionRotate90Right20Filled: return "ic_fluent_text_direction_rotate_90_right_20_filled"
     case .textDirectionRotate90Right20Regular: return "ic_fluent_text_direction_rotate_90_right_20_regular"
@@ -39368,6 +40132,13 @@ import Foundation
     case .textDirectionVertical20Regular: return "ic_fluent_text_direction_vertical_20_regular"
     case .textDirectionVertical24Filled: return "ic_fluent_text_direction_vertical_24_filled"
     case .textDirectionVertical24Regular: return "ic_fluent_text_direction_vertical_24_regular"
+    case .textDropCap16Filled: return "ic_fluent_text_drop_cap_16_filled"
+    case .textDropCap16Regular: return "ic_fluent_text_drop_cap_16_regular"
+    case .textDropCap20Filled: return "ic_fluent_text_drop_cap_20_filled"
+    case .textDropCap20Regular: return "ic_fluent_text_drop_cap_20_regular"
+    case .textDropCap24Filled: return "ic_fluent_text_drop_cap_24_filled"
+    case .textDropCap24Light: return "ic_fluent_text_drop_cap_24_light"
+    case .textDropCap24Regular: return "ic_fluent_text_drop_cap_24_regular"
     case .textEditStyle16Color: return "ic_fluent_text_edit_style_16_color"
     case .textEditStyle16Filled: return "ic_fluent_text_edit_style_16_filled"
     case .textEditStyle16Regular: return "ic_fluent_text_edit_style_16_regular"
@@ -39402,8 +40173,6 @@ import Foundation
     case .textExpand20Filled: return "ic_fluent_text_expand_20_filled"
     case .textExpand20Regular: return "ic_fluent_text_expand_20_regular"
     case .textExpand24Filled: return "ic_fluent_text_expand_24_filled"
-    default: break }
-    switch self {
     case .textExpand24Regular: return "ic_fluent_text_expand_24_regular"
     case .textExpand28Filled: return "ic_fluent_text_expand_28_filled"
     case .textExpand28Regular: return "ic_fluent_text_expand_28_regular"
@@ -39452,6 +40221,8 @@ import Foundation
     case .textGrammarArrowLeft20Regular: return "ic_fluent_text_grammar_arrow_left_20_regular"
     case .textGrammarArrowLeft24Filled: return "ic_fluent_text_grammar_arrow_left_24_filled"
     case .textGrammarArrowLeft24Regular: return "ic_fluent_text_grammar_arrow_left_24_regular"
+    default: break }
+    switch self {
     case .textGrammarArrowRight20Filled: return "ic_fluent_text_grammar_arrow_right_20_filled"
     case .textGrammarArrowRight20Regular: return "ic_fluent_text_grammar_arrow_right_20_regular"
     case .textGrammarArrowRight24Filled: return "ic_fluent_text_grammar_arrow_right_24_filled"
@@ -39504,8 +40275,6 @@ import Foundation
     case .textHeader1LinesCaret16Regular: return "ic_fluent_text_header_1_lines_caret_16_regular"
     case .textHeader1LinesCaret20Filled: return "ic_fluent_text_header_1_lines_caret_20_filled"
     case .textHeader1LinesCaret20Regular: return "ic_fluent_text_header_1_lines_caret_20_regular"
-    default: break }
-    switch self {
     case .textHeader1LinesCaret24Filled: return "ic_fluent_text_header_1_lines_caret_24_filled"
     case .textHeader1LinesCaret24Regular: return "ic_fluent_text_header_1_lines_caret_24_regular"
     case .textHeader220Filled: return "ic_fluent_text_header_2_20_filled"
@@ -39554,6 +40323,8 @@ import Foundation
     case .textHeader520Regular: return "ic_fluent_text_header_5_20_regular"
     case .textHeader524Filled: return "ic_fluent_text_header_5_24_filled"
     case .textHeader524Regular: return "ic_fluent_text_header_5_24_regular"
+    default: break }
+    switch self {
     case .textHeader620Filled: return "ic_fluent_text_header_6_20_filled"
     case .textHeader620Regular: return "ic_fluent_text_header_6_20_regular"
     case .textHeader624Filled: return "ic_fluent_text_header_6_24_filled"
@@ -39606,8 +40377,6 @@ import Foundation
     case .textListRomanNumeralLowercase20Regular: return "ic_fluent_text_list_roman_numeral_lowercase_20_regular"
     case .textListRomanNumeralLowercase24Filled: return "ic_fluent_text_list_roman_numeral_lowercase_24_filled"
     case .textListRomanNumeralLowercase24Regular: return "ic_fluent_text_list_roman_numeral_lowercase_24_regular"
-    default: break }
-    switch self {
     case .textListRomanNumeralUppercase20Filled: return "ic_fluent_text_list_roman_numeral_uppercase_20_filled"
     case .textListRomanNumeralUppercase20Regular: return "ic_fluent_text_list_roman_numeral_uppercase_20_regular"
     case .textListRomanNumeralUppercase24Filled: return "ic_fluent_text_list_roman_numeral_uppercase_24_filled"
@@ -39656,6 +40425,8 @@ import Foundation
     case .textParagraphDirectionRight20Regular: return "ic_fluent_text_paragraph_direction_right_20_regular"
     case .textParagraphDirectionRight24Filled: return "ic_fluent_text_paragraph_direction_right_24_filled"
     case .textParagraphDirectionRight24Regular: return "ic_fluent_text_paragraph_direction_right_24_regular"
+    default: break }
+    switch self {
     case .textPercent16Filled: return "ic_fluent_text_percent_16_filled"
     case .textPercent16Regular: return "ic_fluent_text_percent_16_regular"
     case .textPercent20Filled: return "ic_fluent_text_percent_20_filled"
@@ -39670,6 +40441,13 @@ import Foundation
     case .textPercent48Regular: return "ic_fluent_text_percent_48_regular"
     case .textPeriodAsterisk20Filled: return "ic_fluent_text_period_asterisk_20_filled"
     case .textPeriodAsterisk20Regular: return "ic_fluent_text_period_asterisk_20_regular"
+    case .textPlain16Filled: return "ic_fluent_text_plain_16_filled"
+    case .textPlain16Regular: return "ic_fluent_text_plain_16_regular"
+    case .textPlain20Filled: return "ic_fluent_text_plain_20_filled"
+    case .textPlain20Regular: return "ic_fluent_text_plain_20_regular"
+    case .textPlain24Filled: return "ic_fluent_text_plain_24_filled"
+    case .textPlain24Light: return "ic_fluent_text_plain_24_light"
+    case .textPlain24Regular: return "ic_fluent_text_plain_24_regular"
     case .textPositionBehind20Filled: return "ic_fluent_text_position_behind_20_filled"
     case .textPositionBehind20Regular: return "ic_fluent_text_position_behind_20_regular"
     case .textPositionBehind24Filled: return "ic_fluent_text_position_behind_24_filled"
@@ -39708,8 +40486,6 @@ import Foundation
     case .textPositionTight24Regular: return "ic_fluent_text_position_tight_24_regular"
     case .textPositionTopBottom20Filled: return "ic_fluent_text_position_top_bottom_20_filled"
     case .textPositionTopBottom20Regular: return "ic_fluent_text_position_top_bottom_20_regular"
-    default: break }
-    switch self {
     case .textPositionTopBottom24Filled: return "ic_fluent_text_position_top_bottom_24_filled"
     case .textPositionTopBottom24Regular: return "ic_fluent_text_position_top_bottom_24_regular"
     case .textProofingTools20Filled: return "ic_fluent_text_proofing_tools_20_filled"
@@ -39742,6 +40518,22 @@ import Foundation
     case .textQuoteOpening28Regular: return "ic_fluent_text_quote_opening_28_regular"
     case .textQuoteOpening32Filled: return "ic_fluent_text_quote_opening_32_filled"
     case .textQuoteOpening32Regular: return "ic_fluent_text_quote_opening_32_regular"
+    case .textReplace16Filled: return "ic_fluent_text_replace_16_filled"
+    case .textReplace16Regular: return "ic_fluent_text_replace_16_regular"
+    case .textReplace20Filled: return "ic_fluent_text_replace_20_filled"
+    case .textReplace20Regular: return "ic_fluent_text_replace_20_regular"
+    case .textReplace24Filled: return "ic_fluent_text_replace_24_filled"
+    case .textReplace24Light: return "ic_fluent_text_replace_24_light"
+    case .textReplace24Regular: return "ic_fluent_text_replace_24_regular"
+    case .textRich16Filled: return "ic_fluent_text_rich_16_filled"
+    case .textRich16Regular: return "ic_fluent_text_rich_16_regular"
+    default: break }
+    switch self {
+    case .textRich20Filled: return "ic_fluent_text_rich_20_filled"
+    case .textRich20Regular: return "ic_fluent_text_rich_20_regular"
+    case .textRich24Filled: return "ic_fluent_text_rich_24_filled"
+    case .textRich24Light: return "ic_fluent_text_rich_24_light"
+    case .textRich24Regular: return "ic_fluent_text_rich_24_regular"
     case .textSortAscending16Filled: return "ic_fluent_text_sort_ascending_16_filled"
     case .textSortAscending16Regular: return "ic_fluent_text_sort_ascending_16_regular"
     case .textSortAscending20Filled: return "ic_fluent_text_sort_ascending_20_filled"
@@ -39810,8 +40602,6 @@ import Foundation
     case .textWholeWord16Regular: return "ic_fluent_text_whole_word_16_regular"
     case .textWholeWord20Filled: return "ic_fluent_text_whole_word_20_filled"
     case .textWholeWord20Regular: return "ic_fluent_text_whole_word_20_regular"
-    default: break }
-    switch self {
     case .textWordCount20Filled: return "ic_fluent_text_word_count_20_filled"
     case .textWordCount20Regular: return "ic_fluent_text_word_count_20_regular"
     case .textWordCount24Filled: return "ic_fluent_text_word_count_24_filled"
@@ -39839,6 +40629,8 @@ import Foundation
     case .textbox32Filled: return "ic_fluent_textbox_32_filled"
     case .textbox32Regular: return "ic_fluent_textbox_32_regular"
     case .textbox48Filled: return "ic_fluent_textbox_48_filled"
+    default: break }
+    switch self {
     case .textbox48Regular: return "ic_fluent_textbox_48_regular"
     case .textboxAlignBottom20Filled: return "ic_fluent_textbox_align_bottom_20_filled"
     case .textboxAlignBottom20Regular: return "ic_fluent_textbox_align_bottom_20_regular"
@@ -39912,8 +40704,6 @@ import Foundation
     case .textboxAlignTopLeft20Regular: return "ic_fluent_textbox_align_top_left_20_regular"
     case .textboxAlignTopLeft24Filled: return "ic_fluent_textbox_align_top_left_24_filled"
     case .textboxAlignTopLeft24Regular: return "ic_fluent_textbox_align_top_left_24_regular"
-    default: break }
-    switch self {
     case .textboxAlignTopLeft32Light: return "ic_fluent_textbox_align_top_left_32_light"
     case .textboxAlignTopRight16Filled: return "ic_fluent_textbox_align_top_right_16_filled"
     case .textboxAlignTopRight16Regular: return "ic_fluent_textbox_align_top_right_16_regular"
@@ -39941,6 +40731,8 @@ import Foundation
     case .textboxMore20Regular: return "ic_fluent_textbox_more_20_regular"
     case .textboxMore24Filled: return "ic_fluent_textbox_more_24_filled"
     case .textboxMore24Regular: return "ic_fluent_textbox_more_24_regular"
+    default: break }
+    switch self {
     case .textboxRotate9020Filled: return "ic_fluent_textbox_rotate_90_20_filled"
     case .textboxRotate9020Regular: return "ic_fluent_textbox_rotate_90_20_regular"
     case .textboxRotate9024Filled: return "ic_fluent_textbox_rotate_90_24_filled"
@@ -39953,12 +40745,28 @@ import Foundation
     case .thinking20Regular: return "ic_fluent_thinking_20_regular"
     case .thinking24Filled: return "ic_fluent_thinking_24_filled"
     case .thinking24Regular: return "ic_fluent_thinking_24_regular"
+    case .threatActor16Filled: return "ic_fluent_threat_actor_16_filled"
+    case .threatActor16Regular: return "ic_fluent_threat_actor_16_regular"
+    case .threatActor20Filled: return "ic_fluent_threat_actor_20_filled"
+    case .threatActor20Regular: return "ic_fluent_threat_actor_20_regular"
+    case .threatActor24Filled: return "ic_fluent_threat_actor_24_filled"
+    case .threatActor24Regular: return "ic_fluent_threat_actor_24_regular"
+    case .threatActor28Filled: return "ic_fluent_threat_actor_28_filled"
+    case .threatActor28Regular: return "ic_fluent_threat_actor_28_regular"
+    case .thumbDislike12Filled: return "ic_fluent_thumb_dislike_12_filled"
+    case .thumbDislike12Regular: return "ic_fluent_thumb_dislike_12_regular"
     case .thumbDislike16Filled: return "ic_fluent_thumb_dislike_16_filled"
     case .thumbDislike16Regular: return "ic_fluent_thumb_dislike_16_regular"
     case .thumbDislike20Filled: return "ic_fluent_thumb_dislike_20_filled"
     case .thumbDislike20Regular: return "ic_fluent_thumb_dislike_20_regular"
     case .thumbDislike24Filled: return "ic_fluent_thumb_dislike_24_filled"
     case .thumbDislike24Regular: return "ic_fluent_thumb_dislike_24_regular"
+    case .thumbDislike28Filled: return "ic_fluent_thumb_dislike_28_filled"
+    case .thumbDislike28Regular: return "ic_fluent_thumb_dislike_28_regular"
+    case .thumbDislike48Filled: return "ic_fluent_thumb_dislike_48_filled"
+    case .thumbDislike48Regular: return "ic_fluent_thumb_dislike_48_regular"
+    case .thumbLike12Filled: return "ic_fluent_thumb_like_12_filled"
+    case .thumbLike12Regular: return "ic_fluent_thumb_like_12_regular"
     case .thumbLike16Filled: return "ic_fluent_thumb_like_16_filled"
     case .thumbLike16Regular: return "ic_fluent_thumb_like_16_regular"
     case .thumbLike20Filled: return "ic_fluent_thumb_like_20_filled"
@@ -40014,8 +40822,6 @@ import Foundation
     case .timer16Regular: return "ic_fluent_timer_16_regular"
     case .timer20Filled: return "ic_fluent_timer_20_filled"
     case .timer20Regular: return "ic_fluent_timer_20_regular"
-    default: break }
-    switch self {
     case .timer24Filled: return "ic_fluent_timer_24_filled"
     case .timer24Regular: return "ic_fluent_timer_24_regular"
     case .timer28Filled: return "ic_fluent_timer_28_filled"
@@ -40027,6 +40833,8 @@ import Foundation
     case .timer32Filled: return "ic_fluent_timer_32_filled"
     case .timer32Regular: return "ic_fluent_timer_32_regular"
     case .timer320Filled: return "ic_fluent_timer_3_20_filled"
+    default: break }
+    switch self {
     case .timer320Regular: return "ic_fluent_timer_3_20_regular"
     case .timer324Filled: return "ic_fluent_timer_3_24_filled"
     case .timer324Regular: return "ic_fluent_timer_3_24_regular"
@@ -40116,8 +40924,6 @@ import Foundation
     case .topSpeed20Filled: return "ic_fluent_top_speed_20_filled"
     case .topSpeed20Regular: return "ic_fluent_top_speed_20_regular"
     case .topSpeed24Filled: return "ic_fluent_top_speed_24_filled"
-    default: break }
-    switch self {
     case .topSpeed24Regular: return "ic_fluent_top_speed_24_regular"
     case .translate16Filled: return "ic_fluent_translate_16_filled"
     case .translate16Regular: return "ic_fluent_translate_16_regular"
@@ -40129,6 +40935,8 @@ import Foundation
     case .translate28Regular: return "ic_fluent_translate_28_regular"
     case .translate32Filled: return "ic_fluent_translate_32_filled"
     case .translate32Light: return "ic_fluent_translate_32_light"
+    default: break }
+    switch self {
     case .translate32Regular: return "ic_fluent_translate_32_regular"
     case .translate48Filled: return "ic_fluent_translate_48_filled"
     case .translate48Regular: return "ic_fluent_translate_48_regular"
@@ -40218,8 +41026,6 @@ import Foundation
     case .triangleRight48Regular: return "ic_fluent_triangle_right_48_regular"
     case .triangleUp20Filled: return "ic_fluent_triangle_up_20_filled"
     case .triangleUp20Regular: return "ic_fluent_triangle_up_20_regular"
-    default: break }
-    switch self {
     case .trophy16Color: return "ic_fluent_trophy_16_color"
     case .trophy16Filled: return "ic_fluent_trophy_16_filled"
     case .trophy16Regular: return "ic_fluent_trophy_16_regular"
@@ -40231,6 +41037,8 @@ import Foundation
     case .trophy24Regular: return "ic_fluent_trophy_24_regular"
     case .trophy28Color: return "ic_fluent_trophy_28_color"
     case .trophy28Filled: return "ic_fluent_trophy_28_filled"
+    default: break }
+    switch self {
     case .trophy28Regular: return "ic_fluent_trophy_28_regular"
     case .trophy32Color: return "ic_fluent_trophy_32_color"
     case .trophy32Filled: return "ic_fluent_trophy_32_filled"
@@ -40320,8 +41128,6 @@ import Foundation
     case .vault20Regular: return "ic_fluent_vault_20_regular"
     case .vault24Color: return "ic_fluent_vault_24_color"
     case .vault24Filled: return "ic_fluent_vault_24_filled"
-    default: break }
-    switch self {
     case .vault24Regular: return "ic_fluent_vault_24_regular"
     case .vehicleBicycle16Filled: return "ic_fluent_vehicle_bicycle_16_filled"
     case .vehicleBicycle16Regular: return "ic_fluent_vehicle_bicycle_16_regular"
@@ -40333,6 +41139,8 @@ import Foundation
     case .vehicleBus16Regular: return "ic_fluent_vehicle_bus_16_regular"
     case .vehicleBus20Filled: return "ic_fluent_vehicle_bus_20_filled"
     case .vehicleBus20Regular: return "ic_fluent_vehicle_bus_20_regular"
+    default: break }
+    switch self {
     case .vehicleBus24Filled: return "ic_fluent_vehicle_bus_24_filled"
     case .vehicleBus24Regular: return "ic_fluent_vehicle_bus_24_regular"
     case .vehicleCab16Filled: return "ic_fluent_vehicle_cab_16_filled"
@@ -40422,8 +41230,6 @@ import Foundation
     case .vehicleSubwayClock20Filled: return "ic_fluent_vehicle_subway_clock_20_filled"
     case .vehicleSubwayClock20Regular: return "ic_fluent_vehicle_subway_clock_20_regular"
     case .vehicleSubwayClock24Filled: return "ic_fluent_vehicle_subway_clock_24_filled"
-    default: break }
-    switch self {
     case .vehicleSubwayClock24Regular: return "ic_fluent_vehicle_subway_clock_24_regular"
     case .vehicleTractor20Filled: return "ic_fluent_vehicle_tractor_20_filled"
     case .vehicleTractor20Regular: return "ic_fluent_vehicle_tractor_20_regular"
@@ -40435,6 +41241,8 @@ import Foundation
     case .vehicleTrailer20Regular: return "ic_fluent_vehicle_trailer_20_regular"
     case .vehicleTrailerArrowDown16Filled: return "ic_fluent_vehicle_trailer_arrow_down_16_filled"
     case .vehicleTrailerArrowDown16Regular: return "ic_fluent_vehicle_trailer_arrow_down_16_regular"
+    default: break }
+    switch self {
     case .vehicleTrailerArrowDown20Filled: return "ic_fluent_vehicle_trailer_arrow_down_20_filled"
     case .vehicleTrailerArrowDown20Regular: return "ic_fluent_vehicle_trailer_arrow_down_20_regular"
     case .vehicleTruck16Filled: return "ic_fluent_vehicle_truck_16_filled"
@@ -40524,8 +41332,6 @@ import Foundation
     case .videoBackgroundEffectHorizontal24Regular: return "ic_fluent_video_background_effect_horizontal_24_regular"
     case .videoBackgroundEffectHorizontal28Filled: return "ic_fluent_video_background_effect_horizontal_28_filled"
     case .videoBackgroundEffectHorizontal28Regular: return "ic_fluent_video_background_effect_horizontal_28_regular"
-    default: break }
-    switch self {
     case .videoBackgroundEffectHorizontal32Filled: return "ic_fluent_video_background_effect_horizontal_32_filled"
     case .videoBackgroundEffectHorizontal32Regular: return "ic_fluent_video_background_effect_horizontal_32_regular"
     case .videoBackgroundEffectHorizontal48Filled: return "ic_fluent_video_background_effect_horizontal_48_filled"
@@ -40537,6 +41343,8 @@ import Foundation
     case .videoBluetooth24Filled: return "ic_fluent_video_bluetooth_24_filled"
     case .videoBluetooth24Regular: return "ic_fluent_video_bluetooth_24_regular"
     case .videoBluetooth28Filled: return "ic_fluent_video_bluetooth_28_filled"
+    default: break }
+    switch self {
     case .videoBluetooth28Regular: return "ic_fluent_video_bluetooth_28_regular"
     case .videoBluetooth32Filled: return "ic_fluent_video_bluetooth_32_filled"
     case .videoBluetooth32Regular: return "ic_fluent_video_bluetooth_32_regular"
@@ -40554,6 +41362,10 @@ import Foundation
     case .videoChat32Regular: return "ic_fluent_video_chat_32_regular"
     case .videoChat48Filled: return "ic_fluent_video_chat_48_filled"
     case .videoChat48Regular: return "ic_fluent_video_chat_48_regular"
+    case .videoChevronDown20Filled: return "ic_fluent_video_chevron_down_20_filled"
+    case .videoChevronDown20Regular: return "ic_fluent_video_chevron_down_20_regular"
+    case .videoChevronDown24Filled: return "ic_fluent_video_chevron_down_24_filled"
+    case .videoChevronDown24Regular: return "ic_fluent_video_chevron_down_24_regular"
     case .videoClip16Filled: return "ic_fluent_video_clip_16_filled"
     case .videoClip16Regular: return "ic_fluent_video_clip_16_regular"
     case .videoClip20Filled: return "ic_fluent_video_clip_20_filled"
@@ -40626,8 +41438,6 @@ import Foundation
     case .videoPerson12Filled: return "ic_fluent_video_person_12_filled"
     case .videoPerson12Regular: return "ic_fluent_video_person_12_regular"
     case .videoPerson16Filled: return "ic_fluent_video_person_16_filled"
-    default: break }
-    switch self {
     case .videoPerson16Regular: return "ic_fluent_video_person_16_regular"
     case .videoPerson20Filled: return "ic_fluent_video_person_20_filled"
     case .videoPerson20Regular: return "ic_fluent_video_person_20_regular"
@@ -40635,6 +41445,8 @@ import Foundation
     case .videoPerson24Regular: return "ic_fluent_video_person_24_regular"
     case .videoPerson28Filled: return "ic_fluent_video_person_28_filled"
     case .videoPerson28Regular: return "ic_fluent_video_person_28_regular"
+    default: break }
+    switch self {
     case .videoPerson32Filled: return "ic_fluent_video_person_32_filled"
     case .videoPerson32Regular: return "ic_fluent_video_person_32_regular"
     case .videoPerson48Filled: return "ic_fluent_video_person_48_filled"
@@ -40728,8 +41540,6 @@ import Foundation
     case .videoShort20Filled: return "ic_fluent_video_short_20_filled"
     case .videoShort20Regular: return "ic_fluent_video_short_20_regular"
     case .videoShort24Filled: return "ic_fluent_video_short_24_filled"
-    default: break }
-    switch self {
     case .videoShort24Regular: return "ic_fluent_video_short_24_regular"
     case .videoShort28Filled: return "ic_fluent_video_short_28_filled"
     case .videoShort28Regular: return "ic_fluent_video_short_28_regular"
@@ -40737,6 +41547,8 @@ import Foundation
     case .videoShort32Regular: return "ic_fluent_video_short_32_regular"
     case .videoShort48Filled: return "ic_fluent_video_short_48_filled"
     case .videoShort48Regular: return "ic_fluent_video_short_48_regular"
+    default: break }
+    switch self {
     case .videoShortMultiple16Filled: return "ic_fluent_video_short_multiple_16_filled"
     case .videoShortMultiple16Regular: return "ic_fluent_video_short_multiple_16_regular"
     case .videoShortMultiple20Filled: return "ic_fluent_video_short_multiple_20_filled"
@@ -40830,8 +41642,6 @@ import Foundation
     case .voicemailSubtract16Regular: return "ic_fluent_voicemail_subtract_16_regular"
     case .voicemailSubtract20Filled: return "ic_fluent_voicemail_subtract_20_filled"
     case .voicemailSubtract20Regular: return "ic_fluent_voicemail_subtract_20_regular"
-    default: break }
-    switch self {
     case .vote16Filled: return "ic_fluent_vote_16_filled"
     case .vote16Regular: return "ic_fluent_vote_16_regular"
     case .vote20Filled: return "ic_fluent_vote_20_filled"
@@ -40839,6 +41649,8 @@ import Foundation
     case .vote24Filled: return "ic_fluent_vote_24_filled"
     case .vote24Regular: return "ic_fluent_vote_24_regular"
     case .walkieTalkie20Filled: return "ic_fluent_walkie_talkie_20_filled"
+    default: break }
+    switch self {
     case .walkieTalkie20Regular: return "ic_fluent_walkie_talkie_20_regular"
     case .walkieTalkie24Filled: return "ic_fluent_walkie_talkie_24_filled"
     case .walkieTalkie24Regular: return "ic_fluent_walkie_talkie_24_regular"
@@ -40932,8 +41744,6 @@ import Foundation
     case .weatherBlowingSnow20Regular: return "ic_fluent_weather_blowing_snow_20_regular"
     case .weatherBlowingSnow24Filled: return "ic_fluent_weather_blowing_snow_24_filled"
     case .weatherBlowingSnow24Regular: return "ic_fluent_weather_blowing_snow_24_regular"
-    default: break }
-    switch self {
     case .weatherBlowingSnow48Filled: return "ic_fluent_weather_blowing_snow_48_filled"
     case .weatherBlowingSnow48Regular: return "ic_fluent_weather_blowing_snow_48_regular"
     case .weatherCloudy20Filled: return "ic_fluent_weather_cloudy_20_filled"
@@ -40941,6 +41751,8 @@ import Foundation
     case .weatherCloudy24Filled: return "ic_fluent_weather_cloudy_24_filled"
     case .weatherCloudy24Regular: return "ic_fluent_weather_cloudy_24_regular"
     case .weatherCloudy48Filled: return "ic_fluent_weather_cloudy_48_filled"
+    default: break }
+    switch self {
     case .weatherCloudy48Regular: return "ic_fluent_weather_cloudy_48_regular"
     case .weatherDrizzle20Filled: return "ic_fluent_weather_drizzle_20_filled"
     case .weatherDrizzle20Regular: return "ic_fluent_weather_drizzle_20_regular"
@@ -41017,6 +41829,8 @@ import Foundation
     case .weatherMoonOff28Regular: return "ic_fluent_weather_moon_off_28_regular"
     case .weatherMoonOff48Filled: return "ic_fluent_weather_moon_off_48_filled"
     case .weatherMoonOff48Regular: return "ic_fluent_weather_moon_off_48_regular"
+    case .weatherPartlyCloudyDay12Filled: return "ic_fluent_weather_partly_cloudy_day_12_filled"
+    case .weatherPartlyCloudyDay12Regular: return "ic_fluent_weather_partly_cloudy_day_12_regular"
     case .weatherPartlyCloudyDay16Filled: return "ic_fluent_weather_partly_cloudy_day_16_filled"
     case .weatherPartlyCloudyDay16Regular: return "ic_fluent_weather_partly_cloudy_day_16_regular"
     case .weatherPartlyCloudyDay20Filled: return "ic_fluent_weather_partly_cloudy_day_20_filled"
@@ -41034,13 +41848,13 @@ import Foundation
     case .weatherRain20Filled: return "ic_fluent_weather_rain_20_filled"
     case .weatherRain20Regular: return "ic_fluent_weather_rain_20_regular"
     case .weatherRain24Filled: return "ic_fluent_weather_rain_24_filled"
-    default: break }
-    switch self {
     case .weatherRain24Regular: return "ic_fluent_weather_rain_24_regular"
     case .weatherRain48Filled: return "ic_fluent_weather_rain_48_filled"
     case .weatherRain48Regular: return "ic_fluent_weather_rain_48_regular"
     case .weatherRainShowersDay20Filled: return "ic_fluent_weather_rain_showers_day_20_filled"
     case .weatherRainShowersDay20Regular: return "ic_fluent_weather_rain_showers_day_20_regular"
+    default: break }
+    switch self {
     case .weatherRainShowersDay24Filled: return "ic_fluent_weather_rain_showers_day_24_filled"
     case .weatherRainShowersDay24Regular: return "ic_fluent_weather_rain_showers_day_24_regular"
     case .weatherRainShowersDay48Filled: return "ic_fluent_weather_rain_showers_day_48_filled"
@@ -41136,13 +41950,13 @@ import Foundation
     case .wheelchairAccess16Filled: return "ic_fluent_wheelchair_access_16_filled"
     case .wheelchairAccess16Regular: return "ic_fluent_wheelchair_access_16_regular"
     case .wheelchairAccess20Filled: return "ic_fluent_wheelchair_access_20_filled"
-    default: break }
-    switch self {
     case .wheelchairAccess20Regular: return "ic_fluent_wheelchair_access_20_regular"
     case .wheelchairAccess24Filled: return "ic_fluent_wheelchair_access_24_filled"
     case .wheelchairAccess24Regular: return "ic_fluent_wheelchair_access_24_regular"
     case .whiteboard16Filled: return "ic_fluent_whiteboard_16_filled"
     case .whiteboard16Regular: return "ic_fluent_whiteboard_16_regular"
+    default: break }
+    switch self {
     case .whiteboard20Filled: return "ic_fluent_whiteboard_20_filled"
     case .whiteboard20Regular: return "ic_fluent_whiteboard_20_regular"
     case .whiteboard24Filled: return "ic_fluent_whiteboard_24_filled"
@@ -41232,14 +42046,21 @@ import Foundation
     case .windowArrowUp20Regular: return "ic_fluent_window_arrow_up_20_regular"
     case .windowArrowUp24Filled: return "ic_fluent_window_arrow_up_24_filled"
     case .windowArrowUp24Regular: return "ic_fluent_window_arrow_up_24_regular"
+    case .windowArrowUpRight16Filled: return "ic_fluent_window_arrow_up_right_16_filled"
+    case .windowArrowUpRight16Regular: return "ic_fluent_window_arrow_up_right_16_regular"
+    case .windowArrowUpRight20Filled: return "ic_fluent_window_arrow_up_right_20_filled"
+    case .windowArrowUpRight20Regular: return "ic_fluent_window_arrow_up_right_20_regular"
+    case .windowArrowUpRight24Filled: return "ic_fluent_window_arrow_up_right_24_filled"
+    case .windowArrowUpRight24Light: return "ic_fluent_window_arrow_up_right_24_light"
+    case .windowArrowUpRight24Regular: return "ic_fluent_window_arrow_up_right_24_regular"
     case .windowBrush20Filled: return "ic_fluent_window_brush_20_filled"
     case .windowBrush20Regular: return "ic_fluent_window_brush_20_regular"
     case .windowBrush24Filled: return "ic_fluent_window_brush_24_filled"
     case .windowBrush24Regular: return "ic_fluent_window_brush_24_regular"
-    case .windowBulletList20Filled: return "ic_fluent_window_bullet_list_20_filled"
-    case .windowBulletList20Regular: return "ic_fluent_window_bullet_list_20_regular"
     default: break }
     switch self {
+    case .windowBulletList20Filled: return "ic_fluent_window_bullet_list_20_filled"
+    case .windowBulletList20Regular: return "ic_fluent_window_bullet_list_20_regular"
     case .windowBulletListAdd20Filled: return "ic_fluent_window_bullet_list_add_20_filled"
     case .windowBulletListAdd20Regular: return "ic_fluent_window_bullet_list_add_20_regular"
     case .windowColumnOneFourthLeft20Filled: return "ic_fluent_window_column_one_fourth_left_20_filled"
@@ -41332,6 +42153,15 @@ import Foundation
     case .windowNewRotate18048Regular: return "ic_fluent_window_new_rotate_180_48_regular"
     case .windowPlay20Filled: return "ic_fluent_window_play_20_filled"
     case .windowPlay20Regular: return "ic_fluent_window_play_20_regular"
+    case .windowRectanglePortrait16Filled: return "ic_fluent_window_rectangle_portrait_16_filled"
+    case .windowRectanglePortrait16Regular: return "ic_fluent_window_rectangle_portrait_16_regular"
+    case .windowRectanglePortrait20Filled: return "ic_fluent_window_rectangle_portrait_20_filled"
+    case .windowRectanglePortrait20Regular: return "ic_fluent_window_rectangle_portrait_20_regular"
+    case .windowRectanglePortrait24Filled: return "ic_fluent_window_rectangle_portrait_24_filled"
+    case .windowRectanglePortrait24Light: return "ic_fluent_window_rectangle_portrait_24_light"
+    default: break }
+    switch self {
+    case .windowRectanglePortrait24Regular: return "ic_fluent_window_rectangle_portrait_24_regular"
     case .windowSettings20Filled: return "ic_fluent_window_settings_20_filled"
     case .windowSettings20Regular: return "ic_fluent_window_settings_20_regular"
     case .windowShield16Filled: return "ic_fluent_window_shield_16_filled"
@@ -41340,8 +42170,6 @@ import Foundation
     case .windowShield20Regular: return "ic_fluent_window_shield_20_regular"
     case .windowShield24Filled: return "ic_fluent_window_shield_24_filled"
     case .windowShield24Regular: return "ic_fluent_window_shield_24_regular"
-    default: break }
-    switch self {
     case .windowText16Filled: return "ic_fluent_window_text_16_filled"
     case .windowText16Regular: return "ic_fluent_window_text_16_regular"
     case .windowText20Filled: return "ic_fluent_window_text_20_filled"
@@ -41405,6 +42233,8 @@ import Foundation
     case .xboxConsole20Regular: return "ic_fluent_xbox_console_20_regular"
     case .xboxConsole24Filled: return "ic_fluent_xbox_console_24_filled"
     case .xboxConsole24Regular: return "ic_fluent_xbox_console_24_regular"
+    case .xboxController12Filled: return "ic_fluent_xbox_controller_12_filled"
+    case .xboxController12Regular: return "ic_fluent_xbox_controller_12_regular"
     case .xboxController16Filled: return "ic_fluent_xbox_controller_16_filled"
     case .xboxController16Regular: return "ic_fluent_xbox_controller_16_regular"
     case .xboxController20Filled: return "ic_fluent_xbox_controller_20_filled"
@@ -41431,6 +42261,8 @@ import Foundation
     case .xray20Regular: return "ic_fluent_xray_20_regular"
     case .xray24Filled: return "ic_fluent_xray_24_filled"
     case .xray24Regular: return "ic_fluent_xray_24_regular"
+    default: break }
+    switch self {
     case .zoomFit16Filled: return "ic_fluent_zoom_fit_16_filled"
     case .zoomFit16Regular: return "ic_fluent_zoom_fit_16_regular"
     case .zoomFit20Filled: return "ic_fluent_zoom_fit_20_filled"
@@ -41442,8 +42274,6 @@ import Foundation
     case .zoomIn20Filled: return "ic_fluent_zoom_in_20_filled"
     case .zoomIn20Regular: return "ic_fluent_zoom_in_20_regular"
     case .zoomIn24Filled: return "ic_fluent_zoom_in_24_filled"
-    default: break }
-    switch self {
     case .zoomIn24Regular: return "ic_fluent_zoom_in_24_regular"
     case .zoomIn28Filled: return "ic_fluent_zoom_in_28_filled"
     case .zoomIn28Regular: return "ic_fluent_zoom_in_28_regular"
@@ -41716,6 +42546,13 @@ import Foundation
     case .alertOn20Regular: return ".alertOn20Regular"
     case .alertOn24Filled: return ".alertOn24Filled"
     case .alertOn24Regular: return ".alertOn24Regular"
+    case .alertSettings16Filled: return ".alertSettings16Filled"
+    case .alertSettings16Regular: return ".alertSettings16Regular"
+    case .alertSettings20Filled: return ".alertSettings20Filled"
+    case .alertSettings20Regular: return ".alertSettings20Regular"
+    case .alertSettings24Filled: return ".alertSettings24Filled"
+    case .alertSettings24Light: return ".alertSettings24Light"
+    case .alertSettings24Regular: return ".alertSettings24Regular"
     case .alertSnooze12Filled: return ".alertSnooze12Filled"
     case .alertSnooze12Regular: return ".alertSnooze12Regular"
     case .alertSnooze16Filled: return ".alertSnooze16Filled"
@@ -41767,6 +42604,8 @@ import Foundation
     case .alignCenterVertical28Regular: return ".alignCenterVertical28Regular"
     case .alignCenterVertical32Filled: return ".alignCenterVertical32Filled"
     case .alignCenterVertical32Regular: return ".alignCenterVertical32Regular"
+    default: break }
+    switch self {
     case .alignCenterVertical48Filled: return ".alignCenterVertical48Filled"
     case .alignCenterVertical48Regular: return ".alignCenterVertical48Regular"
     case .alignDistributeBottom16Filled: return ".alignDistributeBottom16Filled"
@@ -41774,8 +42613,6 @@ import Foundation
     case .alignDistributeLeft16Filled: return ".alignDistributeLeft16Filled"
     case .alignDistributeLeft16Regular: return ".alignDistributeLeft16Regular"
     case .alignDistributeRight16Filled: return ".alignDistributeRight16Filled"
-    default: break }
-    switch self {
     case .alignDistributeRight16Regular: return ".alignDistributeRight16Regular"
     case .alignDistributeTop16Filled: return ".alignDistributeTop16Filled"
     case .alignDistributeTop16Regular: return ".alignDistributeTop16Regular"
@@ -41869,6 +42706,8 @@ import Foundation
     case .animalDog24Regular: return ".animalDog24Regular"
     case .animalPawPrint16Color: return ".animalPawPrint16Color"
     case .animalPawPrint16Filled: return ".animalPawPrint16Filled"
+    default: break }
+    switch self {
     case .animalPawPrint16Regular: return ".animalPawPrint16Regular"
     case .animalPawPrint20Color: return ".animalPawPrint20Color"
     case .animalPawPrint20Filled: return ".animalPawPrint20Filled"
@@ -41876,8 +42715,6 @@ import Foundation
     case .animalPawPrint24Color: return ".animalPawPrint24Color"
     case .animalPawPrint24Filled: return ".animalPawPrint24Filled"
     case .animalPawPrint24Regular: return ".animalPawPrint24Regular"
-    default: break }
-    switch self {
     case .animalPawPrint28Color: return ".animalPawPrint28Color"
     case .animalPawPrint28Filled: return ".animalPawPrint28Filled"
     case .animalPawPrint28Regular: return ".animalPawPrint28Regular"
@@ -41922,6 +42759,8 @@ import Foundation
     case .appFolder32Regular: return ".appFolder32Regular"
     case .appFolder48Filled: return ".appFolder48Filled"
     case .appFolder48Regular: return ".appFolder48Regular"
+    case .appFolderHint20Filled: return ".appFolderHint20Filled"
+    case .appFolderHint20Regular: return ".appFolderHint20Regular"
     case .appGeneric20Filled: return ".appGeneric20Filled"
     case .appGeneric20Regular: return ".appGeneric20Regular"
     case .appGeneric24Filled: return ".appGeneric24Filled"
@@ -41969,6 +42808,8 @@ import Foundation
     case .apps24Regular: return ".apps24Regular"
     case .apps28Color: return ".apps28Color"
     case .apps28Filled: return ".apps28Filled"
+    default: break }
+    switch self {
     case .apps28Regular: return ".apps28Regular"
     case .apps32Color: return ".apps32Color"
     case .apps32Filled: return ".apps32Filled"
@@ -41978,8 +42819,6 @@ import Foundation
     case .apps48Regular: return ".apps48Regular"
     case .appsAddIn16Filled: return ".appsAddIn16Filled"
     case .appsAddIn16Regular: return ".appsAddIn16Regular"
-    default: break }
-    switch self {
     case .appsAddIn20Filled: return ".appsAddIn20Filled"
     case .appsAddIn20Regular: return ".appsAddIn20Regular"
     case .appsAddIn24Filled: return ".appsAddIn24Filled"
@@ -42071,6 +42910,8 @@ import Foundation
     case .archiveMultiple16Regular: return ".archiveMultiple16Regular"
     case .archiveMultiple20Filled: return ".archiveMultiple20Filled"
     case .archiveMultiple20Regular: return ".archiveMultiple20Regular"
+    default: break }
+    switch self {
     case .archiveMultiple24Filled: return ".archiveMultiple24Filled"
     case .archiveMultiple24Regular: return ".archiveMultiple24Regular"
     case .archiveSettings16Filled: return ".archiveSettings16Filled"
@@ -42080,8 +42921,6 @@ import Foundation
     case .archiveSettings24Filled: return ".archiveSettings24Filled"
     case .archiveSettings24Regular: return ".archiveSettings24Regular"
     case .archiveSettings28Filled: return ".archiveSettings28Filled"
-    default: break }
-    switch self {
     case .archiveSettings28Regular: return ".archiveSettings28Regular"
     case .archiveSettings32Filled: return ".archiveSettings32Filled"
     case .archiveSettings32Light: return ".archiveSettings32Light"
@@ -42132,6 +42971,9 @@ import Foundation
     case .arrowBidirectionalLeftRight24Regular: return ".arrowBidirectionalLeftRight24Regular"
     case .arrowBidirectionalLeftRight28Filled: return ".arrowBidirectionalLeftRight28Filled"
     case .arrowBidirectionalLeftRight28Regular: return ".arrowBidirectionalLeftRight28Regular"
+    case .arrowBidirectionalLeftRight32Filled: return ".arrowBidirectionalLeftRight32Filled"
+    case .arrowBidirectionalLeftRight32Light: return ".arrowBidirectionalLeftRight32Light"
+    case .arrowBidirectionalLeftRight32Regular: return ".arrowBidirectionalLeftRight32Regular"
     case .arrowBidirectionalUpDown12Filled: return ".arrowBidirectionalUpDown12Filled"
     case .arrowBidirectionalUpDown12Regular: return ".arrowBidirectionalUpDown12Regular"
     case .arrowBidirectionalUpDown16Filled: return ".arrowBidirectionalUpDown16Filled"
@@ -42140,6 +42982,11 @@ import Foundation
     case .arrowBidirectionalUpDown20Regular: return ".arrowBidirectionalUpDown20Regular"
     case .arrowBidirectionalUpDown24Filled: return ".arrowBidirectionalUpDown24Filled"
     case .arrowBidirectionalUpDown24Regular: return ".arrowBidirectionalUpDown24Regular"
+    case .arrowBidirectionalUpDown28Filled: return ".arrowBidirectionalUpDown28Filled"
+    case .arrowBidirectionalUpDown28Regular: return ".arrowBidirectionalUpDown28Regular"
+    case .arrowBidirectionalUpDown32Filled: return ".arrowBidirectionalUpDown32Filled"
+    case .arrowBidirectionalUpDown32Light: return ".arrowBidirectionalUpDown32Light"
+    case .arrowBidirectionalUpDown32Regular: return ".arrowBidirectionalUpDown32Regular"
     case .arrowBounce12Filled: return ".arrowBounce12Filled"
     case .arrowBounce12Regular: return ".arrowBounce12Regular"
     case .arrowBounce16Filled: return ".arrowBounce16Filled"
@@ -42165,6 +43012,8 @@ import Foundation
     case .arrowCircleDown32Filled: return ".arrowCircleDown32Filled"
     case .arrowCircleDown32Regular: return ".arrowCircleDown32Regular"
     case .arrowCircleDown48Filled: return ".arrowCircleDown48Filled"
+    default: break }
+    switch self {
     case .arrowCircleDown48Regular: return ".arrowCircleDown48Regular"
     case .arrowCircleDownDouble20Filled: return ".arrowCircleDownDouble20Filled"
     case .arrowCircleDownDouble20Regular: return ".arrowCircleDownDouble20Regular"
@@ -42182,8 +43031,6 @@ import Foundation
     case .arrowCircleDownSplit20Regular: return ".arrowCircleDownSplit20Regular"
     case .arrowCircleDownSplit24Filled: return ".arrowCircleDownSplit24Filled"
     case .arrowCircleDownSplit24Regular: return ".arrowCircleDownSplit24Regular"
-    default: break }
-    switch self {
     case .arrowCircleDownUp20Filled: return ".arrowCircleDownUp20Filled"
     case .arrowCircleDownUp20Regular: return ".arrowCircleDownUp20Regular"
     case .arrowCircleLeft12Filled: return ".arrowCircleLeft12Filled"
@@ -42267,6 +43114,8 @@ import Foundation
     case .arrowClockwiseDashes20Color: return ".arrowClockwiseDashes20Color"
     case .arrowClockwiseDashes20Filled: return ".arrowClockwiseDashes20Filled"
     case .arrowClockwiseDashes20Regular: return ".arrowClockwiseDashes20Regular"
+    default: break }
+    switch self {
     case .arrowClockwiseDashes24Color: return ".arrowClockwiseDashes24Color"
     case .arrowClockwiseDashes24Filled: return ".arrowClockwiseDashes24Filled"
     case .arrowClockwiseDashes24Regular: return ".arrowClockwiseDashes24Regular"
@@ -42284,8 +43133,6 @@ import Foundation
     case .arrowClockwiseDashesSettings20Filled: return ".arrowClockwiseDashesSettings20Filled"
     case .arrowClockwiseDashesSettings20Regular: return ".arrowClockwiseDashesSettings20Regular"
     case .arrowClockwiseDashesSettings24Color: return ".arrowClockwiseDashesSettings24Color"
-    default: break }
-    switch self {
     case .arrowClockwiseDashesSettings24Filled: return ".arrowClockwiseDashesSettings24Filled"
     case .arrowClockwiseDashesSettings24Regular: return ".arrowClockwiseDashesSettings24Regular"
     case .arrowClockwiseDashesSettings28Color: return ".arrowClockwiseDashesSettings28Color"
@@ -42369,6 +43216,8 @@ import Foundation
     case .arrowDownLeft12Filled: return ".arrowDownLeft12Filled"
     case .arrowDownLeft12Regular: return ".arrowDownLeft12Regular"
     case .arrowDownLeft16Filled: return ".arrowDownLeft16Filled"
+    default: break }
+    switch self {
     case .arrowDownLeft16Regular: return ".arrowDownLeft16Regular"
     case .arrowDownLeft20Filled: return ".arrowDownLeft20Filled"
     case .arrowDownLeft20Regular: return ".arrowDownLeft20Regular"
@@ -42386,8 +43235,6 @@ import Foundation
     case .arrowDownRight20Regular: return ".arrowDownRight20Regular"
     case .arrowDownRight24Filled: return ".arrowDownRight24Filled"
     case .arrowDownRight24Regular: return ".arrowDownRight24Regular"
-    default: break }
-    switch self {
     case .arrowDownRight32Filled: return ".arrowDownRight32Filled"
     case .arrowDownRight32Regular: return ".arrowDownRight32Regular"
     case .arrowDownRight48Filled: return ".arrowDownRight48Filled"
@@ -42471,6 +43318,8 @@ import Foundation
     case .arrowExportUp20Regular: return ".arrowExportUp20Regular"
     case .arrowExportUp24Filled: return ".arrowExportUp24Filled"
     case .arrowExportUp24Regular: return ".arrowExportUp24Regular"
+    default: break }
+    switch self {
     case .arrowExportUp28Filled: return ".arrowExportUp28Filled"
     case .arrowExportUp28Regular: return ".arrowExportUp28Regular"
     case .arrowExportUp32Filled: return ".arrowExportUp32Filled"
@@ -42488,8 +43337,6 @@ import Foundation
     case .arrowFitIn20Regular: return ".arrowFitIn20Regular"
     case .arrowFitIn24Filled: return ".arrowFitIn24Filled"
     case .arrowFitIn24Regular: return ".arrowFitIn24Regular"
-    default: break }
-    switch self {
     case .arrowFlowDiagonalUpRight12Filled: return ".arrowFlowDiagonalUpRight12Filled"
     case .arrowFlowDiagonalUpRight12Regular: return ".arrowFlowDiagonalUpRight12Regular"
     case .arrowFlowDiagonalUpRight16Filled: return ".arrowFlowDiagonalUpRight16Filled"
@@ -42573,6 +43420,8 @@ import Foundation
     case .arrowHookDownRight32Regular: return ".arrowHookDownRight32Regular"
     case .arrowHookUpLeft16Filled: return ".arrowHookUpLeft16Filled"
     case .arrowHookUpLeft16Regular: return ".arrowHookUpLeft16Regular"
+    default: break }
+    switch self {
     case .arrowHookUpLeft20Filled: return ".arrowHookUpLeft20Filled"
     case .arrowHookUpLeft20Regular: return ".arrowHookUpLeft20Regular"
     case .arrowHookUpLeft24Filled: return ".arrowHookUpLeft24Filled"
@@ -42590,8 +43439,6 @@ import Foundation
     case .arrowHookUpRight24Regular: return ".arrowHookUpRight24Regular"
     case .arrowHookUpRight28Filled: return ".arrowHookUpRight28Filled"
     case .arrowHookUpRight28Regular: return ".arrowHookUpRight28Regular"
-    default: break }
-    switch self {
     case .arrowHookUpRight32Filled: return ".arrowHookUpRight32Filled"
     case .arrowHookUpRight32Light: return ".arrowHookUpRight32Light"
     case .arrowHookUpRight32Regular: return ".arrowHookUpRight32Regular"
@@ -42675,6 +43522,8 @@ import Foundation
     case .arrowMoveInward20Filled: return ".arrowMoveInward20Filled"
     case .arrowMoveInward20Regular: return ".arrowMoveInward20Regular"
     case .arrowNext12Filled: return ".arrowNext12Filled"
+    default: break }
+    switch self {
     case .arrowNext12Regular: return ".arrowNext12Regular"
     case .arrowNext16Filled: return ".arrowNext16Filled"
     case .arrowNext16Regular: return ".arrowNext16Regular"
@@ -42692,8 +43541,6 @@ import Foundation
     case .arrowOutlineDownLeft28Regular: return ".arrowOutlineDownLeft28Regular"
     case .arrowOutlineDownLeft32Filled: return ".arrowOutlineDownLeft32Filled"
     case .arrowOutlineDownLeft32Regular: return ".arrowOutlineDownLeft32Regular"
-    default: break }
-    switch self {
     case .arrowOutlineDownLeft48Filled: return ".arrowOutlineDownLeft48Filled"
     case .arrowOutlineDownLeft48Regular: return ".arrowOutlineDownLeft48Regular"
     case .arrowOutlineUpRight20Filled: return ".arrowOutlineUpRight20Filled"
@@ -42745,6 +43592,9 @@ import Foundation
     case .arrowRepeatAll24Regular: return ".arrowRepeatAll24Regular"
     case .arrowRepeatAll28Filled: return ".arrowRepeatAll28Filled"
     case .arrowRepeatAll28Regular: return ".arrowRepeatAll28Regular"
+    case .arrowRepeatAll32Filled: return ".arrowRepeatAll32Filled"
+    case .arrowRepeatAll32Light: return ".arrowRepeatAll32Light"
+    case .arrowRepeatAll32Regular: return ".arrowRepeatAll32Regular"
     case .arrowRepeatAll48Filled: return ".arrowRepeatAll48Filled"
     case .arrowRepeatAll48Regular: return ".arrowRepeatAll48Regular"
     case .arrowRepeatAllOff16Filled: return ".arrowRepeatAllOff16Filled"
@@ -42774,6 +43624,8 @@ import Foundation
     case .arrowReplyAll24Regular: return ".arrowReplyAll24Regular"
     case .arrowReplyAll28Filled: return ".arrowReplyAll28Filled"
     case .arrowReplyAll28Regular: return ".arrowReplyAll28Regular"
+    default: break }
+    switch self {
     case .arrowReplyAll32Filled: return ".arrowReplyAll32Filled"
     case .arrowReplyAll32Light: return ".arrowReplyAll32Light"
     case .arrowReplyAll32Regular: return ".arrowReplyAll32Regular"
@@ -42794,8 +43646,6 @@ import Foundation
     case .arrowReset48Filled: return ".arrowReset48Filled"
     case .arrowReset48Regular: return ".arrowReset48Regular"
     case .arrowRight12Filled: return ".arrowRight12Filled"
-    default: break }
-    switch self {
     case .arrowRight12Regular: return ".arrowRight12Regular"
     case .arrowRight16Filled: return ".arrowRight16Filled"
     case .arrowRight16Regular: return ".arrowRight16Regular"
@@ -42876,6 +43726,8 @@ import Foundation
     case .arrowSortDown16Filled: return ".arrowSortDown16Filled"
     case .arrowSortDown16Regular: return ".arrowSortDown16Regular"
     case .arrowSortDown20Filled: return ".arrowSortDown20Filled"
+    default: break }
+    switch self {
     case .arrowSortDown20Regular: return ".arrowSortDown20Regular"
     case .arrowSortDown24Filled: return ".arrowSortDown24Filled"
     case .arrowSortDown24Regular: return ".arrowSortDown24Regular"
@@ -42884,6 +43736,7 @@ import Foundation
     case .arrowSortDownLines20Filled: return ".arrowSortDownLines20Filled"
     case .arrowSortDownLines20Regular: return ".arrowSortDownLines20Regular"
     case .arrowSortDownLines24Filled: return ".arrowSortDownLines24Filled"
+    case .arrowSortDownLines24Light: return ".arrowSortDownLines24Light"
     case .arrowSortDownLines24Regular: return ".arrowSortDownLines24Regular"
     case .arrowSortUp16Filled: return ".arrowSortUp16Filled"
     case .arrowSortUp16Regular: return ".arrowSortUp16Regular"
@@ -42896,8 +43749,6 @@ import Foundation
     case .arrowSortUpLines20Filled: return ".arrowSortUpLines20Filled"
     case .arrowSortUpLines20Regular: return ".arrowSortUpLines20Regular"
     case .arrowSortUpLines24Filled: return ".arrowSortUpLines24Filled"
-    default: break }
-    switch self {
     case .arrowSortUpLines24Regular: return ".arrowSortUpLines24Regular"
     case .arrowSplit16Filled: return ".arrowSplit16Filled"
     case .arrowSplit16Regular: return ".arrowSplit16Regular"
@@ -42977,6 +43828,8 @@ import Foundation
     case .arrowStepOut20Regular: return ".arrowStepOut20Regular"
     case .arrowStepOut24Filled: return ".arrowStepOut24Filled"
     case .arrowStepOut24Regular: return ".arrowStepOut24Regular"
+    default: break }
+    switch self {
     case .arrowStepOut28Filled: return ".arrowStepOut28Filled"
     case .arrowStepOut28Regular: return ".arrowStepOut28Regular"
     case .arrowStepOver16Filled: return ".arrowStepOver16Filled"
@@ -42998,8 +43851,6 @@ import Foundation
     case .arrowSync16Regular: return ".arrowSync16Regular"
     case .arrowSync20Color: return ".arrowSync20Color"
     case .arrowSync20Filled: return ".arrowSync20Filled"
-    default: break }
-    switch self {
     case .arrowSync20Regular: return ".arrowSync20Regular"
     case .arrowSync24Color: return ".arrowSync24Color"
     case .arrowSync24Filled: return ".arrowSync24Filled"
@@ -43026,6 +43877,13 @@ import Foundation
     case .arrowSyncDismiss20Regular: return ".arrowSyncDismiss20Regular"
     case .arrowSyncDismiss24Filled: return ".arrowSyncDismiss24Filled"
     case .arrowSyncDismiss24Regular: return ".arrowSyncDismiss24Regular"
+    case .arrowSyncHorizontalDismiss16Filled: return ".arrowSyncHorizontalDismiss16Filled"
+    case .arrowSyncHorizontalDismiss16Regular: return ".arrowSyncHorizontalDismiss16Regular"
+    case .arrowSyncHorizontalDismiss20Filled: return ".arrowSyncHorizontalDismiss20Filled"
+    case .arrowSyncHorizontalDismiss20Regular: return ".arrowSyncHorizontalDismiss20Regular"
+    case .arrowSyncHorizontalDismiss24Filled: return ".arrowSyncHorizontalDismiss24Filled"
+    case .arrowSyncHorizontalDismiss24Light: return ".arrowSyncHorizontalDismiss24Light"
+    case .arrowSyncHorizontalDismiss24Regular: return ".arrowSyncHorizontalDismiss24Regular"
     case .arrowSyncOff12Filled: return ".arrowSyncOff12Filled"
     case .arrowSyncOff12Regular: return ".arrowSyncOff12Regular"
     case .arrowSyncOff16Filled: return ".arrowSyncOff16Filled"
@@ -43050,6 +43908,10 @@ import Foundation
     case .arrowTrendingDown20Regular: return ".arrowTrendingDown20Regular"
     case .arrowTrendingDown24Filled: return ".arrowTrendingDown24Filled"
     case .arrowTrendingDown24Regular: return ".arrowTrendingDown24Regular"
+    case .arrowTrendingLines12Filled: return ".arrowTrendingLines12Filled"
+    case .arrowTrendingLines12Regular: return ".arrowTrendingLines12Regular"
+    case .arrowTrendingLines16Filled: return ".arrowTrendingLines16Filled"
+    case .arrowTrendingLines16Regular: return ".arrowTrendingLines16Regular"
     case .arrowTrendingLines20Color: return ".arrowTrendingLines20Color"
     case .arrowTrendingLines20Filled: return ".arrowTrendingLines20Filled"
     case .arrowTrendingLines20Regular: return ".arrowTrendingLines20Regular"
@@ -43068,6 +43930,8 @@ import Foundation
     case .arrowTrendingSettings24Regular: return ".arrowTrendingSettings24Regular"
     case .arrowTrendingSparkle20Filled: return ".arrowTrendingSparkle20Filled"
     case .arrowTrendingSparkle20Regular: return ".arrowTrendingSparkle20Regular"
+    default: break }
+    switch self {
     case .arrowTrendingSparkle24Filled: return ".arrowTrendingSparkle24Filled"
     case .arrowTrendingSparkle24Regular: return ".arrowTrendingSparkle24Regular"
     case .arrowTrendingText20Filled: return ".arrowTrendingText20Filled"
@@ -43100,8 +43964,6 @@ import Foundation
     case .arrowTurnLeftDown48Regular: return ".arrowTurnLeftDown48Regular"
     case .arrowTurnLeftRight20Filled: return ".arrowTurnLeftRight20Filled"
     case .arrowTurnLeftRight20Regular: return ".arrowTurnLeftRight20Regular"
-    default: break }
-    switch self {
     case .arrowTurnLeftRight48Filled: return ".arrowTurnLeftRight48Filled"
     case .arrowTurnLeftRight48Regular: return ".arrowTurnLeftRight48Regular"
     case .arrowTurnLeftUp20Filled: return ".arrowTurnLeftUp20Filled"
@@ -43170,6 +44032,8 @@ import Foundation
     case .arrowUpExclamation24Filled: return ".arrowUpExclamation24Filled"
     case .arrowUpExclamation24Regular: return ".arrowUpExclamation24Regular"
     case .arrowUpLeft16Filled: return ".arrowUpLeft16Filled"
+    default: break }
+    switch self {
     case .arrowUpLeft16Regular: return ".arrowUpLeft16Regular"
     case .arrowUpLeft20Filled: return ".arrowUpLeft20Filled"
     case .arrowUpLeft20Regular: return ".arrowUpLeft20Regular"
@@ -43202,8 +44066,6 @@ import Foundation
     case .arrowUpRightDashes28Filled: return ".arrowUpRightDashes28Filled"
     case .arrowUpRightDashes28Regular: return ".arrowUpRightDashes28Regular"
     case .arrowUpRightDashes32Filled: return ".arrowUpRightDashes32Filled"
-    default: break }
-    switch self {
     case .arrowUpRightDashes32Regular: return ".arrowUpRightDashes32Regular"
     case .arrowUpRightDashes48Filled: return ".arrowUpRightDashes48Filled"
     case .arrowUpRightDashes48Regular: return ".arrowUpRightDashes48Regular"
@@ -43272,6 +44134,8 @@ import Foundation
     case .autoFitWidth32Filled: return ".autoFitWidth32Filled"
     case .autoFitWidth32Light: return ".autoFitWidth32Light"
     case .autoFitWidth32Regular: return ".autoFitWidth32Regular"
+    default: break }
+    switch self {
     case .autocorrect20Filled: return ".autocorrect20Filled"
     case .autocorrect20Regular: return ".autocorrect20Regular"
     case .autocorrect24Filled: return ".autocorrect24Filled"
@@ -43289,6 +44153,18 @@ import Foundation
     case .autopilot28Regular: return ".autopilot28Regular"
     case .autopilot32Filled: return ".autopilot32Filled"
     case .autopilot32Regular: return ".autopilot32Regular"
+    case .autopilotFace16Filled: return ".autopilotFace16Filled"
+    case .autopilotFace16Regular: return ".autopilotFace16Regular"
+    case .autopilotFace20Filled: return ".autopilotFace20Filled"
+    case .autopilotFace20Regular: return ".autopilotFace20Regular"
+    case .autopilotFace24Filled: return ".autopilotFace24Filled"
+    case .autopilotFace24Regular: return ".autopilotFace24Regular"
+    case .autopilotFace28Filled: return ".autopilotFace28Filled"
+    case .autopilotFace28Regular: return ".autopilotFace28Regular"
+    case .autopilotFace32Filled: return ".autopilotFace32Filled"
+    case .autopilotFace32Regular: return ".autopilotFace32Regular"
+    case .autopilotFace48Filled: return ".autopilotFace48Filled"
+    case .autopilotFace48Regular: return ".autopilotFace48Regular"
     case .autosum16Filled: return ".autosum16Filled"
     case .autosum16Regular: return ".autosum16Regular"
     case .autosum20Filled: return ".autosum20Filled"
@@ -43304,8 +44180,6 @@ import Foundation
     case .backpack24Filled: return ".backpack24Filled"
     case .backpack24Regular: return ".backpack24Regular"
     case .backpack28Filled: return ".backpack28Filled"
-    default: break }
-    switch self {
     case .backpack28Regular: return ".backpack28Regular"
     case .backpack32Filled: return ".backpack32Filled"
     case .backpack32Regular: return ".backpack32Regular"
@@ -43362,6 +44236,8 @@ import Foundation
     case .barcodeScannerAdd28Filled: return ".barcodeScannerAdd28Filled"
     case .barcodeScannerAdd28Regular: return ".barcodeScannerAdd28Regular"
     case .barcodeScannerAdd32Filled: return ".barcodeScannerAdd32Filled"
+    default: break }
+    switch self {
     case .barcodeScannerAdd32Regular: return ".barcodeScannerAdd32Regular"
     case .barcodeScannerAdd48Filled: return ".barcodeScannerAdd48Filled"
     case .barcodeScannerAdd48Regular: return ".barcodeScannerAdd48Regular"
@@ -43406,8 +44282,6 @@ import Foundation
     case .battery220Filled: return ".battery220Filled"
     case .battery220Regular: return ".battery220Regular"
     case .battery224Filled: return ".battery224Filled"
-    default: break }
-    switch self {
     case .battery224Regular: return ".battery224Regular"
     case .battery228Filled: return ".battery228Filled"
     case .battery228Regular: return ".battery228Regular"
@@ -43464,6 +44338,8 @@ import Foundation
     case .battery920Filled: return ".battery920Filled"
     case .battery920Regular: return ".battery920Regular"
     case .battery924Filled: return ".battery924Filled"
+    default: break }
+    switch self {
     case .battery924Regular: return ".battery924Regular"
     case .battery928Filled: return ".battery928Filled"
     case .battery928Regular: return ".battery928Regular"
@@ -43508,8 +44384,6 @@ import Foundation
     case .batterySaver24Filled: return ".batterySaver24Filled"
     case .batterySaver24Regular: return ".batterySaver24Regular"
     case .batteryWarning20Filled: return ".batteryWarning20Filled"
-    default: break }
-    switch self {
     case .batteryWarning20Regular: return ".batteryWarning20Regular"
     case .batteryWarning24Filled: return ".batteryWarning24Filled"
     case .batteryWarning24Regular: return ".batteryWarning24Regular"
@@ -43566,6 +44440,8 @@ import Foundation
     case .bed20Filled: return ".bed20Filled"
     case .bed20Regular: return ".bed20Regular"
     case .bed24Filled: return ".bed24Filled"
+    default: break }
+    switch self {
     case .bed24Regular: return ".bed24Regular"
     case .bench20Filled: return ".bench20Filled"
     case .bench20Regular: return ".bench20Regular"
@@ -43610,8 +44486,6 @@ import Foundation
     case .bluetooth48Filled: return ".bluetooth48Filled"
     case .bluetooth48Regular: return ".bluetooth48Regular"
     case .bluetoothConnected20Filled: return ".bluetoothConnected20Filled"
-    default: break }
-    switch self {
     case .bluetoothConnected20Regular: return ".bluetoothConnected20Regular"
     case .bluetoothConnected24Filled: return ".bluetoothConnected24Filled"
     case .bluetoothConnected24Regular: return ".bluetoothConnected24Regular"
@@ -43668,6 +44542,8 @@ import Foundation
     case .book16Color: return ".book16Color"
     case .book16Filled: return ".book16Filled"
     case .book16Regular: return ".book16Regular"
+    default: break }
+    switch self {
     case .book20Color: return ".book20Color"
     case .book20Filled: return ".book20Filled"
     case .book20Regular: return ".book20Regular"
@@ -43712,8 +44588,6 @@ import Foundation
     case .bookContacts20Filled: return ".bookContacts20Filled"
     case .bookContacts20Regular: return ".bookContacts20Regular"
     case .bookContacts24Color: return ".bookContacts24Color"
-    default: break }
-    switch self {
     case .bookContacts24Filled: return ".bookContacts24Filled"
     case .bookContacts24Regular: return ".bookContacts24Regular"
     case .bookContacts28Color: return ".bookContacts28Color"
@@ -43726,6 +44600,17 @@ import Foundation
     case .bookContacts48Color: return ".bookContacts48Color"
     case .bookContacts48Filled: return ".bookContacts48Filled"
     case .bookContacts48Regular: return ".bookContacts48Regular"
+    case .bookContactsArrowDown16Filled: return ".bookContactsArrowDown16Filled"
+    case .bookContactsArrowDown16Regular: return ".bookContactsArrowDown16Regular"
+    case .bookContactsArrowDown20Filled: return ".bookContactsArrowDown20Filled"
+    case .bookContactsArrowDown20Regular: return ".bookContactsArrowDown20Regular"
+    case .bookContactsArrowDown24Filled: return ".bookContactsArrowDown24Filled"
+    case .bookContactsArrowDown24Light: return ".bookContactsArrowDown24Light"
+    case .bookContactsArrowDown24Regular: return ".bookContactsArrowDown24Regular"
+    case .bookContactsPeople16Filled: return ".bookContactsPeople16Filled"
+    case .bookContactsPeople16Regular: return ".bookContactsPeople16Regular"
+    case .bookContactsPeople20Filled: return ".bookContactsPeople20Filled"
+    case .bookContactsPeople20Regular: return ".bookContactsPeople20Regular"
     case .bookDatabase16Color: return ".bookDatabase16Color"
     case .bookDatabase16Filled: return ".bookDatabase16Filled"
     case .bookDatabase16Regular: return ".bookDatabase16Regular"
@@ -43759,6 +44644,8 @@ import Foundation
     case .bookInformation24Regular: return ".bookInformation24Regular"
     case .bookLetter20Filled: return ".bookLetter20Filled"
     case .bookLetter20Regular: return ".bookLetter20Regular"
+    default: break }
+    switch self {
     case .bookLetter24Filled: return ".bookLetter24Filled"
     case .bookLetter24Regular: return ".bookLetter24Regular"
     case .bookNumber16Filled: return ".bookNumber16Filled"
@@ -43814,8 +44701,13 @@ import Foundation
     case .bookOpenMicrophone32Regular: return ".bookOpenMicrophone32Regular"
     case .bookOpenMicrophone48Filled: return ".bookOpenMicrophone48Filled"
     case .bookOpenMicrophone48Regular: return ".bookOpenMicrophone48Regular"
-    default: break }
-    switch self {
+    case .bookOpenText16Filled: return ".bookOpenText16Filled"
+    case .bookOpenText16Regular: return ".bookOpenText16Regular"
+    case .bookOpenText20Filled: return ".bookOpenText20Filled"
+    case .bookOpenText20Regular: return ".bookOpenText20Regular"
+    case .bookOpenText24Filled: return ".bookOpenText24Filled"
+    case .bookOpenText24Light: return ".bookOpenText24Light"
+    case .bookOpenText24Regular: return ".bookOpenText24Regular"
     case .bookPulse20Filled: return ".bookPulse20Filled"
     case .bookPulse20Regular: return ".bookPulse20Regular"
     case .bookPulse24Filled: return ".bookPulse24Filled"
@@ -43854,6 +44746,8 @@ import Foundation
     case .bookmark20Color: return ".bookmark20Color"
     case .bookmark20Filled: return ".bookmark20Filled"
     case .bookmark20Regular: return ".bookmark20Regular"
+    default: break }
+    switch self {
     case .bookmark24Color: return ".bookmark24Color"
     case .bookmark24Filled: return ".bookmark24Filled"
     case .bookmark24Regular: return ".bookmark24Regular"
@@ -43916,8 +44810,6 @@ import Foundation
     case .borderLeft24Filled: return ".borderLeft24Filled"
     case .borderLeft24Regular: return ".borderLeft24Regular"
     case .borderLeftRight20Filled: return ".borderLeftRight20Filled"
-    default: break }
-    switch self {
     case .borderLeftRight20Regular: return ".borderLeftRight20Regular"
     case .borderLeftRight24Filled: return ".borderLeftRight24Filled"
     case .borderLeftRight24Regular: return ".borderLeftRight24Regular"
@@ -43956,6 +44848,8 @@ import Foundation
     case .borderTopBottomThick24Filled: return ".borderTopBottomThick24Filled"
     case .borderTopBottomThick24Regular: return ".borderTopBottomThick24Regular"
     case .bot12Filled: return ".bot12Filled"
+    default: break }
+    switch self {
     case .bot12Regular: return ".bot12Regular"
     case .bot16Color: return ".bot16Color"
     case .bot16Filled: return ".bot16Filled"
@@ -44018,8 +44912,6 @@ import Foundation
     case .box16Filled: return ".box16Filled"
     case .box16Regular: return ".box16Regular"
     case .box20Filled: return ".box20Filled"
-    default: break }
-    switch self {
     case .box20Regular: return ".box20Regular"
     case .box24Filled: return ".box24Filled"
     case .box24Regular: return ".box24Regular"
@@ -44058,6 +44950,8 @@ import Foundation
     case .boxEdit24Filled: return ".boxEdit24Filled"
     case .boxEdit24Regular: return ".boxEdit24Regular"
     case .boxMultiple20Filled: return ".boxMultiple20Filled"
+    default: break }
+    switch self {
     case .boxMultiple20Regular: return ".boxMultiple20Regular"
     case .boxMultiple24Filled: return ".boxMultiple24Filled"
     case .boxMultiple24Regular: return ".boxMultiple24Regular"
@@ -44077,6 +44971,8 @@ import Foundation
     case .boxMultipleSearch20Regular: return ".boxMultipleSearch20Regular"
     case .boxMultipleSearch24Filled: return ".boxMultipleSearch24Filled"
     case .boxMultipleSearch24Regular: return ".boxMultipleSearch24Regular"
+    case .boxQuestionMark20Filled: return ".boxQuestionMark20Filled"
+    case .boxQuestionMark20Regular: return ".boxQuestionMark20Regular"
     case .boxSearch16Filled: return ".boxSearch16Filled"
     case .boxSearch16Regular: return ".boxSearch16Regular"
     case .boxSearch20Filled: return ".boxSearch20Filled"
@@ -44120,8 +45016,6 @@ import Foundation
     case .brain32Filled: return ".brain32Filled"
     case .brain32Regular: return ".brain32Regular"
     case .brain48Filled: return ".brain48Filled"
-    default: break }
-    switch self {
     case .brain48Regular: return ".brain48Regular"
     case .brainCircuit20Filled: return ".brainCircuit20Filled"
     case .brainCircuit20Regular: return ".brainCircuit20Regular"
@@ -44158,6 +45052,8 @@ import Foundation
     case .branchCompare24Filled: return ".branchCompare24Filled"
     case .branchCompare24Regular: return ".branchCompare24Regular"
     case .branchFork16Filled: return ".branchFork16Filled"
+    default: break }
+    switch self {
     case .branchFork16Regular: return ".branchFork16Regular"
     case .branchFork20Filled: return ".branchFork20Filled"
     case .branchFork20Regular: return ".branchFork20Regular"
@@ -44222,8 +45118,6 @@ import Foundation
     case .briefcaseMedical20Regular: return ".briefcaseMedical20Regular"
     case .briefcaseMedical24Filled: return ".briefcaseMedical24Filled"
     case .briefcaseMedical24Regular: return ".briefcaseMedical24Regular"
-    default: break }
-    switch self {
     case .briefcaseMedical32Filled: return ".briefcaseMedical32Filled"
     case .briefcaseMedical32Regular: return ".briefcaseMedical32Regular"
     case .briefcaseOff16Filled: return ".briefcaseOff16Filled"
@@ -44260,6 +45154,8 @@ import Foundation
     case .brightnessLow16Regular: return ".brightnessLow16Regular"
     case .brightnessLow20Filled: return ".brightnessLow20Filled"
     case .brightnessLow20Regular: return ".brightnessLow20Regular"
+    default: break }
+    switch self {
     case .brightnessLow24Filled: return ".brightnessLow24Filled"
     case .brightnessLow24Regular: return ".brightnessLow24Regular"
     case .brightnessLow28Filled: return ".brightnessLow28Filled"
@@ -44324,8 +45220,6 @@ import Foundation
     case .buildingBank24Regular: return ".buildingBank24Regular"
     case .buildingBank28Filled: return ".buildingBank28Filled"
     case .buildingBank28Regular: return ".buildingBank28Regular"
-    default: break }
-    switch self {
     case .buildingBank48Filled: return ".buildingBank48Filled"
     case .buildingBank48Regular: return ".buildingBank48Regular"
     case .buildingBankLink16Filled: return ".buildingBankLink16Filled"
@@ -44362,6 +45256,8 @@ import Foundation
     case .buildingFactory20Regular: return ".buildingFactory20Regular"
     case .buildingFactory24Filled: return ".buildingFactory24Filled"
     case .buildingFactory24Regular: return ".buildingFactory24Regular"
+    default: break }
+    switch self {
     case .buildingFactory28Filled: return ".buildingFactory28Filled"
     case .buildingFactory28Regular: return ".buildingFactory28Regular"
     case .buildingFactory32Filled: return ".buildingFactory32Filled"
@@ -44426,8 +45322,6 @@ import Foundation
     case .buildingMosque24Regular: return ".buildingMosque24Regular"
     case .buildingMosque28Filled: return ".buildingMosque28Filled"
     case .buildingMosque28Regular: return ".buildingMosque28Regular"
-    default: break }
-    switch self {
     case .buildingMosque32Filled: return ".buildingMosque32Filled"
     case .buildingMosque32Regular: return ".buildingMosque32Regular"
     case .buildingMosque48Filled: return ".buildingMosque48Filled"
@@ -44464,6 +45358,8 @@ import Foundation
     case .buildingRetailMore32Filled: return ".buildingRetailMore32Filled"
     case .buildingRetailMore32Regular: return ".buildingRetailMore32Regular"
     case .buildingRetailShield20Filled: return ".buildingRetailShield20Filled"
+    default: break }
+    switch self {
     case .buildingRetailShield20Regular: return ".buildingRetailShield20Regular"
     case .buildingRetailShield24Filled: return ".buildingRetailShield24Filled"
     case .buildingRetailShield24Regular: return ".buildingRetailShield24Regular"
@@ -44528,8 +45424,6 @@ import Foundation
     case .calculatorMultiple24Regular: return ".calculatorMultiple24Regular"
     case .calendar12Filled: return ".calendar12Filled"
     case .calendar12Regular: return ".calendar12Regular"
-    default: break }
-    switch self {
     case .calendar16Color: return ".calendar16Color"
     case .calendar16Filled: return ".calendar16Filled"
     case .calendar16Regular: return ".calendar16Regular"
@@ -44566,6 +45460,8 @@ import Foundation
     case .calendarAdd24Filled: return ".calendarAdd24Filled"
     case .calendarAdd24Regular: return ".calendarAdd24Regular"
     case .calendarAdd28Filled: return ".calendarAdd28Filled"
+    default: break }
+    switch self {
     case .calendarAdd28Regular: return ".calendarAdd28Regular"
     case .calendarAgenda16Filled: return ".calendarAgenda16Filled"
     case .calendarAgenda16Regular: return ".calendarAgenda16Regular"
@@ -44630,10 +45526,11 @@ import Foundation
     case .calendarCancel20Filled: return ".calendarCancel20Filled"
     case .calendarCancel20Regular: return ".calendarCancel20Regular"
     case .calendarCancel24Color: return ".calendarCancel24Color"
-    default: break }
-    switch self {
     case .calendarCancel24Filled: return ".calendarCancel24Filled"
     case .calendarCancel24Regular: return ".calendarCancel24Regular"
+    case .calendarCancel32Filled: return ".calendarCancel32Filled"
+    case .calendarCancel32Light: return ".calendarCancel32Light"
+    case .calendarCancel32Regular: return ".calendarCancel32Regular"
     case .calendarChat16Filled: return ".calendarChat16Filled"
     case .calendarChat16Regular: return ".calendarChat16Regular"
     case .calendarChat20Filled: return ".calendarChat20Filled"
@@ -44665,6 +45562,8 @@ import Foundation
     case .calendarCheckmarkCenter20Filled: return ".calendarCheckmarkCenter20Filled"
     case .calendarCheckmarkCenter20Regular: return ".calendarCheckmarkCenter20Regular"
     case .calendarCheckmarkCenter24Filled: return ".calendarCheckmarkCenter24Filled"
+    default: break }
+    switch self {
     case .calendarCheckmarkCenter24Regular: return ".calendarCheckmarkCenter24Regular"
     case .calendarCheckmarkCenter28Filled: return ".calendarCheckmarkCenter28Filled"
     case .calendarCheckmarkCenter28Regular: return ".calendarCheckmarkCenter28Regular"
@@ -44717,6 +45616,9 @@ import Foundation
     case .calendarDate24Regular: return ".calendarDate24Regular"
     case .calendarDate28Filled: return ".calendarDate28Filled"
     case .calendarDate28Regular: return ".calendarDate28Regular"
+    case .calendarDate32Filled: return ".calendarDate32Filled"
+    case .calendarDate32Light: return ".calendarDate32Light"
+    case .calendarDate32Regular: return ".calendarDate32Regular"
     case .calendarDay16Filled: return ".calendarDay16Filled"
     case .calendarDay16Regular: return ".calendarDay16Regular"
     case .calendarDay20Filled: return ".calendarDay20Filled"
@@ -44732,8 +45634,6 @@ import Foundation
     case .calendarEdit16Filled: return ".calendarEdit16Filled"
     case .calendarEdit16Regular: return ".calendarEdit16Regular"
     case .calendarEdit20Color: return ".calendarEdit20Color"
-    default: break }
-    switch self {
     case .calendarEdit20Filled: return ".calendarEdit20Filled"
     case .calendarEdit20Regular: return ".calendarEdit20Regular"
     case .calendarEdit24Color: return ".calendarEdit24Color"
@@ -44764,6 +45664,8 @@ import Foundation
     case .calendarError24Regular: return ".calendarError24Regular"
     case .calendarEye16Filled: return ".calendarEye16Filled"
     case .calendarEye16Regular: return ".calendarEye16Regular"
+    default: break }
+    switch self {
     case .calendarEye20Filled: return ".calendarEye20Filled"
     case .calendarEye20Regular: return ".calendarEye20Regular"
     case .calendarEye24Filled: return ".calendarEye24Filled"
@@ -44834,10 +45736,17 @@ import Foundation
     case .calendarPattern16Regular: return ".calendarPattern16Regular"
     case .calendarPattern20Filled: return ".calendarPattern20Filled"
     case .calendarPattern20Regular: return ".calendarPattern20Regular"
-    default: break }
-    switch self {
+    case .calendarPattern24Filled: return ".calendarPattern24Filled"
+    case .calendarPattern24Light: return ".calendarPattern24Light"
+    case .calendarPattern24Regular: return ".calendarPattern24Regular"
     case .calendarPattern32Light: return ".calendarPattern32Light"
+    case .calendarPeople16Filled: return ".calendarPeople16Filled"
+    case .calendarPeople16Regular: return ".calendarPeople16Regular"
     case .calendarPeople20Color: return ".calendarPeople20Color"
+    case .calendarPeople20Filled: return ".calendarPeople20Filled"
+    case .calendarPeople20Regular: return ".calendarPeople20Regular"
+    case .calendarPeople24Filled: return ".calendarPeople24Filled"
+    case .calendarPeople24Regular: return ".calendarPeople24Regular"
     case .calendarPerson16Filled: return ".calendarPerson16Filled"
     case .calendarPerson16Regular: return ".calendarPerson16Regular"
     case .calendarPerson20Filled: return ".calendarPerson20Filled"
@@ -44857,6 +45766,8 @@ import Foundation
     case .calendarPlay24Filled: return ".calendarPlay24Filled"
     case .calendarPlay24Regular: return ".calendarPlay24Regular"
     case .calendarPlay28Filled: return ".calendarPlay28Filled"
+    default: break }
+    switch self {
     case .calendarPlay28Regular: return ".calendarPlay28Regular"
     case .calendarQuestionMark16Filled: return ".calendarQuestionMark16Filled"
     case .calendarQuestionMark16Regular: return ".calendarQuestionMark16Regular"
@@ -44885,10 +45796,19 @@ import Foundation
     case .calendarReply28Filled: return ".calendarReply28Filled"
     case .calendarReply28Regular: return ".calendarReply28Regular"
     case .calendarReply32Light: return ".calendarReply32Light"
+    case .calendarSchedule16Filled: return ".calendarSchedule16Filled"
+    case .calendarSchedule16Regular: return ".calendarSchedule16Regular"
+    case .calendarSchedule20Filled: return ".calendarSchedule20Filled"
+    case .calendarSchedule20Regular: return ".calendarSchedule20Regular"
+    case .calendarSchedule24Filled: return ".calendarSchedule24Filled"
+    case .calendarSchedule24Regular: return ".calendarSchedule24Regular"
     case .calendarSearch16Filled: return ".calendarSearch16Filled"
     case .calendarSearch16Regular: return ".calendarSearch16Regular"
     case .calendarSearch20Filled: return ".calendarSearch20Filled"
     case .calendarSearch20Regular: return ".calendarSearch20Regular"
+    case .calendarSearch24Filled: return ".calendarSearch24Filled"
+    case .calendarSearch24Light: return ".calendarSearch24Light"
+    case .calendarSearch24Regular: return ".calendarSearch24Regular"
     case .calendarSettings16Filled: return ".calendarSettings16Filled"
     case .calendarSettings16Regular: return ".calendarSettings16Regular"
     case .calendarSettings20Filled: return ".calendarSettings20Filled"
@@ -44936,8 +45856,6 @@ import Foundation
     case .calendarSync16Filled: return ".calendarSync16Filled"
     case .calendarSync16Regular: return ".calendarSync16Regular"
     case .calendarSync20Color: return ".calendarSync20Color"
-    default: break }
-    switch self {
     case .calendarSync20Filled: return ".calendarSync20Filled"
     case .calendarSync20Regular: return ".calendarSync20Regular"
     case .calendarSync24Color: return ".calendarSync24Color"
@@ -44950,6 +45868,8 @@ import Foundation
     case .calendarTemplate32Filled: return ".calendarTemplate32Filled"
     case .calendarTemplate32Regular: return ".calendarTemplate32Regular"
     case .calendarToday16Filled: return ".calendarToday16Filled"
+    default: break }
+    switch self {
     case .calendarToday16Regular: return ".calendarToday16Regular"
     case .calendarToday20Filled: return ".calendarToday20Filled"
     case .calendarToday20Regular: return ".calendarToday20Regular"
@@ -44962,12 +45882,25 @@ import Foundation
     case .calendarToolbox20Regular: return ".calendarToolbox20Regular"
     case .calendarToolbox24Filled: return ".calendarToolbox24Filled"
     case .calendarToolbox24Regular: return ".calendarToolbox24Regular"
+    case .calendarTwoDots16Filled: return ".calendarTwoDots16Filled"
+    case .calendarTwoDots16Regular: return ".calendarTwoDots16Regular"
+    case .calendarTwoDots20Filled: return ".calendarTwoDots20Filled"
+    case .calendarTwoDots20Regular: return ".calendarTwoDots20Regular"
+    case .calendarTwoDots24Filled: return ".calendarTwoDots24Filled"
+    case .calendarTwoDots24Light: return ".calendarTwoDots24Light"
+    case .calendarTwoDots24Regular: return ".calendarTwoDots24Regular"
     case .calendarVideo20Filled: return ".calendarVideo20Filled"
     case .calendarVideo20Regular: return ".calendarVideo20Regular"
     case .calendarVideo24Filled: return ".calendarVideo24Filled"
     case .calendarVideo24Regular: return ".calendarVideo24Regular"
     case .calendarVideo28Filled: return ".calendarVideo28Filled"
     case .calendarVideo28Regular: return ".calendarVideo28Regular"
+    case .calendarWeek16Filled: return ".calendarWeek16Filled"
+    case .calendarWeek16Regular: return ".calendarWeek16Regular"
+    case .calendarWeek20Filled: return ".calendarWeek20Filled"
+    case .calendarWeek20Regular: return ".calendarWeek20Regular"
+    case .calendarWeek24Filled: return ".calendarWeek24Filled"
+    case .calendarWeek24Regular: return ".calendarWeek24Regular"
     case .calendarWeekNumbers20Filled: return ".calendarWeekNumbers20Filled"
     case .calendarWeekNumbers20Regular: return ".calendarWeekNumbers20Regular"
     case .calendarWeekNumbers24Filled: return ".calendarWeekNumbers24Filled"
@@ -45025,6 +45958,10 @@ import Foundation
     case .callChevronDown32Regular: return ".callChevronDown32Regular"
     case .callChevronDown48Filled: return ".callChevronDown48Filled"
     case .callChevronDown48Regular: return ".callChevronDown48Regular"
+    case .callChevronDownCircle20Filled: return ".callChevronDownCircle20Filled"
+    case .callChevronDownCircle20Regular: return ".callChevronDownCircle20Regular"
+    case .callChevronDownCircle24Filled: return ".callChevronDownCircle24Filled"
+    case .callChevronDownCircle24Regular: return ".callChevronDownCircle24Regular"
     case .callConnecting20Filled: return ".callConnecting20Filled"
     case .callConnecting20Regular: return ".callConnecting20Regular"
     case .callDismiss16Filled: return ".callDismiss16Filled"
@@ -45033,13 +45970,13 @@ import Foundation
     case .callDismiss20Regular: return ".callDismiss20Regular"
     case .callDismiss24Filled: return ".callDismiss24Filled"
     case .callDismiss24Regular: return ".callDismiss24Regular"
+    default: break }
+    switch self {
     case .callEnd12Filled: return ".callEnd12Filled"
     case .callEnd12Regular: return ".callEnd12Regular"
     case .callEnd16Filled: return ".callEnd16Filled"
     case .callEnd16Regular: return ".callEnd16Regular"
     case .callEnd20Filled: return ".callEnd20Filled"
-    default: break }
-    switch self {
     case .callEnd20Regular: return ".callEnd20Regular"
     case .callEnd24Filled: return ".callEnd24Filled"
     case .callEnd24Regular: return ".callEnd24Regular"
@@ -45135,13 +46072,13 @@ import Foundation
     case .callSquare20Regular: return ".callSquare20Regular"
     case .callSquare24Filled: return ".callSquare24Filled"
     case .callSquare24Regular: return ".callSquare24Regular"
+    default: break }
+    switch self {
     case .callSquare28Filled: return ".callSquare28Filled"
     case .callSquare28Regular: return ".callSquare28Regular"
     case .callTransfer16Filled: return ".callTransfer16Filled"
     case .callTransfer16Regular: return ".callTransfer16Regular"
     case .callTransfer20Filled: return ".callTransfer20Filled"
-    default: break }
-    switch self {
     case .callTransfer20Regular: return ".callTransfer20Regular"
     case .callTransfer24Filled: return ".callTransfer24Filled"
     case .callTransfer24Regular: return ".callTransfer24Regular"
@@ -45216,6 +46153,8 @@ import Foundation
     case .cameraSwitch20Regular: return ".cameraSwitch20Regular"
     case .cameraSwitch24Filled: return ".cameraSwitch24Filled"
     case .cameraSwitch24Regular: return ".cameraSwitch24Regular"
+    case .cardUi16Filled: return ".cardUi16Filled"
+    case .cardUi16Regular: return ".cardUi16Regular"
     case .cardUi20Filled: return ".cardUi20Filled"
     case .cardUi20Regular: return ".cardUi20Regular"
     case .cardUi24Filled: return ".cardUi24Filled"
@@ -45232,6 +46171,12 @@ import Foundation
     case .cardUiPortraitFlip20Regular: return ".cardUiPortraitFlip20Regular"
     case .cardUiPortraitFlip24Filled: return ".cardUiPortraitFlip24Filled"
     case .cardUiPortraitFlip24Regular: return ".cardUiPortraitFlip24Regular"
+    case .cardUiSparkle16Filled: return ".cardUiSparkle16Filled"
+    case .cardUiSparkle16Regular: return ".cardUiSparkle16Regular"
+    case .cardUiSparkle20Filled: return ".cardUiSparkle20Filled"
+    default: break }
+    switch self {
+    case .cardUiSparkle20Regular: return ".cardUiSparkle20Regular"
     case .caretDown12Filled: return ".caretDown12Filled"
     case .caretDown12Regular: return ".caretDown12Regular"
     case .caretDown16Filled: return ".caretDown16Filled"
@@ -45242,8 +46187,6 @@ import Foundation
     case .caretDown24Regular: return ".caretDown24Regular"
     case .caretDownRight12Filled: return ".caretDownRight12Filled"
     case .caretDownRight12Regular: return ".caretDownRight12Regular"
-    default: break }
-    switch self {
     case .caretDownRight16Filled: return ".caretDownRight16Filled"
     case .caretDownRight16Regular: return ".caretDownRight16Regular"
     case .caretDownRight20Filled: return ".caretDownRight20Filled"
@@ -45333,6 +46276,8 @@ import Foundation
     case .cellularData524Filled: return ".cellularData524Filled"
     case .cellularData524Regular: return ".cellularData524Regular"
     case .cellularOff20Filled: return ".cellularOff20Filled"
+    default: break }
+    switch self {
     case .cellularOff20Regular: return ".cellularOff20Regular"
     case .cellularOff24Filled: return ".cellularOff24Filled"
     case .cellularOff24Regular: return ".cellularOff24Regular"
@@ -45344,8 +46289,6 @@ import Foundation
     case .centerHorizontal20Regular: return ".centerHorizontal20Regular"
     case .centerHorizontal24Filled: return ".centerHorizontal24Filled"
     case .centerHorizontal24Regular: return ".centerHorizontal24Regular"
-    default: break }
-    switch self {
     case .centerVertical20Filled: return ".centerVertical20Filled"
     case .centerVertical20Regular: return ".centerVertical20Regular"
     case .centerVertical24Filled: return ".centerVertical24Filled"
@@ -45435,6 +46378,8 @@ import Foundation
     case .channelShare24Filled: return ".channelShare24Filled"
     case .channelShare24Regular: return ".channelShare24Regular"
     case .channelShare28Filled: return ".channelShare28Filled"
+    default: break }
+    switch self {
     case .channelShare28Regular: return ".channelShare28Regular"
     case .channelShare48Filled: return ".channelShare48Filled"
     case .channelShare48Regular: return ".channelShare48Regular"
@@ -45446,8 +46391,6 @@ import Foundation
     case .channelSubtract24Regular: return ".channelSubtract24Regular"
     case .channelSubtract28Filled: return ".channelSubtract28Filled"
     case .channelSubtract28Regular: return ".channelSubtract28Regular"
-    default: break }
-    switch self {
     case .channelSubtract48Filled: return ".channelSubtract48Filled"
     case .channelSubtract48Regular: return ".channelSubtract48Regular"
     case .chartMultiple16Color: return ".chartMultiple16Color"
@@ -45537,6 +46480,8 @@ import Foundation
     case .chatBubblesQuestion20Color: return ".chatBubblesQuestion20Color"
     case .chatBubblesQuestion20Filled: return ".chatBubblesQuestion20Filled"
     case .chatBubblesQuestion20Regular: return ".chatBubblesQuestion20Regular"
+    default: break }
+    switch self {
     case .chatBubblesQuestion24Color: return ".chatBubblesQuestion24Color"
     case .chatBubblesQuestion24Filled: return ".chatBubblesQuestion24Filled"
     case .chatBubblesQuestion24Regular: return ".chatBubblesQuestion24Regular"
@@ -45548,8 +46493,6 @@ import Foundation
     case .chatCheckmark12Regular: return ".chatCheckmark12Regular"
     case .chatCheckmark16Filled: return ".chatCheckmark16Filled"
     case .chatCheckmark16Regular: return ".chatCheckmark16Regular"
-    default: break }
-    switch self {
     case .chatCheckmark20Filled: return ".chatCheckmark20Filled"
     case .chatCheckmark20Regular: return ".chatCheckmark20Regular"
     case .chatCheckmark24Filled: return ".chatCheckmark24Filled"
@@ -45639,6 +46582,8 @@ import Foundation
     case .chatMultipleCheckmark20Filled: return ".chatMultipleCheckmark20Filled"
     case .chatMultipleCheckmark20Regular: return ".chatMultipleCheckmark20Regular"
     case .chatMultipleCheckmark24Filled: return ".chatMultipleCheckmark24Filled"
+    default: break }
+    switch self {
     case .chatMultipleCheckmark24Regular: return ".chatMultipleCheckmark24Regular"
     case .chatMultipleCheckmark28Filled: return ".chatMultipleCheckmark28Filled"
     case .chatMultipleCheckmark28Regular: return ".chatMultipleCheckmark28Regular"
@@ -45650,8 +46595,6 @@ import Foundation
     case .chatMultipleHeart24Regular: return ".chatMultipleHeart24Regular"
     case .chatMultipleHeart28Filled: return ".chatMultipleHeart28Filled"
     case .chatMultipleHeart28Regular: return ".chatMultipleHeart28Regular"
-    default: break }
-    switch self {
     case .chatMultipleHeart32Filled: return ".chatMultipleHeart32Filled"
     case .chatMultipleHeart32Regular: return ".chatMultipleHeart32Regular"
     case .chatMultipleMinus16Filled: return ".chatMultipleMinus16Filled"
@@ -45741,6 +46684,8 @@ import Foundation
     case .checkboxCheckedSync20Regular: return ".checkboxCheckedSync20Regular"
     case .checkboxIndeterminate16Filled: return ".checkboxIndeterminate16Filled"
     case .checkboxIndeterminate16Regular: return ".checkboxIndeterminate16Regular"
+    default: break }
+    switch self {
     case .checkboxIndeterminate20Filled: return ".checkboxIndeterminate20Filled"
     case .checkboxIndeterminate20Regular: return ".checkboxIndeterminate20Regular"
     case .checkboxIndeterminate24Filled: return ".checkboxIndeterminate24Filled"
@@ -45752,8 +46697,6 @@ import Foundation
     case .checkboxPerson20Filled: return ".checkboxPerson20Filled"
     case .checkboxPerson20Regular: return ".checkboxPerson20Regular"
     case .checkboxPerson24Color: return ".checkboxPerson24Color"
-    default: break }
-    switch self {
     case .checkboxPerson24Filled: return ".checkboxPerson24Filled"
     case .checkboxPerson24Regular: return ".checkboxPerson24Regular"
     case .checkboxUnchecked12Filled: return ".checkboxUnchecked12Filled"
@@ -45843,6 +46786,8 @@ import Foundation
     case .checkmarkSquare20Regular: return ".checkmarkSquare20Regular"
     case .checkmarkSquare24Filled: return ".checkmarkSquare24Filled"
     case .checkmarkSquare24Regular: return ".checkmarkSquare24Regular"
+    default: break }
+    switch self {
     case .checkmarkStarburst16Filled: return ".checkmarkStarburst16Filled"
     case .checkmarkStarburst16Regular: return ".checkmarkStarburst16Regular"
     case .checkmarkStarburst20Filled: return ".checkmarkStarburst20Filled"
@@ -45854,9 +46799,14 @@ import Foundation
     case .checkmarkStarburst32Filled: return ".checkmarkStarburst32Filled"
     case .checkmarkStarburst32Regular: return ".checkmarkStarburst32Regular"
     case .checkmarkStarburst48Filled: return ".checkmarkStarburst48Filled"
-    default: break }
-    switch self {
     case .checkmarkStarburst48Regular: return ".checkmarkStarburst48Regular"
+    case .checkmarkTextBullet16Filled: return ".checkmarkTextBullet16Filled"
+    case .checkmarkTextBullet16Regular: return ".checkmarkTextBullet16Regular"
+    case .checkmarkTextBullet20Filled: return ".checkmarkTextBullet20Filled"
+    case .checkmarkTextBullet20Regular: return ".checkmarkTextBullet20Regular"
+    case .checkmarkTextBullet24Filled: return ".checkmarkTextBullet24Filled"
+    case .checkmarkTextBullet24Light: return ".checkmarkTextBullet24Light"
+    case .checkmarkTextBullet24Regular: return ".checkmarkTextBullet24Regular"
     case .checkmarkUnderlineCircle16Filled: return ".checkmarkUnderlineCircle16Filled"
     case .checkmarkUnderlineCircle16Regular: return ".checkmarkUnderlineCircle16Regular"
     case .checkmarkUnderlineCircle20Filled: return ".checkmarkUnderlineCircle20Filled"
@@ -45938,6 +46888,8 @@ import Foundation
     case .chevronDoubleRight20Filled: return ".chevronDoubleRight20Filled"
     case .chevronDoubleRight20Regular: return ".chevronDoubleRight20Regular"
     case .chevronDoubleUp16Filled: return ".chevronDoubleUp16Filled"
+    default: break }
+    switch self {
     case .chevronDoubleUp16Regular: return ".chevronDoubleUp16Regular"
     case .chevronDoubleUp20Filled: return ".chevronDoubleUp20Filled"
     case .chevronDoubleUp20Regular: return ".chevronDoubleUp20Regular"
@@ -45956,8 +46908,6 @@ import Foundation
     case .chevronDown48Filled: return ".chevronDown48Filled"
     case .chevronDown48Regular: return ".chevronDown48Regular"
     case .chevronDownUp16Filled: return ".chevronDownUp16Filled"
-    default: break }
-    switch self {
     case .chevronDownUp16Regular: return ".chevronDownUp16Regular"
     case .chevronDownUp20Filled: return ".chevronDownUp20Filled"
     case .chevronDownUp20Regular: return ".chevronDownUp20Regular"
@@ -46040,6 +46990,8 @@ import Foundation
     case .circleHalfFill24Filled: return ".circleHalfFill24Filled"
     case .circleHalfFill24Regular: return ".circleHalfFill24Regular"
     case .circleHighlight20Filled: return ".circleHighlight20Filled"
+    default: break }
+    switch self {
     case .circleHighlight20Regular: return ".circleHighlight20Regular"
     case .circleHighlight24Filled: return ".circleHighlight24Filled"
     case .circleHighlight24Regular: return ".circleHighlight24Regular"
@@ -46058,8 +47010,6 @@ import Foundation
     case .circleHint48Filled: return ".circleHint48Filled"
     case .circleHint48Regular: return ".circleHint48Regular"
     case .circleHintCursor16Filled: return ".circleHintCursor16Filled"
-    default: break }
-    switch self {
     case .circleHintCursor16Regular: return ".circleHintCursor16Regular"
     case .circleHintCursor20Filled: return ".circleHintCursor20Filled"
     case .circleHintCursor20Regular: return ".circleHintCursor20Regular"
@@ -46101,6 +47051,8 @@ import Foundation
     case .circleMultipleConcentric20Regular: return ".circleMultipleConcentric20Regular"
     case .circleMultipleConcentric24Filled: return ".circleMultipleConcentric24Filled"
     case .circleMultipleConcentric24Regular: return ".circleMultipleConcentric24Regular"
+    case .circleMultipleConcentricDashes12Filled: return ".circleMultipleConcentricDashes12Filled"
+    case .circleMultipleConcentricDashes12Regular: return ".circleMultipleConcentricDashes12Regular"
     case .circleMultipleConcentricDashes16Filled: return ".circleMultipleConcentricDashes16Filled"
     case .circleMultipleConcentricDashes16Regular: return ".circleMultipleConcentricDashes16Regular"
     case .circleMultipleConcentricDashes20Filled: return ".circleMultipleConcentricDashes20Filled"
@@ -46140,6 +47092,8 @@ import Foundation
     case .circleOff24Regular: return ".circleOff24Regular"
     case .circleOff28Filled: return ".circleOff28Filled"
     case .circleOff28Regular: return ".circleOff28Regular"
+    default: break }
+    switch self {
     case .circleOff32Filled: return ".circleOff32Filled"
     case .circleOff32Regular: return ".circleOff32Regular"
     case .circleOff48Filled: return ".circleOff48Filled"
@@ -46160,8 +47114,6 @@ import Foundation
     case .circleSparkle24Regular: return ".circleSparkle24Regular"
     case .circleSparkle28Filled: return ".circleSparkle28Filled"
     case .circleSparkle28Regular: return ".circleSparkle28Regular"
-    default: break }
-    switch self {
     case .circleSparkle32Filled: return ".circleSparkle32Filled"
     case .circleSparkle32Regular: return ".circleSparkle32Regular"
     case .circleSparkle48Filled: return ".circleSparkle48Filled"
@@ -46242,6 +47194,8 @@ import Foundation
     case .clipboardChatEmpty16Filled: return ".clipboardChatEmpty16Filled"
     case .clipboardChatEmpty16Regular: return ".clipboardChatEmpty16Regular"
     case .clipboardChatEmpty20Filled: return ".clipboardChatEmpty20Filled"
+    default: break }
+    switch self {
     case .clipboardChatEmpty20Regular: return ".clipboardChatEmpty20Regular"
     case .clipboardChatEmpty24Filled: return ".clipboardChatEmpty24Filled"
     case .clipboardChatEmpty24Regular: return ".clipboardChatEmpty24Regular"
@@ -46262,8 +47216,6 @@ import Foundation
     case .clipboardClock24Filled: return ".clipboardClock24Filled"
     case .clipboardClock24Regular: return ".clipboardClock24Regular"
     case .clipboardCode16Filled: return ".clipboardCode16Filled"
-    default: break }
-    switch self {
     case .clipboardCode16Regular: return ".clipboardCode16Regular"
     case .clipboardCode20Filled: return ".clipboardCode20Filled"
     case .clipboardCode20Regular: return ".clipboardCode20Regular"
@@ -46344,6 +47296,8 @@ import Foundation
     case .clipboardNumber12316Filled: return ".clipboardNumber12316Filled"
     case .clipboardNumber12316Regular: return ".clipboardNumber12316Regular"
     case .clipboardNumber12320Filled: return ".clipboardNumber12320Filled"
+    default: break }
+    switch self {
     case .clipboardNumber12320Regular: return ".clipboardNumber12320Regular"
     case .clipboardNumber12324Filled: return ".clipboardNumber12324Filled"
     case .clipboardNumber12324Regular: return ".clipboardNumber12324Regular"
@@ -46364,12 +47318,14 @@ import Foundation
     case .clipboardPaste24Filled: return ".clipboardPaste24Filled"
     case .clipboardPaste24Regular: return ".clipboardPaste24Regular"
     case .clipboardPaste28Filled: return ".clipboardPaste28Filled"
-    default: break }
-    switch self {
     case .clipboardPaste28Regular: return ".clipboardPaste28Regular"
     case .clipboardPaste32Filled: return ".clipboardPaste32Filled"
     case .clipboardPaste32Light: return ".clipboardPaste32Light"
     case .clipboardPaste32Regular: return ".clipboardPaste32Regular"
+    case .clipboardPeople16Filled: return ".clipboardPeople16Filled"
+    case .clipboardPeople16Regular: return ".clipboardPeople16Regular"
+    case .clipboardPeople20Filled: return ".clipboardPeople20Filled"
+    case .clipboardPeople20Regular: return ".clipboardPeople20Regular"
     case .clipboardPulse20Filled: return ".clipboardPulse20Filled"
     case .clipboardPulse20Regular: return ".clipboardPulse20Regular"
     case .clipboardPulse24Filled: return ".clipboardPulse24Filled"
@@ -46442,6 +47398,8 @@ import Foundation
     case .clockAlarm20Color: return ".clockAlarm20Color"
     case .clockAlarm20Filled: return ".clockAlarm20Filled"
     case .clockAlarm20Regular: return ".clockAlarm20Regular"
+    default: break }
+    switch self {
     case .clockAlarm24Color: return ".clockAlarm24Color"
     case .clockAlarm24Filled: return ".clockAlarm24Filled"
     case .clockAlarm24Regular: return ".clockAlarm24Regular"
@@ -46466,8 +47424,6 @@ import Foundation
     case .clockBill32Regular: return ".clockBill32Regular"
     case .clockDismiss20Filled: return ".clockDismiss20Filled"
     case .clockDismiss20Regular: return ".clockDismiss20Regular"
-    default: break }
-    switch self {
     case .clockDismiss24Filled: return ".clockDismiss24Filled"
     case .clockDismiss24Regular: return ".clockDismiss24Regular"
     case .clockLock16Filled: return ".clockLock16Filled"
@@ -46544,6 +47500,8 @@ import Foundation
     case .cloud24Filled: return ".cloud24Filled"
     case .cloud24Regular: return ".cloud24Regular"
     case .cloud28Color: return ".cloud28Color"
+    default: break }
+    switch self {
     case .cloud28Filled: return ".cloud28Filled"
     case .cloud28Regular: return ".cloud28Regular"
     case .cloud32Color: return ".cloud32Color"
@@ -46568,8 +47526,6 @@ import Foundation
     case .cloudArchive28Regular: return ".cloudArchive28Regular"
     case .cloudArchive32Filled: return ".cloudArchive32Filled"
     case .cloudArchive32Regular: return ".cloudArchive32Regular"
-    default: break }
-    switch self {
     case .cloudArchive48Filled: return ".cloudArchive48Filled"
     case .cloudArchive48Regular: return ".cloudArchive48Regular"
     case .cloudArrowDown16Filled: return ".cloudArrowDown16Filled"
@@ -46646,6 +47602,8 @@ import Foundation
     case .cloudDatabase20Regular: return ".cloudDatabase20Regular"
     case .cloudDesktop20Filled: return ".cloudDesktop20Filled"
     case .cloudDesktop20Regular: return ".cloudDesktop20Regular"
+    default: break }
+    switch self {
     case .cloudDesktop24Filled: return ".cloudDesktop24Filled"
     case .cloudDesktop24Regular: return ".cloudDesktop24Regular"
     case .cloudDismiss16Color: return ".cloudDismiss16Color"
@@ -46670,8 +47628,6 @@ import Foundation
     case .cloudEdit16Regular: return ".cloudEdit16Regular"
     case .cloudEdit20Filled: return ".cloudEdit20Filled"
     case .cloudEdit20Regular: return ".cloudEdit20Regular"
-    default: break }
-    switch self {
     case .cloudEdit24Filled: return ".cloudEdit24Filled"
     case .cloudEdit24Regular: return ".cloudEdit24Regular"
     case .cloudError16Filled: return ".cloudError16Filled"
@@ -46748,6 +47704,8 @@ import Foundation
     case .clover16Regular: return ".clover16Regular"
     case .clover20Filled: return ".clover20Filled"
     case .clover20Regular: return ".clover20Regular"
+    default: break }
+    switch self {
     case .clover24Filled: return ".clover24Filled"
     case .clover24Regular: return ".clover24Regular"
     case .clover28Filled: return ".clover28Filled"
@@ -46772,8 +47730,6 @@ import Foundation
     case .codeBlock20Filled: return ".codeBlock20Filled"
     case .codeBlock20Regular: return ".codeBlock20Regular"
     case .codeBlock24Color: return ".codeBlock24Color"
-    default: break }
-    switch self {
     case .codeBlock24Filled: return ".codeBlock24Filled"
     case .codeBlock24Regular: return ".codeBlock24Regular"
     case .codeBlock28Color: return ".codeBlock28Color"
@@ -46850,6 +47806,8 @@ import Foundation
     case .coinMultiple24Regular: return ".coinMultiple24Regular"
     case .coinMultiple28Color: return ".coinMultiple28Color"
     case .coinMultiple28Filled: return ".coinMultiple28Filled"
+    default: break }
+    switch self {
     case .coinMultiple28Regular: return ".coinMultiple28Regular"
     case .coinMultiple32Color: return ".coinMultiple32Color"
     case .coinMultiple32Filled: return ".coinMultiple32Filled"
@@ -46874,8 +47832,6 @@ import Foundation
     case .collectionsAdd24Filled: return ".collectionsAdd24Filled"
     case .collectionsAdd24Regular: return ".collectionsAdd24Regular"
     case .collectionsEmpty16Filled: return ".collectionsEmpty16Filled"
-    default: break }
-    switch self {
     case .collectionsEmpty16Regular: return ".collectionsEmpty16Regular"
     case .collectionsEmpty20Filled: return ".collectionsEmpty20Filled"
     case .collectionsEmpty20Regular: return ".collectionsEmpty20Regular"
@@ -46921,9 +47877,17 @@ import Foundation
     case .colorLine20Regular: return ".colorLine20Regular"
     case .colorLine24Filled: return ".colorLine24Filled"
     case .colorLine24Regular: return ".colorLine24Regular"
+    case .colorLine28Filled: return ".colorLine28Filled"
+    case .colorLine28Regular: return ".colorLine28Regular"
+    case .colorLine32Filled: return ".colorLine32Filled"
+    case .colorLine32Light: return ".colorLine32Light"
+    case .colorLine32Regular: return ".colorLine32Regular"
     case .colorLineAccent16Regular: return ".colorLineAccent16Regular"
     case .colorLineAccent20Regular: return ".colorLineAccent20Regular"
     case .colorLineAccent24Regular: return ".colorLineAccent24Regular"
+    case .colorLineAccent28Regular: return ".colorLineAccent28Regular"
+    case .colorLineAccent32Light: return ".colorLineAccent32Light"
+    case .colorLineAccent32Regular: return ".colorLineAccent32Regular"
     case .colorOff20Filled: return ".colorOff20Filled"
     case .colorOff20Regular: return ".colorOff20Regular"
     case .colorOff24Filled: return ".colorOff24Filled"
@@ -46944,6 +47908,8 @@ import Foundation
     case .column48Regular: return ".column48Regular"
     case .columnArrowRight20Filled: return ".columnArrowRight20Filled"
     case .columnArrowRight20Regular: return ".columnArrowRight20Regular"
+    default: break }
+    switch self {
     case .columnDoubleCompare20Filled: return ".columnDoubleCompare20Filled"
     case .columnDoubleCompare20Regular: return ".columnDoubleCompare20Regular"
     case .columnEdit20Filled: return ".columnEdit20Filled"
@@ -46976,8 +47942,6 @@ import Foundation
     case .comment20Color: return ".comment20Color"
     case .comment20Filled: return ".comment20Filled"
     case .comment20Regular: return ".comment20Regular"
-    default: break }
-    switch self {
     case .comment24Color: return ".comment24Color"
     case .comment24Filled: return ".comment24Filled"
     case .comment24Regular: return ".comment24Regular"
@@ -47046,6 +48010,8 @@ import Foundation
     case .commentCheckmark12Regular: return ".commentCheckmark12Regular"
     case .commentCheckmark16Filled: return ".commentCheckmark16Filled"
     case .commentCheckmark16Regular: return ".commentCheckmark16Regular"
+    default: break }
+    switch self {
     case .commentCheckmark20Filled: return ".commentCheckmark20Filled"
     case .commentCheckmark20Regular: return ".commentCheckmark20Regular"
     case .commentCheckmark24Filled: return ".commentCheckmark24Filled"
@@ -47078,8 +48044,6 @@ import Foundation
     case .commentLink16Regular: return ".commentLink16Regular"
     case .commentLink20Filled: return ".commentLink20Filled"
     case .commentLink20Regular: return ".commentLink20Regular"
-    default: break }
-    switch self {
     case .commentLink24Filled: return ".commentLink24Filled"
     case .commentLink24Regular: return ".commentLink24Regular"
     case .commentLink28Filled: return ".commentLink28Filled"
@@ -47148,6 +48112,8 @@ import Foundation
     case .commentQuote20Filled: return ".commentQuote20Filled"
     case .commentQuote20Regular: return ".commentQuote20Regular"
     case .commentQuote24Filled: return ".commentQuote24Filled"
+    default: break }
+    switch self {
     case .commentQuote24Regular: return ".commentQuote24Regular"
     case .commentQuote28Filled: return ".commentQuote28Filled"
     case .commentQuote28Regular: return ".commentQuote28Regular"
@@ -47180,8 +48146,6 @@ import Foundation
     case .communicationShield24Filled: return ".communicationShield24Filled"
     case .communicationShield24Regular: return ".communicationShield24Regular"
     case .compassNorthwest16Filled: return ".compassNorthwest16Filled"
-    default: break }
-    switch self {
     case .compassNorthwest16Regular: return ".compassNorthwest16Regular"
     case .compassNorthwest20Filled: return ".compassNorthwest20Filled"
     case .compassNorthwest20Regular: return ".compassNorthwest20Regular"
@@ -47226,6 +48190,14 @@ import Foundation
     case .conferenceRoom28Regular: return ".conferenceRoom28Regular"
     case .conferenceRoom48Filled: return ".conferenceRoom48Filled"
     case .conferenceRoom48Regular: return ".conferenceRoom48Regular"
+    case .conferenceRoomSparkle16Filled: return ".conferenceRoomSparkle16Filled"
+    case .conferenceRoomSparkle16Regular: return ".conferenceRoomSparkle16Regular"
+    case .conferenceRoomSparkle20Filled: return ".conferenceRoomSparkle20Filled"
+    case .conferenceRoomSparkle20Regular: return ".conferenceRoomSparkle20Regular"
+    case .conferenceRoomSparkle24Filled: return ".conferenceRoomSparkle24Filled"
+    case .conferenceRoomSparkle24Regular: return ".conferenceRoomSparkle24Regular"
+    case .conferenceRoomSparkle28Filled: return ".conferenceRoomSparkle28Filled"
+    case .conferenceRoomSparkle28Regular: return ".conferenceRoomSparkle28Regular"
     case .connected16Filled: return ".connected16Filled"
     case .connected16Regular: return ".connected16Regular"
     case .connected20Filled: return ".connected20Filled"
@@ -47242,6 +48214,8 @@ import Foundation
     case .connector16Regular: return ".connector16Regular"
     case .connector20Filled: return ".connector20Filled"
     case .connector20Regular: return ".connector20Regular"
+    default: break }
+    switch self {
     case .connector24Filled: return ".connector24Filled"
     case .connector24Regular: return ".connector24Regular"
     case .contactCard16Color: return ".contactCard16Color"
@@ -47282,8 +48256,6 @@ import Foundation
     case .contactCardGroup24Regular: return ".contactCardGroup24Regular"
     case .contactCardGroup28Filled: return ".contactCardGroup28Filled"
     case .contactCardGroup28Regular: return ".contactCardGroup28Regular"
-    default: break }
-    switch self {
     case .contactCardGroup48Filled: return ".contactCardGroup48Filled"
     case .contactCardGroup48Regular: return ".contactCardGroup48Regular"
     case .contactCardLink16Filled: return ".contactCardLink16Filled"
@@ -47344,6 +48316,8 @@ import Foundation
     case .contractDownLeft16Filled: return ".contractDownLeft16Filled"
     case .contractDownLeft16Regular: return ".contractDownLeft16Regular"
     case .contractDownLeft20Filled: return ".contractDownLeft20Filled"
+    default: break }
+    switch self {
     case .contractDownLeft20Regular: return ".contractDownLeft20Regular"
     case .contractDownLeft24Filled: return ".contractDownLeft24Filled"
     case .contractDownLeft24Regular: return ".contractDownLeft24Regular"
@@ -47384,8 +48358,6 @@ import Foundation
     case .cookies32Filled: return ".cookies32Filled"
     case .cookies32Regular: return ".cookies32Regular"
     case .cookies48Filled: return ".cookies48Filled"
-    default: break }
-    switch self {
     case .cookies48Regular: return ".cookies48Regular"
     case .copy16Filled: return ".copy16Filled"
     case .copy16Regular: return ".copy16Regular"
@@ -47446,6 +48418,8 @@ import Foundation
     case .creditCardClock24Regular: return ".creditCardClock24Regular"
     case .creditCardClock28Filled: return ".creditCardClock28Filled"
     case .creditCardClock28Regular: return ".creditCardClock28Regular"
+    default: break }
+    switch self {
     case .creditCardClock32Filled: return ".creditCardClock32Filled"
     case .creditCardClock32Regular: return ".creditCardClock32Regular"
     case .creditCardPerson20Filled: return ".creditCardPerson20Filled"
@@ -47486,8 +48460,6 @@ import Foundation
     case .cropSparkle24Filled: return ".cropSparkle24Filled"
     case .cropSparkle24Regular: return ".cropSparkle24Regular"
     case .crown16Filled: return ".crown16Filled"
-    default: break }
-    switch self {
     case .crown16Regular: return ".crown16Regular"
     case .crown20Filled: return ".crown20Filled"
     case .crown20Regular: return ".crown20Regular"
@@ -47548,6 +48520,8 @@ import Foundation
     case .cubeSync24Filled: return ".cubeSync24Filled"
     case .cubeSync24Regular: return ".cubeSync24Regular"
     case .cubeTree20Filled: return ".cubeTree20Filled"
+    default: break }
+    switch self {
     case .cubeTree20Regular: return ".cubeTree20Regular"
     case .cubeTree24Filled: return ".cubeTree24Filled"
     case .cubeTree24Regular: return ".cubeTree24Regular"
@@ -47588,8 +48562,6 @@ import Foundation
     case .cursorHover28Regular: return ".cursorHover28Regular"
     case .cursorHover32Filled: return ".cursorHover32Filled"
     case .cursorHover32Regular: return ".cursorHover32Regular"
-    default: break }
-    switch self {
     case .cursorHover48Filled: return ".cursorHover48Filled"
     case .cursorHover48Regular: return ".cursorHover48Regular"
     case .cursorHoverOff16Filled: return ".cursorHoverOff16Filled"
@@ -47650,6 +48622,8 @@ import Foundation
     case .dataBarVertical28Regular: return ".dataBarVertical28Regular"
     case .dataBarVertical32Filled: return ".dataBarVertical32Filled"
     case .dataBarVertical32Regular: return ".dataBarVertical32Regular"
+    default: break }
+    switch self {
     case .dataBarVerticalAdd20Filled: return ".dataBarVerticalAdd20Filled"
     case .dataBarVerticalAdd20Regular: return ".dataBarVerticalAdd20Regular"
     case .dataBarVerticalAdd24Filled: return ".dataBarVerticalAdd24Filled"
@@ -47690,8 +48664,6 @@ import Foundation
     case .dataFunnel20Filled: return ".dataFunnel20Filled"
     case .dataFunnel20Regular: return ".dataFunnel20Regular"
     case .dataFunnel24Filled: return ".dataFunnel24Filled"
-    default: break }
-    switch self {
     case .dataFunnel24Regular: return ".dataFunnel24Regular"
     case .dataHistogram16Filled: return ".dataHistogram16Filled"
     case .dataHistogram16Regular: return ".dataHistogram16Regular"
@@ -47752,6 +48724,8 @@ import Foundation
     case .dataTrending16Regular: return ".dataTrending16Regular"
     case .dataTrending20Color: return ".dataTrending20Color"
     case .dataTrending20Filled: return ".dataTrending20Filled"
+    default: break }
+    switch self {
     case .dataTrending20Regular: return ".dataTrending20Regular"
     case .dataTrending24Color: return ".dataTrending24Color"
     case .dataTrending24Filled: return ".dataTrending24Filled"
@@ -47792,8 +48766,6 @@ import Foundation
     case .dataUsageEdit20Filled: return ".dataUsageEdit20Filled"
     case .dataUsageEdit20Regular: return ".dataUsageEdit20Regular"
     case .dataUsageEdit24Filled: return ".dataUsageEdit24Filled"
-    default: break }
-    switch self {
     case .dataUsageEdit24Regular: return ".dataUsageEdit24Regular"
     case .dataUsageSettings16Filled: return ".dataUsageSettings16Filled"
     case .dataUsageSettings16Regular: return ".dataUsageSettings16Regular"
@@ -47854,6 +48826,8 @@ import Foundation
     case .databaseCheckmark24Regular: return ".databaseCheckmark24Regular"
     case .databaseLightning20Filled: return ".databaseLightning20Filled"
     case .databaseLightning20Regular: return ".databaseLightning20Regular"
+    default: break }
+    switch self {
     case .databaseLink20Filled: return ".databaseLink20Filled"
     case .databaseLink20Regular: return ".databaseLink20Regular"
     case .databaseLink24Filled: return ".databaseLink24Filled"
@@ -47894,8 +48868,6 @@ import Foundation
     case .decimalArrowLeft20Regular: return ".decimalArrowLeft20Regular"
     case .decimalArrowLeft24Filled: return ".decimalArrowLeft24Filled"
     case .decimalArrowLeft24Regular: return ".decimalArrowLeft24Regular"
-    default: break }
-    switch self {
     case .decimalArrowRight20Filled: return ".decimalArrowRight20Filled"
     case .decimalArrowRight20Regular: return ".decimalArrowRight20Regular"
     case .decimalArrowRight24Filled: return ".decimalArrowRight24Filled"
@@ -47956,6 +48928,8 @@ import Foundation
     case .designIdeas28Filled: return ".designIdeas28Filled"
     case .designIdeas28Regular: return ".designIdeas28Regular"
     case .designIdeas32Color: return ".designIdeas32Color"
+    default: break }
+    switch self {
     case .designIdeas32Filled: return ".designIdeas32Filled"
     case .designIdeas32Regular: return ".designIdeas32Regular"
     case .designIdeas48Color: return ".designIdeas48Color"
@@ -47996,8 +48970,6 @@ import Foundation
     case .deskMultipleCheckmark28Filled: return ".deskMultipleCheckmark28Filled"
     case .deskMultipleCheckmark28Regular: return ".deskMultipleCheckmark28Regular"
     case .deskSparkle16Filled: return ".deskSparkle16Filled"
-    default: break }
-    switch self {
     case .deskSparkle16Regular: return ".deskSparkle16Regular"
     case .deskSparkle20Filled: return ".deskSparkle20Filled"
     case .deskSparkle20Regular: return ".deskSparkle20Regular"
@@ -48058,11 +49030,19 @@ import Foundation
     case .desktopCursor28Filled: return ".desktopCursor28Filled"
     case .desktopCursor28Regular: return ".desktopCursor28Regular"
     case .desktopEdit16Filled: return ".desktopEdit16Filled"
+    default: break }
+    switch self {
     case .desktopEdit16Regular: return ".desktopEdit16Regular"
     case .desktopEdit20Filled: return ".desktopEdit20Filled"
     case .desktopEdit20Regular: return ".desktopEdit20Regular"
     case .desktopEdit24Filled: return ".desktopEdit24Filled"
     case .desktopEdit24Regular: return ".desktopEdit24Regular"
+    case .desktopEdit28Filled: return ".desktopEdit28Filled"
+    case .desktopEdit28Regular: return ".desktopEdit28Regular"
+    case .desktopEdit32Filled: return ".desktopEdit32Filled"
+    case .desktopEdit32Regular: return ".desktopEdit32Regular"
+    case .desktopEdit48Filled: return ".desktopEdit48Filled"
+    case .desktopEdit48Regular: return ".desktopEdit48Regular"
     case .desktopFlow20Filled: return ".desktopFlow20Filled"
     case .desktopFlow20Regular: return ".desktopFlow20Regular"
     case .desktopFlow24Filled: return ".desktopFlow24Filled"
@@ -48098,8 +49078,6 @@ import Foundation
     case .desktopPulse32Filled: return ".desktopPulse32Filled"
     case .desktopPulse32Regular: return ".desktopPulse32Regular"
     case .desktopPulse48Filled: return ".desktopPulse48Filled"
-    default: break }
-    switch self {
     case .desktopPulse48Regular: return ".desktopPulse48Regular"
     case .desktopSignal20Filled: return ".desktopSignal20Filled"
     case .desktopSignal20Regular: return ".desktopSignal20Regular"
@@ -48154,7 +49132,13 @@ import Foundation
     case .deviceEq32Filled: return ".deviceEq32Filled"
     case .deviceEq32Regular: return ".deviceEq32Regular"
     case .deviceEq48Filled: return ".deviceEq48Filled"
+    default: break }
+    switch self {
     case .deviceEq48Regular: return ".deviceEq48Regular"
+    case .deviceEqChevronDown20Filled: return ".deviceEqChevronDown20Filled"
+    case .deviceEqChevronDown20Regular: return ".deviceEqChevronDown20Regular"
+    case .deviceEqChevronDown24Filled: return ".deviceEqChevronDown24Filled"
+    case .deviceEqChevronDown24Regular: return ".deviceEqChevronDown24Regular"
     case .deviceMeetingRoom16Filled: return ".deviceMeetingRoom16Filled"
     case .deviceMeetingRoom16Regular: return ".deviceMeetingRoom16Regular"
     case .deviceMeetingRoom20Filled: return ".deviceMeetingRoom20Filled"
@@ -48200,8 +49184,6 @@ import Foundation
     case .deviceMeetingRoomMicrophoneBelow20Filled: return ".deviceMeetingRoomMicrophoneBelow20Filled"
     case .deviceMeetingRoomMicrophoneBelow20Regular: return ".deviceMeetingRoomMicrophoneBelow20Regular"
     case .deviceMeetingRoomRemote16Filled: return ".deviceMeetingRoomRemote16Filled"
-    default: break }
-    switch self {
     case .deviceMeetingRoomRemote16Regular: return ".deviceMeetingRoomRemote16Regular"
     case .deviceMeetingRoomRemote20Filled: return ".deviceMeetingRoomRemote20Filled"
     case .deviceMeetingRoomRemote20Regular: return ".deviceMeetingRoomRemote20Regular"
@@ -48252,6 +49234,8 @@ import Foundation
     case .diamondDismiss12Filled: return ".diamondDismiss12Filled"
     case .diamondDismiss12Regular: return ".diamondDismiss12Regular"
     case .diamondDismiss16Filled: return ".diamondDismiss16Filled"
+    default: break }
+    switch self {
     case .diamondDismiss16Regular: return ".diamondDismiss16Regular"
     case .diamondDismiss20Filled: return ".diamondDismiss20Filled"
     case .diamondDismiss20Regular: return ".diamondDismiss20Regular"
@@ -48302,8 +49286,6 @@ import Foundation
     case .dismiss20Filled: return ".dismiss20Filled"
     case .dismiss20Regular: return ".dismiss20Regular"
     case .dismiss24Filled: return ".dismiss24Filled"
-    default: break }
-    switch self {
     case .dismiss24Regular: return ".dismiss24Regular"
     case .dismiss28Filled: return ".dismiss28Filled"
     case .dismiss28Regular: return ".dismiss28Regular"
@@ -48354,6 +49336,8 @@ import Foundation
     case .diversity20Color: return ".diversity20Color"
     case .diversity20Filled: return ".diversity20Filled"
     case .diversity20Regular: return ".diversity20Regular"
+    default: break }
+    switch self {
     case .diversity24Color: return ".diversity24Color"
     case .diversity24Filled: return ".diversity24Filled"
     case .diversity24Regular: return ".diversity24Regular"
@@ -48363,6 +49347,13 @@ import Foundation
     case .diversity48Color: return ".diversity48Color"
     case .diversity48Filled: return ".diversity48Filled"
     case .diversity48Regular: return ".diversity48Regular"
+    case .dividerHorizontalText16Filled: return ".dividerHorizontalText16Filled"
+    case .dividerHorizontalText16Regular: return ".dividerHorizontalText16Regular"
+    case .dividerHorizontalText20Filled: return ".dividerHorizontalText20Filled"
+    case .dividerHorizontalText20Regular: return ".dividerHorizontalText20Regular"
+    case .dividerHorizontalText24Filled: return ".dividerHorizontalText24Filled"
+    case .dividerHorizontalText24Light: return ".dividerHorizontalText24Light"
+    case .dividerHorizontalText24Regular: return ".dividerHorizontalText24Regular"
     case .dividerShort16Filled: return ".dividerShort16Filled"
     case .dividerShort16Regular: return ".dividerShort16Regular"
     case .dividerShort20Filled: return ".dividerShort20Filled"
@@ -48404,8 +49395,6 @@ import Foundation
     case .document16Color: return ".document16Color"
     case .document16Filled: return ".document16Filled"
     case .document16Regular: return ".document16Regular"
-    default: break }
-    switch self {
     case .document20Color: return ".document20Color"
     case .document20Filled: return ".document20Filled"
     case .document20Regular: return ".document20Regular"
@@ -48449,6 +49438,8 @@ import Foundation
     case .documentArrowDownOff20Filled: return ".documentArrowDownOff20Filled"
     case .documentArrowDownOff20Regular: return ".documentArrowDownOff20Regular"
     case .documentArrowDownOff24Filled: return ".documentArrowDownOff24Filled"
+    default: break }
+    switch self {
     case .documentArrowDownOff24Regular: return ".documentArrowDownOff24Regular"
     case .documentArrowLeft16Filled: return ".documentArrowLeft16Filled"
     case .documentArrowLeft16Regular: return ".documentArrowLeft16Regular"
@@ -48506,8 +49497,6 @@ import Foundation
     case .documentBulletListArrowLeft20Regular: return ".documentBulletListArrowLeft20Regular"
     case .documentBulletListArrowLeft24Filled: return ".documentBulletListArrowLeft24Filled"
     case .documentBulletListArrowLeft24Regular: return ".documentBulletListArrowLeft24Regular"
-    default: break }
-    switch self {
     case .documentBulletListClock20Filled: return ".documentBulletListClock20Filled"
     case .documentBulletListClock20Regular: return ".documentBulletListClock20Regular"
     case .documentBulletListClock24Filled: return ".documentBulletListClock24Filled"
@@ -48544,9 +49533,15 @@ import Foundation
     case .documentChevronDouble24Regular: return ".documentChevronDouble24Regular"
     case .documentCode16Filled: return ".documentCode16Filled"
     case .documentCode16Regular: return ".documentCode16Regular"
+    case .documentCode20Filled: return ".documentCode20Filled"
+    case .documentCode20Regular: return ".documentCode20Regular"
+    case .documentCode24Filled: return ".documentCode24Filled"
+    case .documentCode24Regular: return ".documentCode24Regular"
     case .documentContract16Filled: return ".documentContract16Filled"
     case .documentContract16Regular: return ".documentContract16Regular"
     case .documentCopy16Filled: return ".documentCopy16Filled"
+    default: break }
+    switch self {
     case .documentCopy16Regular: return ".documentCopy16Regular"
     case .documentCopy20Filled: return ".documentCopy20Filled"
     case .documentCopy20Regular: return ".documentCopy20Regular"
@@ -48608,8 +49603,6 @@ import Foundation
     case .documentDismiss24Regular: return ".documentDismiss24Regular"
     case .documentDismiss48Filled: return ".documentDismiss48Filled"
     case .documentDismiss48Regular: return ".documentDismiss48Regular"
-    default: break }
-    switch self {
     case .documentEdit16Color: return ".documentEdit16Color"
     case .documentEdit16Filled: return ".documentEdit16Filled"
     case .documentEdit16Regular: return ".documentEdit16Regular"
@@ -48629,6 +49622,8 @@ import Foundation
     case .documentError20Regular: return ".documentError20Regular"
     case .documentError24Filled: return ".documentError24Filled"
     case .documentError24Regular: return ".documentError24Regular"
+    case .documentExcel20Filled: return ".documentExcel20Filled"
+    case .documentExcel20Regular: return ".documentExcel20Regular"
     case .documentFit16Filled: return ".documentFit16Filled"
     case .documentFit16Regular: return ".documentFit16Regular"
     case .documentFit20Filled: return ".documentFit20Filled"
@@ -48647,6 +49642,8 @@ import Foundation
     case .documentFolder20Regular: return ".documentFolder20Regular"
     case .documentFolder24Color: return ".documentFolder24Color"
     case .documentFolder24Filled: return ".documentFolder24Filled"
+    default: break }
+    switch self {
     case .documentFolder24Regular: return ".documentFolder24Regular"
     case .documentFolder28Filled: return ".documentFolder28Filled"
     case .documentFolder28Regular: return ".documentFolder28Regular"
@@ -48710,8 +49707,6 @@ import Foundation
     case .documentHeart24Regular: return ".documentHeart24Regular"
     case .documentHeartPulse20Filled: return ".documentHeartPulse20Filled"
     case .documentHeartPulse20Regular: return ".documentHeartPulse20Regular"
-    default: break }
-    switch self {
     case .documentHeartPulse24Filled: return ".documentHeartPulse24Filled"
     case .documentHeartPulse24Regular: return ".documentHeartPulse24Regular"
     case .documentImage16Filled: return ".documentImage16Filled"
@@ -48749,6 +49744,8 @@ import Foundation
     case .documentLandscapeSplitHint24Filled: return ".documentLandscapeSplitHint24Filled"
     case .documentLandscapeSplitHint24Regular: return ".documentLandscapeSplitHint24Regular"
     case .documentLightning16Filled: return ".documentLightning16Filled"
+    default: break }
+    switch self {
     case .documentLightning16Regular: return ".documentLightning16Regular"
     case .documentLightning20Filled: return ".documentLightning20Filled"
     case .documentLightning20Regular: return ".documentLightning20Regular"
@@ -48793,6 +49790,8 @@ import Foundation
     case .documentMarkdown16Regular: return ".documentMarkdown16Regular"
     case .documentMarkdown20Filled: return ".documentMarkdown20Filled"
     case .documentMarkdown20Regular: return ".documentMarkdown20Regular"
+    case .documentMarkdown24Filled: return ".documentMarkdown24Filled"
+    case .documentMarkdown24Regular: return ".documentMarkdown24Regular"
     case .documentMention16Filled: return ".documentMention16Filled"
     case .documentMention16Regular: return ".documentMention16Regular"
     case .documentMention20Filled: return ".documentMention20Filled"
@@ -48812,8 +49811,6 @@ import Foundation
     case .documentMultiplePercent20Filled: return ".documentMultiplePercent20Filled"
     case .documentMultiplePercent20Regular: return ".documentMultiplePercent20Regular"
     case .documentMultiplePercent24Filled: return ".documentMultiplePercent24Filled"
-    default: break }
-    switch self {
     case .documentMultiplePercent24Regular: return ".documentMultiplePercent24Regular"
     case .documentMultipleProhibited20Filled: return ".documentMultipleProhibited20Filled"
     case .documentMultipleProhibited20Regular: return ".documentMultipleProhibited20Regular"
@@ -48841,7 +49838,16 @@ import Foundation
     case .documentOnePageAdd20Regular: return ".documentOnePageAdd20Regular"
     case .documentOnePageAdd24Filled: return ".documentOnePageAdd24Filled"
     case .documentOnePageAdd24Regular: return ".documentOnePageAdd24Regular"
+    case .documentOnePageArrowDown16Filled: return ".documentOnePageArrowDown16Filled"
+    case .documentOnePageArrowDown16Regular: return ".documentOnePageArrowDown16Regular"
+    case .documentOnePageArrowDown20Filled: return ".documentOnePageArrowDown20Filled"
+    case .documentOnePageArrowDown20Regular: return ".documentOnePageArrowDown20Regular"
+    case .documentOnePageArrowDown24Filled: return ".documentOnePageArrowDown24Filled"
+    case .documentOnePageArrowDown24Light: return ".documentOnePageArrowDown24Light"
+    case .documentOnePageArrowDown24Regular: return ".documentOnePageArrowDown24Regular"
     case .documentOnePageBeaker16Filled: return ".documentOnePageBeaker16Filled"
+    default: break }
+    switch self {
     case .documentOnePageBeaker16Regular: return ".documentOnePageBeaker16Regular"
     case .documentOnePageColumns20Filled: return ".documentOnePageColumns20Filled"
     case .documentOnePageColumns20Regular: return ".documentOnePageColumns20Regular"
@@ -48914,8 +49920,6 @@ import Foundation
     case .documentPageTopCenter24Filled: return ".documentPageTopCenter24Filled"
     case .documentPageTopCenter24Regular: return ".documentPageTopCenter24Regular"
     case .documentPageTopLeft20Filled: return ".documentPageTopLeft20Filled"
-    default: break }
-    switch self {
     case .documentPageTopLeft20Regular: return ".documentPageTopLeft20Regular"
     case .documentPageTopLeft24Filled: return ".documentPageTopLeft24Filled"
     case .documentPageTopLeft24Regular: return ".documentPageTopLeft24Regular"
@@ -48944,7 +49948,11 @@ import Foundation
     case .documentPill20Filled: return ".documentPill20Filled"
     case .documentPill20Regular: return ".documentPill20Regular"
     case .documentPill24Filled: return ".documentPill24Filled"
+    default: break }
+    switch self {
     case .documentPill24Regular: return ".documentPill24Regular"
+    case .documentPowerpoint20Filled: return ".documentPowerpoint20Filled"
+    case .documentPowerpoint20Regular: return ".documentPowerpoint20Regular"
     case .documentPrint20Filled: return ".documentPrint20Filled"
     case .documentPrint20Regular: return ".documentPrint20Regular"
     case .documentPrint24Filled: return ".documentPrint24Filled"
@@ -49006,6 +50014,7 @@ import Foundation
     case .documentSearch20Filled: return ".documentSearch20Filled"
     case .documentSearch20Regular: return ".documentSearch20Regular"
     case .documentSearch24Filled: return ".documentSearch24Filled"
+    case .documentSearch24Light: return ".documentSearch24Light"
     case .documentSearch24Regular: return ".documentSearch24Regular"
     case .documentSearch32Filled: return ".documentSearch32Filled"
     case .documentSearch32Regular: return ".documentSearch32Regular"
@@ -49016,8 +50025,6 @@ import Foundation
     case .documentSignature16Filled: return ".documentSignature16Filled"
     case .documentSignature16Regular: return ".documentSignature16Regular"
     case .documentSignature20Filled: return ".documentSignature20Filled"
-    default: break }
-    switch self {
     case .documentSignature20Regular: return ".documentSignature20Regular"
     case .documentSignature24Filled: return ".documentSignature24Filled"
     case .documentSignature24Regular: return ".documentSignature24Regular"
@@ -49043,6 +50050,8 @@ import Foundation
     case .documentSparkle32Regular: return ".documentSparkle32Regular"
     case .documentSparkle48Filled: return ".documentSparkle48Filled"
     case .documentSparkle48Light: return ".documentSparkle48Light"
+    default: break }
+    switch self {
     case .documentSparkle48Regular: return ".documentSparkle48Regular"
     case .documentSplitHint16Filled: return ".documentSplitHint16Filled"
     case .documentSplitHint16Regular: return ".documentSplitHint16Regular"
@@ -49118,8 +50127,6 @@ import Foundation
     case .documentText20Regular: return ".documentText20Regular"
     case .documentText24Color: return ".documentText24Color"
     case .documentText24Filled: return ".documentText24Filled"
-    default: break }
-    switch self {
     case .documentText24Regular: return ".documentText24Regular"
     case .documentText28Color: return ".documentText28Color"
     case .documentText28Filled: return ".documentText28Filled"
@@ -49145,6 +50152,8 @@ import Foundation
     case .documentTextExtract32Filled: return ".documentTextExtract32Filled"
     case .documentTextExtract32Regular: return ".documentTextExtract32Regular"
     case .documentTextExtract48Filled: return ".documentTextExtract48Filled"
+    default: break }
+    switch self {
     case .documentTextExtract48Regular: return ".documentTextExtract48Regular"
     case .documentTextLink20Filled: return ".documentTextLink20Filled"
     case .documentTextLink20Regular: return ".documentTextLink20Regular"
@@ -49154,12 +50163,23 @@ import Foundation
     case .documentTextToolbox20Regular: return ".documentTextToolbox20Regular"
     case .documentTextToolbox24Filled: return ".documentTextToolbox24Filled"
     case .documentTextToolbox24Regular: return ".documentTextToolbox24Regular"
+    case .documentTheme16Filled: return ".documentTheme16Filled"
+    case .documentTheme16Regular: return ".documentTheme16Regular"
+    case .documentTheme20Filled: return ".documentTheme20Filled"
+    case .documentTheme20Regular: return ".documentTheme20Regular"
+    case .documentTheme24Filled: return ".documentTheme24Filled"
+    case .documentTheme24Light: return ".documentTheme24Light"
+    case .documentTheme24Regular: return ".documentTheme24Regular"
     case .documentToolbox20Filled: return ".documentToolbox20Filled"
     case .documentToolbox20Regular: return ".documentToolbox20Regular"
     case .documentToolbox24Filled: return ".documentToolbox24Filled"
     case .documentToolbox24Regular: return ".documentToolbox24Regular"
     case .documentTs16Filled: return ".documentTs16Filled"
     case .documentTs16Regular: return ".documentTs16Regular"
+    case .documentTs20Filled: return ".documentTs20Filled"
+    case .documentTs20Regular: return ".documentTs20Regular"
+    case .documentTs24Filled: return ".documentTs24Filled"
+    case .documentTs24Regular: return ".documentTs24Regular"
     case .documentVb16Filled: return ".documentVb16Filled"
     case .documentVb16Regular: return ".documentVb16Regular"
     case .documentWidth20Filled: return ".documentWidth20Filled"
@@ -49213,6 +50233,13 @@ import Foundation
     case .doorArrowRight32Filled: return ".doorArrowRight32Filled"
     case .doorArrowRight32Light: return ".doorArrowRight32Light"
     case .doorArrowRight32Regular: return ".doorArrowRight32Regular"
+    case .doorSearch16Filled: return ".doorSearch16Filled"
+    case .doorSearch16Regular: return ".doorSearch16Regular"
+    case .doorSearch20Filled: return ".doorSearch20Filled"
+    case .doorSearch20Regular: return ".doorSearch20Regular"
+    case .doorSearch24Filled: return ".doorSearch24Filled"
+    case .doorSearch24Light: return ".doorSearch24Light"
+    case .doorSearch24Regular: return ".doorSearch24Regular"
     case .doorTag20Filled: return ".doorTag20Filled"
     case .doorTag20Regular: return ".doorTag20Regular"
     case .doorTag24Filled: return ".doorTag24Filled"
@@ -49220,8 +50247,6 @@ import Foundation
     case .doubleSwipeDown20Filled: return ".doubleSwipeDown20Filled"
     case .doubleSwipeDown20Regular: return ".doubleSwipeDown20Regular"
     case .doubleSwipeDown24Filled: return ".doubleSwipeDown24Filled"
-    default: break }
-    switch self {
     case .doubleSwipeDown24Regular: return ".doubleSwipeDown24Regular"
     case .doubleSwipeUp20Filled: return ".doubleSwipeUp20Filled"
     case .doubleSwipeUp20Regular: return ".doubleSwipeUp20Regular"
@@ -49229,6 +50254,8 @@ import Foundation
     case .doubleSwipeUp24Regular: return ".doubleSwipeUp24Regular"
     case .doubleTapSwipeDown16Filled: return ".doubleTapSwipeDown16Filled"
     case .doubleTapSwipeDown16Regular: return ".doubleTapSwipeDown16Regular"
+    default: break }
+    switch self {
     case .doubleTapSwipeDown20Filled: return ".doubleTapSwipeDown20Filled"
     case .doubleTapSwipeDown20Regular: return ".doubleTapSwipeDown20Regular"
     case .doubleTapSwipeDown24Filled: return ".doubleTapSwipeDown24Filled"
@@ -49258,9 +50285,12 @@ import Foundation
     case .drawImage20Regular: return ".drawImage20Regular"
     case .drawImage24Filled: return ".drawImage24Filled"
     case .drawImage24Regular: return ".drawImage24Regular"
+    case .drawShape16Filled: return ".drawShape16Filled"
+    case .drawShape16Regular: return ".drawShape16Regular"
     case .drawShape20Filled: return ".drawShape20Filled"
     case .drawShape20Regular: return ".drawShape20Regular"
     case .drawShape24Filled: return ".drawShape24Filled"
+    case .drawShape24Light: return ".drawShape24Light"
     case .drawShape24Regular: return ".drawShape24Regular"
     case .drawText20Filled: return ".drawText20Filled"
     case .drawText20Regular: return ".drawText20Regular"
@@ -49322,12 +50352,12 @@ import Foundation
     case .drinkToGo24Regular: return ".drinkToGo24Regular"
     case .drinkWine16Filled: return ".drinkWine16Filled"
     case .drinkWine16Regular: return ".drinkWine16Regular"
-    default: break }
-    switch self {
     case .drinkWine20Filled: return ".drinkWine20Filled"
     case .drinkWine20Regular: return ".drinkWine20Regular"
     case .drinkWine24Filled: return ".drinkWine24Filled"
     case .drinkWine24Regular: return ".drinkWine24Regular"
+    default: break }
+    switch self {
     case .driveTrain20Filled: return ".driveTrain20Filled"
     case .driveTrain20Regular: return ".driveTrain20Regular"
     case .driveTrain24Filled: return ".driveTrain24Filled"
@@ -49424,12 +50454,12 @@ import Foundation
     case .dualScreenUpdate24Regular: return ".dualScreenUpdate24Regular"
     case .dualScreenVerticalScroll20Filled: return ".dualScreenVerticalScroll20Filled"
     case .dualScreenVerticalScroll20Regular: return ".dualScreenVerticalScroll20Regular"
-    default: break }
-    switch self {
     case .dualScreenVerticalScroll24Filled: return ".dualScreenVerticalScroll24Filled"
     case .dualScreenVerticalScroll24Regular: return ".dualScreenVerticalScroll24Regular"
     case .dualScreenVibrate20Filled: return ".dualScreenVibrate20Filled"
     case .dualScreenVibrate20Regular: return ".dualScreenVibrate20Regular"
+    default: break }
+    switch self {
     case .dualScreenVibrate24Filled: return ".dualScreenVibrate24Filled"
     case .dualScreenVibrate24Regular: return ".dualScreenVibrate24Regular"
     case .dumbbell16Filled: return ".dumbbell16Filled"
@@ -49526,12 +50556,12 @@ import Foundation
     case .editProhibited16Filled: return ".editProhibited16Filled"
     case .editProhibited16Regular: return ".editProhibited16Regular"
     case .editProhibited20Filled: return ".editProhibited20Filled"
-    default: break }
-    switch self {
     case .editProhibited20Regular: return ".editProhibited20Regular"
     case .editProhibited24Filled: return ".editProhibited24Filled"
     case .editProhibited24Regular: return ".editProhibited24Regular"
     case .editProhibited28Filled: return ".editProhibited28Filled"
+    default: break }
+    switch self {
     case .editProhibited28Regular: return ".editProhibited28Regular"
     case .editProhibited32Filled: return ".editProhibited32Filled"
     case .editProhibited32Regular: return ".editProhibited32Regular"
@@ -49628,12 +50658,12 @@ import Foundation
     case .emojiMeme24Regular: return ".emojiMeme24Regular"
     case .emojiMultiple20Filled: return ".emojiMultiple20Filled"
     case .emojiMultiple20Regular: return ".emojiMultiple20Regular"
-    default: break }
-    switch self {
     case .emojiMultiple24Filled: return ".emojiMultiple24Filled"
     case .emojiMultiple24Regular: return ".emojiMultiple24Regular"
     case .emojiSad16Filled: return ".emojiSad16Filled"
     case .emojiSad16Regular: return ".emojiSad16Regular"
+    default: break }
+    switch self {
     case .emojiSad20Filled: return ".emojiSad20Filled"
     case .emojiSad20Regular: return ".emojiSad20Regular"
     case .emojiSad24Filled: return ".emojiSad24Filled"
@@ -49730,12 +50760,12 @@ import Foundation
     case .expandUpLeft20Regular: return ".expandUpLeft20Regular"
     case .expandUpLeft24Filled: return ".expandUpLeft24Filled"
     case .expandUpLeft24Regular: return ".expandUpLeft24Regular"
-    default: break }
-    switch self {
     case .expandUpLeft28Filled: return ".expandUpLeft28Filled"
     case .expandUpLeft28Regular: return ".expandUpLeft28Regular"
     case .expandUpLeft32Filled: return ".expandUpLeft32Filled"
     case .expandUpLeft32Regular: return ".expandUpLeft32Regular"
+    default: break }
+    switch self {
     case .expandUpLeft48Filled: return ".expandUpLeft48Filled"
     case .expandUpLeft48Regular: return ".expandUpLeft48Regular"
     case .expandUpRight16Filled: return ".expandUpRight16Filled"
@@ -49832,12 +50862,12 @@ import Foundation
     case .fastForward16Regular: return ".fastForward16Regular"
     case .fastForward20Filled: return ".fastForward20Filled"
     case .fastForward20Regular: return ".fastForward20Regular"
-    default: break }
-    switch self {
     case .fastForward24Filled: return ".fastForward24Filled"
     case .fastForward24Regular: return ".fastForward24Regular"
     case .fastForward28Filled: return ".fastForward28Filled"
     case .fastForward28Regular: return ".fastForward28Regular"
+    default: break }
+    switch self {
     case .fastForwardCircle24Color: return ".fastForwardCircle24Color"
     case .fax16Filled: return ".fax16Filled"
     case .fax16Regular: return ".fax16Regular"
@@ -49934,12 +50964,12 @@ import Foundation
     case .filterSync16Regular: return ".filterSync16Regular"
     case .filterSync20Filled: return ".filterSync20Filled"
     case .filterSync20Regular: return ".filterSync20Regular"
-    default: break }
-    switch self {
     case .filterSync24Filled: return ".filterSync24Filled"
     case .filterSync24Regular: return ".filterSync24Regular"
     case .fingerprint16Filled: return ".fingerprint16Filled"
     case .fingerprint16Regular: return ".fingerprint16Regular"
+    default: break }
+    switch self {
     case .fingerprint20Filled: return ".fingerprint20Filled"
     case .fingerprint20Regular: return ".fingerprint20Regular"
     case .fingerprint24Filled: return ".fingerprint24Filled"
@@ -50036,12 +51066,12 @@ import Foundation
     case .flagPrideProgress48Filled: return ".flagPrideProgress48Filled"
     case .flash12Filled: return ".flash12Filled"
     case .flash12Regular: return ".flash12Regular"
-    default: break }
-    switch self {
     case .flash16Filled: return ".flash16Filled"
     case .flash16Regular: return ".flash16Regular"
     case .flash20Filled: return ".flash20Filled"
     case .flash20Regular: return ".flash20Regular"
+    default: break }
+    switch self {
     case .flash24Filled: return ".flash24Filled"
     case .flash24Regular: return ".flash24Regular"
     case .flash28Filled: return ".flash28Filled"
@@ -50138,12 +51168,12 @@ import Foundation
     case .flowArrow28Filled: return ".flowArrow28Filled"
     case .flowArrow28Regular: return ".flowArrow28Regular"
     case .flowArrow32Filled: return ".flowArrow32Filled"
-    default: break }
-    switch self {
     case .flowArrow32Regular: return ".flowArrow32Regular"
     case .flowArrow48Filled: return ".flowArrow48Filled"
     case .flowArrow48Regular: return ".flowArrow48Regular"
     case .flowDot16Filled: return ".flowDot16Filled"
+    default: break }
+    switch self {
     case .flowDot16Regular: return ".flowDot16Regular"
     case .flowDot20Filled: return ".flowDot20Filled"
     case .flowDot20Regular: return ".flowDot20Regular"
@@ -50240,12 +51270,12 @@ import Foundation
     case .folderArrowUp28Regular: return ".folderArrowUp28Regular"
     case .folderArrowUp32Filled: return ".folderArrowUp32Filled"
     case .folderArrowUp32Regular: return ".folderArrowUp32Regular"
-    default: break }
-    switch self {
     case .folderArrowUp48Filled: return ".folderArrowUp48Filled"
     case .folderArrowUp48Regular: return ".folderArrowUp48Regular"
     case .folderBriefcase20Filled: return ".folderBriefcase20Filled"
     case .folderBriefcase20Regular: return ".folderBriefcase20Regular"
+    default: break }
+    switch self {
     case .folderDataBar20Filled: return ".folderDataBar20Filled"
     case .folderDataBar20Regular: return ".folderDataBar20Regular"
     case .folderDismiss16Filled: return ".folderDismiss16Filled"
@@ -50266,6 +51296,10 @@ import Foundation
     case .folderGlobe16Regular: return ".folderGlobe16Regular"
     case .folderGlobe20Filled: return ".folderGlobe20Filled"
     case .folderGlobe20Regular: return ".folderGlobe20Regular"
+    case .folderGlobe24Filled: return ".folderGlobe24Filled"
+    case .folderGlobe24Regular: return ".folderGlobe24Regular"
+    case .folderGlobe28Filled: return ".folderGlobe28Filled"
+    case .folderGlobe28Regular: return ".folderGlobe28Regular"
     case .folderHint20Filled: return ".folderHint20Filled"
     case .folderHint20Regular: return ".folderHint20Regular"
     case .folderHolder20Filled: return ".folderHolder20Filled"
@@ -50315,6 +51349,13 @@ import Foundation
     case .folderMultiple32Regular: return ".folderMultiple32Regular"
     case .folderMultiple48Filled: return ".folderMultiple48Filled"
     case .folderMultiple48Regular: return ".folderMultiple48Regular"
+    case .folderMultipleCheckmark16Filled: return ".folderMultipleCheckmark16Filled"
+    case .folderMultipleCheckmark16Regular: return ".folderMultipleCheckmark16Regular"
+    case .folderMultipleCheckmark20Filled: return ".folderMultipleCheckmark20Filled"
+    case .folderMultipleCheckmark20Regular: return ".folderMultipleCheckmark20Regular"
+    case .folderMultipleCheckmark24Filled: return ".folderMultipleCheckmark24Filled"
+    case .folderMultipleCheckmark24Light: return ".folderMultipleCheckmark24Light"
+    case .folderMultipleCheckmark24Regular: return ".folderMultipleCheckmark24Regular"
     case .folderOpen16Filled: return ".folderOpen16Filled"
     case .folderOpen16Regular: return ".folderOpen16Regular"
     case .folderOpen20Filled: return ".folderOpen20Filled"
@@ -50323,14 +51364,27 @@ import Foundation
     case .folderOpen24Regular: return ".folderOpen24Regular"
     case .folderOpen28Filled: return ".folderOpen28Filled"
     case .folderOpen28Regular: return ".folderOpen28Regular"
+    case .folderOpenArrowRight16Filled: return ".folderOpenArrowRight16Filled"
+    case .folderOpenArrowRight16Regular: return ".folderOpenArrowRight16Regular"
+    case .folderOpenArrowRight20Filled: return ".folderOpenArrowRight20Filled"
+    case .folderOpenArrowRight20Regular: return ".folderOpenArrowRight20Regular"
+    case .folderOpenArrowRight24Filled: return ".folderOpenArrowRight24Filled"
+    case .folderOpenArrowRight24Light: return ".folderOpenArrowRight24Light"
+    case .folderOpenArrowRight24Regular: return ".folderOpenArrowRight24Regular"
     case .folderOpenDown16Filled: return ".folderOpenDown16Filled"
     case .folderOpenDown16Regular: return ".folderOpenDown16Regular"
     case .folderOpenDown20Filled: return ".folderOpenDown20Filled"
     case .folderOpenDown20Regular: return ".folderOpenDown20Regular"
     case .folderOpenDown24Filled: return ".folderOpenDown24Filled"
+    default: break }
+    switch self {
     case .folderOpenDown24Regular: return ".folderOpenDown24Regular"
     case .folderOpenDown28Filled: return ".folderOpenDown28Filled"
     case .folderOpenDown28Regular: return ".folderOpenDown28Regular"
+    case .folderOpenPeople16Filled: return ".folderOpenPeople16Filled"
+    case .folderOpenPeople16Regular: return ".folderOpenPeople16Regular"
+    case .folderOpenPeople20Filled: return ".folderOpenPeople20Filled"
+    case .folderOpenPeople20Regular: return ".folderOpenPeople20Regular"
     case .folderOpenVertical16Filled: return ".folderOpenVertical16Filled"
     case .folderOpenVertical16Regular: return ".folderOpenVertical16Regular"
     case .folderOpenVertical20Filled: return ".folderOpenVertical20Filled"
@@ -50342,8 +51396,6 @@ import Foundation
     case .folderPeople24Filled: return ".folderPeople24Filled"
     case .folderPeople24Regular: return ".folderPeople24Regular"
     case .folderPerson16Filled: return ".folderPerson16Filled"
-    default: break }
-    switch self {
     case .folderPerson16Regular: return ".folderPerson16Regular"
     case .folderPerson20Filled: return ".folderPerson20Filled"
     case .folderPerson20Regular: return ".folderPerson20Regular"
@@ -50385,6 +51437,10 @@ import Foundation
     case .folderSync20Regular: return ".folderSync20Regular"
     case .folderSync24Filled: return ".folderSync24Filled"
     case .folderSync24Regular: return ".folderSync24Regular"
+    case .folderWarning16Filled: return ".folderWarning16Filled"
+    case .folderWarning16Regular: return ".folderWarning16Regular"
+    case .folderWarning20Filled: return ".folderWarning20Filled"
+    case .folderWarning20Regular: return ".folderWarning20Regular"
     case .folderZip16Filled: return ".folderZip16Filled"
     case .folderZip16Regular: return ".folderZip16Regular"
     case .folderZip20Filled: return ".folderZip20Filled"
@@ -50422,6 +51478,8 @@ import Foundation
     case .food20Filled: return ".food20Filled"
     case .food20Regular: return ".food20Regular"
     case .food24Color: return ".food24Color"
+    default: break }
+    switch self {
     case .food24Filled: return ".food24Filled"
     case .food24Regular: return ".food24Regular"
     case .food28Color: return ".food28Color"
@@ -50444,8 +51502,6 @@ import Foundation
     case .foodCake20Filled: return ".foodCake20Filled"
     case .foodCake20Regular: return ".foodCake20Regular"
     case .foodCake24Filled: return ".foodCake24Filled"
-    default: break }
-    switch self {
     case .foodCake24Regular: return ".foodCake24Regular"
     case .foodCarrot20Filled: return ".foodCarrot20Filled"
     case .foodCarrot20Regular: return ".foodCarrot20Regular"
@@ -50524,6 +51580,8 @@ import Foundation
     case .formNew48Filled: return ".formNew48Filled"
     case .formNew48Regular: return ".formNew48Regular"
     case .formSparkle20Filled: return ".formSparkle20Filled"
+    default: break }
+    switch self {
     case .formSparkle20Regular: return ".formSparkle20Regular"
     case .fps12020Filled: return ".fps12020Filled"
     case .fps12020Regular: return ".fps12020Regular"
@@ -50546,8 +51604,6 @@ import Foundation
     case .fps6016Filled: return ".fps6016Filled"
     case .fps6016Regular: return ".fps6016Regular"
     case .fps6020Filled: return ".fps6020Filled"
-    default: break }
-    switch self {
     case .fps6020Regular: return ".fps6020Regular"
     case .fps6024Filled: return ".fps6024Filled"
     case .fps6024Regular: return ".fps6024Regular"
@@ -50626,6 +51682,8 @@ import Foundation
     case .gas16Regular: return ".gas16Regular"
     case .gas20Filled: return ".gas20Filled"
     case .gas20Regular: return ".gas20Regular"
+    default: break }
+    switch self {
     case .gas24Filled: return ".gas24Filled"
     case .gas24Regular: return ".gas24Regular"
     case .gasPropane16Filled: return ".gasPropane16Filled"
@@ -50648,8 +51706,6 @@ import Foundation
     case .gauge24Regular: return ".gauge24Regular"
     case .gauge32Color: return ".gauge32Color"
     case .gauge32Filled: return ".gauge32Filled"
-    default: break }
-    switch self {
     case .gauge32Regular: return ".gauge32Regular"
     case .gaugeAdd20Filled: return ".gaugeAdd20Filled"
     case .gaugeAdd20Regular: return ".gaugeAdd20Regular"
@@ -50728,6 +51784,8 @@ import Foundation
     case .giftCardMoney20Filled: return ".giftCardMoney20Filled"
     case .giftCardMoney20Regular: return ".giftCardMoney20Regular"
     case .giftCardMoney24Filled: return ".giftCardMoney24Filled"
+    default: break }
+    switch self {
     case .giftCardMoney24Regular: return ".giftCardMoney24Regular"
     case .giftCardMultiple20Filled: return ".giftCardMultiple20Filled"
     case .giftCardMultiple20Regular: return ".giftCardMultiple20Regular"
@@ -50750,8 +51808,6 @@ import Foundation
     case .glance24Filled: return ".glance24Filled"
     case .glance24Regular: return ".glance24Regular"
     case .glance28Filled: return ".glance28Filled"
-    default: break }
-    switch self {
     case .glance28Regular: return ".glance28Regular"
     case .glance32Filled: return ".glance32Filled"
     case .glance32Regular: return ".glance32Regular"
@@ -50830,6 +51886,8 @@ import Foundation
     case .globeArrowForward16Regular: return ".globeArrowForward16Regular"
     case .globeArrowForward20Filled: return ".globeArrowForward20Filled"
     case .globeArrowForward20Regular: return ".globeArrowForward20Regular"
+    default: break }
+    switch self {
     case .globeArrowForward24Filled: return ".globeArrowForward24Filled"
     case .globeArrowForward24Regular: return ".globeArrowForward24Regular"
     case .globeArrowForward32Filled: return ".globeArrowForward32Filled"
@@ -50852,8 +51910,6 @@ import Foundation
     case .globeDesktop24Regular: return ".globeDesktop24Regular"
     case .globeError16Filled: return ".globeError16Filled"
     case .globeError16Regular: return ".globeError16Regular"
-    default: break }
-    switch self {
     case .globeError20Filled: return ".globeError20Filled"
     case .globeError20Regular: return ".globeError20Regular"
     case .globeError24Filled: return ".globeError24Filled"
@@ -50932,6 +51988,8 @@ import Foundation
     case .globeWarning20Filled: return ".globeWarning20Filled"
     case .globeWarning20Regular: return ".globeWarning20Regular"
     case .globeWarning24Filled: return ".globeWarning24Filled"
+    default: break }
+    switch self {
     case .globeWarning24Regular: return ".globeWarning24Regular"
     case .grid16Filled: return ".grid16Filled"
     case .grid16Regular: return ".grid16Regular"
@@ -50954,8 +52012,6 @@ import Foundation
     case .gridDots28Filled: return ".gridDots28Filled"
     case .gridDots28Regular: return ".gridDots28Regular"
     case .gridKanban16Filled: return ".gridKanban16Filled"
-    default: break }
-    switch self {
     case .gridKanban16Regular: return ".gridKanban16Regular"
     case .gridKanban20Filled: return ".gridKanban20Filled"
     case .gridKanban20Regular: return ".gridKanban20Regular"
@@ -51034,6 +52090,8 @@ import Foundation
     case .handLeft24Regular: return ".handLeft24Regular"
     case .handLeft28Filled: return ".handLeft28Filled"
     case .handLeft28Regular: return ".handLeft28Regular"
+    default: break }
+    switch self {
     case .handLeftChat16Filled: return ".handLeftChat16Filled"
     case .handLeftChat16Regular: return ".handLeftChat16Regular"
     case .handLeftChat20Filled: return ".handLeftChat20Filled"
@@ -51056,8 +52114,6 @@ import Foundation
     case .handMultipleStack24Regular: return ".handMultipleStack24Regular"
     case .handMultipleStack28Filled: return ".handMultipleStack28Filled"
     case .handMultipleStack28Regular: return ".handMultipleStack28Regular"
-    default: break }
-    switch self {
     case .handOpenHeart20Filled: return ".handOpenHeart20Filled"
     case .handOpenHeart20Regular: return ".handOpenHeart20Regular"
     case .handOpenHeart32Filled: return ".handOpenHeart32Filled"
@@ -51136,6 +52192,8 @@ import Foundation
     case .hatGraduation12Regular: return ".hatGraduation12Regular"
     case .hatGraduation16Filled: return ".hatGraduation16Filled"
     case .hatGraduation16Regular: return ".hatGraduation16Regular"
+    default: break }
+    switch self {
     case .hatGraduation20Filled: return ".hatGraduation20Filled"
     case .hatGraduation20Regular: return ".hatGraduation20Regular"
     case .hatGraduation24Filled: return ".hatGraduation24Filled"
@@ -51158,8 +52216,6 @@ import Foundation
     case .hatGraduationSparkle20Regular: return ".hatGraduationSparkle20Regular"
     case .hatGraduationSparkle24Filled: return ".hatGraduationSparkle24Filled"
     case .hatGraduationSparkle24Regular: return ".hatGraduationSparkle24Regular"
-    default: break }
-    switch self {
     case .hatGraduationSparkle28Filled: return ".hatGraduationSparkle28Filled"
     case .hatGraduationSparkle28Regular: return ".hatGraduationSparkle28Regular"
     case .hd16Filled: return ".hd16Filled"
@@ -51238,6 +52294,8 @@ import Foundation
     case .headset32Color: return ".headset32Color"
     case .headset32Filled: return ".headset32Filled"
     case .headset32Regular: return ".headset32Regular"
+    default: break }
+    switch self {
     case .headset48Color: return ".headset48Color"
     case .headset48Filled: return ".headset48Filled"
     case .headset48Regular: return ".headset48Regular"
@@ -51260,8 +52318,6 @@ import Foundation
     case .heart16Regular: return ".heart16Regular"
     case .heart20Color: return ".heart20Color"
     case .heart20Filled: return ".heart20Filled"
-    default: break }
-    switch self {
     case .heart20Regular: return ".heart20Regular"
     case .heart24Color: return ".heart24Color"
     case .heart24Filled: return ".heart24Filled"
@@ -51340,6 +52396,8 @@ import Foundation
     case .hexagonSparkle28Filled: return ".hexagonSparkle28Filled"
     case .hexagonSparkle28Regular: return ".hexagonSparkle28Regular"
     case .hexagonSparkle32Filled: return ".hexagonSparkle32Filled"
+    default: break }
+    switch self {
     case .hexagonSparkle32Regular: return ".hexagonSparkle32Regular"
     case .hexagonSparkle48Filled: return ".hexagonSparkle48Filled"
     case .hexagonSparkle48Regular: return ".hexagonSparkle48Regular"
@@ -51362,8 +52420,6 @@ import Foundation
     case .highlightAccent24Filled: return ".highlightAccent24Filled"
     case .highlightLink20Filled: return ".highlightLink20Filled"
     case .highlightLink20Regular: return ".highlightLink20Regular"
-    default: break }
-    switch self {
     case .highway20Filled: return ".highway20Filled"
     case .highway20Regular: return ".highway20Regular"
     case .highway24Filled: return ".highway24Filled"
@@ -51427,6 +52483,12 @@ import Foundation
     case .homeCheckmark20Regular: return ".homeCheckmark20Regular"
     case .homeCheckmark24Filled: return ".homeCheckmark24Filled"
     case .homeCheckmark24Regular: return ".homeCheckmark24Regular"
+    case .homeCheckmark28Filled: return ".homeCheckmark28Filled"
+    case .homeCheckmark28Regular: return ".homeCheckmark28Regular"
+    case .homeCheckmark32Filled: return ".homeCheckmark32Filled"
+    case .homeCheckmark32Regular: return ".homeCheckmark32Regular"
+    case .homeCheckmark48Filled: return ".homeCheckmark48Filled"
+    case .homeCheckmark48Regular: return ".homeCheckmark48Regular"
     case .homeDatabase20Filled: return ".homeDatabase20Filled"
     case .homeDatabase20Regular: return ".homeDatabase20Regular"
     case .homeDatabase24Filled: return ".homeDatabase24Filled"
@@ -51436,6 +52498,8 @@ import Foundation
     case .homeEmpty16Filled: return ".homeEmpty16Filled"
     case .homeEmpty16Regular: return ".homeEmpty16Regular"
     case .homeEmpty20Filled: return ".homeEmpty20Filled"
+    default: break }
+    switch self {
     case .homeEmpty20Regular: return ".homeEmpty20Regular"
     case .homeEmpty24Filled: return ".homeEmpty24Filled"
     case .homeEmpty24Regular: return ".homeEmpty24Regular"
@@ -51464,8 +52528,6 @@ import Foundation
     case .homeMore24Filled: return ".homeMore24Filled"
     case .homeMore24Regular: return ".homeMore24Regular"
     case .homeMore32Filled: return ".homeMore32Filled"
-    default: break }
-    switch self {
     case .homeMore32Regular: return ".homeMore32Regular"
     case .homeMore48Filled: return ".homeMore48Filled"
     case .homeMore48Regular: return ".homeMore48Regular"
@@ -51538,6 +52600,8 @@ import Foundation
     case .imageAdd20Filled: return ".imageAdd20Filled"
     case .imageAdd20Regular: return ".imageAdd20Regular"
     case .imageAdd24Filled: return ".imageAdd24Filled"
+    default: break }
+    switch self {
     case .imageAdd24Regular: return ".imageAdd24Regular"
     case .imageAdd28Filled: return ".imageAdd28Filled"
     case .imageAdd28Regular: return ".imageAdd28Regular"
@@ -51566,8 +52630,6 @@ import Foundation
     case .imageArrowForward24Filled: return ".imageArrowForward24Filled"
     case .imageArrowForward24Regular: return ".imageArrowForward24Regular"
     case .imageBorder16Filled: return ".imageBorder16Filled"
-    default: break }
-    switch self {
     case .imageBorder16Regular: return ".imageBorder16Regular"
     case .imageBorder20Filled: return ".imageBorder20Filled"
     case .imageBorder20Regular: return ".imageBorder20Regular"
@@ -51598,6 +52660,13 @@ import Foundation
     case .imageCopy28Filled: return ".imageCopy28Filled"
     case .imageCopy28Regular: return ".imageCopy28Regular"
     case .imageCopy32Light: return ".imageCopy32Light"
+    case .imageDesktop16Filled: return ".imageDesktop16Filled"
+    case .imageDesktop16Regular: return ".imageDesktop16Regular"
+    case .imageDesktop20Filled: return ".imageDesktop20Filled"
+    case .imageDesktop20Regular: return ".imageDesktop20Regular"
+    case .imageDesktop24Filled: return ".imageDesktop24Filled"
+    case .imageDesktop24Light: return ".imageDesktop24Light"
+    case .imageDesktop24Regular: return ".imageDesktop24Regular"
     case .imageDismiss20Filled: return ".imageDismiss20Filled"
     case .imageDismiss20Regular: return ".imageDismiss20Regular"
     case .imageEdit16Filled: return ".imageEdit16Filled"
@@ -51633,6 +52702,8 @@ import Foundation
     case .imageOff24Filled: return ".imageOff24Filled"
     case .imageOff24Regular: return ".imageOff24Regular"
     case .imageOff28Color: return ".imageOff28Color"
+    default: break }
+    switch self {
     case .imageOff28Filled: return ".imageOff28Filled"
     case .imageOff28Regular: return ".imageOff28Regular"
     case .imageOff32Color: return ".imageOff32Color"
@@ -51668,8 +52739,6 @@ import Foundation
     case .imageSparkle24Filled: return ".imageSparkle24Filled"
     case .imageSparkle24Regular: return ".imageSparkle24Regular"
     case .imageSplit20Filled: return ".imageSplit20Filled"
-    default: break }
-    switch self {
     case .imageSplit20Regular: return ".imageSplit20Regular"
     case .imageSplit24Filled: return ".imageSplit24Filled"
     case .imageSplit24Regular: return ".imageSplit24Regular"
@@ -51735,6 +52804,8 @@ import Foundation
     case .incognito48Regular: return ".incognito48Regular"
     case .info12Filled: return ".info12Filled"
     case .info12Regular: return ".info12Regular"
+    default: break }
+    switch self {
     case .info16Filled: return ".info16Filled"
     case .info16Regular: return ".info16Regular"
     case .info20Filled: return ".info20Filled"
@@ -51770,8 +52841,6 @@ import Foundation
     case .inkStrokeArrowDown24Filled: return ".inkStrokeArrowDown24Filled"
     case .inkStrokeArrowDown24Regular: return ".inkStrokeArrowDown24Regular"
     case .inkStrokeArrowUpDown20Filled: return ".inkStrokeArrowUpDown20Filled"
-    default: break }
-    switch self {
     case .inkStrokeArrowUpDown20Regular: return ".inkStrokeArrowUpDown20Regular"
     case .inkStrokeArrowUpDown24Filled: return ".inkStrokeArrowUpDown24Filled"
     case .inkStrokeArrowUpDown24Regular: return ".inkStrokeArrowUpDown24Regular"
@@ -51837,6 +52906,8 @@ import Foundation
     case .key16Regular: return ".key16Regular"
     case .key20Filled: return ".key20Filled"
     case .key20Regular: return ".key20Regular"
+    default: break }
+    switch self {
     case .key24Filled: return ".key24Filled"
     case .key24Regular: return ".key24Regular"
     case .key32Filled: return ".key32Filled"
@@ -51872,8 +52943,6 @@ import Foundation
     case .keyboardDock24Filled: return ".keyboardDock24Filled"
     case .keyboardDock24Regular: return ".keyboardDock24Regular"
     case .keyboardLayoutFloat20Filled: return ".keyboardLayoutFloat20Filled"
-    default: break }
-    switch self {
     case .keyboardLayoutFloat20Regular: return ".keyboardLayoutFloat20Regular"
     case .keyboardLayoutFloat24Filled: return ".keyboardLayoutFloat24Filled"
     case .keyboardLayoutFloat24Regular: return ".keyboardLayoutFloat24Regular"
@@ -51939,6 +53008,8 @@ import Foundation
     case .laptop48Regular: return ".laptop48Regular"
     case .laptopBriefcase20Filled: return ".laptopBriefcase20Filled"
     case .laptopBriefcase20Regular: return ".laptopBriefcase20Regular"
+    default: break }
+    switch self {
     case .laptopBriefcase24Filled: return ".laptopBriefcase24Filled"
     case .laptopBriefcase24Regular: return ".laptopBriefcase24Regular"
     case .laptopBriefcase32Filled: return ".laptopBriefcase32Filled"
@@ -51974,8 +53045,6 @@ import Foundation
     case .laptopShield20Filled: return ".laptopShield20Filled"
     case .laptopShield20Regular: return ".laptopShield20Regular"
     case .laserTool20Filled: return ".laserTool20Filled"
-    default: break }
-    switch self {
     case .laserTool20Regular: return ".laserTool20Regular"
     case .lasso20Filled: return ".lasso20Filled"
     case .lasso20Regular: return ".lasso20Regular"
@@ -52041,6 +53110,8 @@ import Foundation
     case .layoutCellFour20Regular: return ".layoutCellFour20Regular"
     case .layoutCellFour24Filled: return ".layoutCellFour24Filled"
     case .layoutCellFour24Regular: return ".layoutCellFour24Regular"
+    default: break }
+    switch self {
     case .layoutCellFourFocusBottomLeft16Filled: return ".layoutCellFourFocusBottomLeft16Filled"
     case .layoutCellFourFocusBottomLeft20Filled: return ".layoutCellFourFocusBottomLeft20Filled"
     case .layoutCellFourFocusBottomLeft24Filled: return ".layoutCellFourFocusBottomLeft24Filled"
@@ -52076,8 +53147,6 @@ import Foundation
     case .layoutColumnOneThirdLeft20Filled: return ".layoutColumnOneThirdLeft20Filled"
     case .layoutColumnOneThirdLeft20Regular: return ".layoutColumnOneThirdLeft20Regular"
     case .layoutColumnOneThirdLeft24Filled: return ".layoutColumnOneThirdLeft24Filled"
-    default: break }
-    switch self {
     case .layoutColumnOneThirdLeft24Regular: return ".layoutColumnOneThirdLeft24Regular"
     case .layoutColumnOneThirdRight16Filled: return ".layoutColumnOneThirdRight16Filled"
     case .layoutColumnOneThirdRight16Regular: return ".layoutColumnOneThirdRight16Regular"
@@ -52143,6 +53212,8 @@ import Foundation
     case .layoutColumnTwoSplitLeftFocusBottomLeft20Filled: return ".layoutColumnTwoSplitLeftFocusBottomLeft20Filled"
     case .layoutColumnTwoSplitLeftFocusBottomLeft24Filled: return ".layoutColumnTwoSplitLeftFocusBottomLeft24Filled"
     case .layoutColumnTwoSplitLeftFocusRight16Filled: return ".layoutColumnTwoSplitLeftFocusRight16Filled"
+    default: break }
+    switch self {
     case .layoutColumnTwoSplitLeftFocusRight20Filled: return ".layoutColumnTwoSplitLeftFocusRight20Filled"
     case .layoutColumnTwoSplitLeftFocusRight24Filled: return ".layoutColumnTwoSplitLeftFocusRight24Filled"
     case .layoutColumnTwoSplitLeftFocusTopLeft16Filled: return ".layoutColumnTwoSplitLeftFocusTopLeft16Filled"
@@ -52178,8 +53249,6 @@ import Foundation
     case .layoutInfographic32Filled: return ".layoutInfographic32Filled"
     case .layoutInfographic32Regular: return ".layoutInfographic32Regular"
     case .layoutInfographicTwoSparkle16Filled: return ".layoutInfographicTwoSparkle16Filled"
-    default: break }
-    switch self {
     case .layoutInfographicTwoSparkle16Regular: return ".layoutInfographicTwoSparkle16Regular"
     case .layoutInfographicTwoSparkle20Filled: return ".layoutInfographicTwoSparkle20Filled"
     case .layoutInfographicTwoSparkle20Regular: return ".layoutInfographicTwoSparkle20Regular"
@@ -52245,6 +53314,8 @@ import Foundation
     case .layoutRowTwoSettings20Filled: return ".layoutRowTwoSettings20Filled"
     case .layoutRowTwoSettings20Regular: return ".layoutRowTwoSettings20Regular"
     case .layoutRowTwoSettings24Filled: return ".layoutRowTwoSettings24Filled"
+    default: break }
+    switch self {
     case .layoutRowTwoSettings24Regular: return ".layoutRowTwoSettings24Regular"
     case .layoutRowTwoSettings28Filled: return ".layoutRowTwoSettings28Filled"
     case .layoutRowTwoSettings28Regular: return ".layoutRowTwoSettings28Regular"
@@ -52280,8 +53351,6 @@ import Foundation
     case .layoutRowTwoSplitTopFocusTopLeft24Filled: return ".layoutRowTwoSplitTopFocusTopLeft24Filled"
     case .layoutRowTwoSplitTopFocusTopRight16Filled: return ".layoutRowTwoSplitTopFocusTopRight16Filled"
     case .layoutRowTwoSplitTopFocusTopRight20Filled: return ".layoutRowTwoSplitTopFocusTopRight20Filled"
-    default: break }
-    switch self {
     case .layoutRowTwoSplitTopFocusTopRight24Filled: return ".layoutRowTwoSplitTopFocusTopRight24Filled"
     case .leafOne16Filled: return ".leafOne16Filled"
     case .leafOne16Regular: return ".leafOne16Regular"
@@ -52347,6 +53416,8 @@ import Foundation
     case .lightbulb48Color: return ".lightbulb48Color"
     case .lightbulb48Filled: return ".lightbulb48Filled"
     case .lightbulb48Regular: return ".lightbulb48Regular"
+    default: break }
+    switch self {
     case .lightbulbCheckmark20Color: return ".lightbulbCheckmark20Color"
     case .lightbulbCheckmark20Filled: return ".lightbulbCheckmark20Filled"
     case .lightbulbCheckmark20Regular: return ".lightbulbCheckmark20Regular"
@@ -52382,8 +53453,6 @@ import Foundation
     case .lightbulbPerson20Regular: return ".lightbulbPerson20Regular"
     case .lightbulbPerson24Filled: return ".lightbulbPerson24Filled"
     case .lightbulbPerson24Regular: return ".lightbulbPerson24Regular"
-    default: break }
-    switch self {
     case .lightbulbPerson28Filled: return ".lightbulbPerson28Filled"
     case .lightbulbPerson28Regular: return ".lightbulbPerson28Regular"
     case .lightbulbPerson32Filled: return ".lightbulbPerson32Filled"
@@ -52449,6 +53518,8 @@ import Foundation
     case .lineHorizontal1DashDotDash20Filled: return ".lineHorizontal1DashDotDash20Filled"
     case .lineHorizontal1DashDotDash20Regular: return ".lineHorizontal1DashDotDash20Regular"
     case .lineHorizontal1Dashes16Filled: return ".lineHorizontal1Dashes16Filled"
+    default: break }
+    switch self {
     case .lineHorizontal1Dashes16Regular: return ".lineHorizontal1Dashes16Regular"
     case .lineHorizontal1Dashes20Filled: return ".lineHorizontal1Dashes20Filled"
     case .lineHorizontal1Dashes20Regular: return ".lineHorizontal1Dashes20Regular"
@@ -52482,12 +53553,22 @@ import Foundation
     case .lineHorizontal416Regular: return ".lineHorizontal416Regular"
     case .lineHorizontal420Filled: return ".lineHorizontal420Filled"
     case .lineHorizontal420Regular: return ".lineHorizontal420Regular"
+    case .lineHorizontal424Filled: return ".lineHorizontal424Filled"
+    case .lineHorizontal424Regular: return ".lineHorizontal424Regular"
+    case .lineHorizontal428Filled: return ".lineHorizontal428Filled"
+    case .lineHorizontal428Regular: return ".lineHorizontal428Regular"
+    case .lineHorizontal432Filled: return ".lineHorizontal432Filled"
+    case .lineHorizontal432Light: return ".lineHorizontal432Light"
+    case .lineHorizontal432Regular: return ".lineHorizontal432Regular"
+    case .lineHorizontal448Filled: return ".lineHorizontal448Filled"
+    case .lineHorizontal448Regular: return ".lineHorizontal448Regular"
     case .lineHorizontal4Search16Filled: return ".lineHorizontal4Search16Filled"
     case .lineHorizontal4Search16Regular: return ".lineHorizontal4Search16Regular"
-    default: break }
-    switch self {
     case .lineHorizontal4Search20Filled: return ".lineHorizontal4Search20Filled"
     case .lineHorizontal4Search20Regular: return ".lineHorizontal4Search20Regular"
+    case .lineHorizontal4Search32Filled: return ".lineHorizontal4Search32Filled"
+    case .lineHorizontal4Search32Light: return ".lineHorizontal4Search32Light"
+    case .lineHorizontal4Search32Regular: return ".lineHorizontal4Search32Regular"
     case .lineHorizontal520Filled: return ".lineHorizontal520Filled"
     case .lineHorizontal520Regular: return ".lineHorizontal520Regular"
     case .lineHorizontal5Error20Filled: return ".lineHorizontal5Error20Filled"
@@ -52539,6 +53620,8 @@ import Foundation
     case .linkDismiss16Regular: return ".linkDismiss16Regular"
     case .linkDismiss20Filled: return ".linkDismiss20Filled"
     case .linkDismiss20Regular: return ".linkDismiss20Regular"
+    default: break }
+    switch self {
     case .linkDismiss24Filled: return ".linkDismiss24Filled"
     case .linkDismiss24Regular: return ".linkDismiss24Regular"
     case .linkEdit16Filled: return ".linkEdit16Filled"
@@ -52586,8 +53669,6 @@ import Foundation
     case .linkSquare24Regular: return ".linkSquare24Regular"
     case .linkToolbox20Filled: return ".linkToolbox20Filled"
     case .linkToolbox20Regular: return ".linkToolbox20Regular"
-    default: break }
-    switch self {
     case .list16Filled: return ".list16Filled"
     case .list16Regular: return ".list16Regular"
     case .list20Filled: return ".list20Filled"
@@ -52641,6 +53722,8 @@ import Foundation
     case .location12Filled: return ".location12Filled"
     case .location12Regular: return ".location12Regular"
     case .location16Filled: return ".location16Filled"
+    default: break }
+    switch self {
     case .location16Regular: return ".location16Regular"
     case .location20Filled: return ".location20Filled"
     case .location20Regular: return ".location20Regular"
@@ -52688,8 +53771,6 @@ import Foundation
     case .locationArrowRight20Regular: return ".locationArrowRight20Regular"
     case .locationArrowRight48Filled: return ".locationArrowRight48Filled"
     case .locationArrowRight48Regular: return ".locationArrowRight48Regular"
-    default: break }
-    switch self {
     case .locationArrowUp16Filled: return ".locationArrowUp16Filled"
     case .locationArrowUp16Regular: return ".locationArrowUp16Regular"
     case .locationArrowUp20Filled: return ".locationArrowUp20Filled"
@@ -52743,6 +53824,8 @@ import Foundation
     case .locationSettings28Regular: return ".locationSettings28Regular"
     case .locationSettings48Filled: return ".locationSettings48Filled"
     case .locationSettings48Regular: return ".locationSettings48Regular"
+    default: break }
+    switch self {
     case .locationTargetSquare16Filled: return ".locationTargetSquare16Filled"
     case .locationTargetSquare16Regular: return ".locationTargetSquare16Regular"
     case .locationTargetSquare20Filled: return ".locationTargetSquare20Filled"
@@ -52790,8 +53873,6 @@ import Foundation
     case .lockClosedRibbon32Regular: return ".lockClosedRibbon32Regular"
     case .lockClosedRibbon48Filled: return ".lockClosedRibbon48Filled"
     case .lockClosedRibbon48Regular: return ".lockClosedRibbon48Regular"
-    default: break }
-    switch self {
     case .lockMultiple20Filled: return ".lockMultiple20Filled"
     case .lockMultiple20Regular: return ".lockMultiple20Regular"
     case .lockMultiple24Filled: return ".lockMultiple24Filled"
@@ -52845,6 +53926,8 @@ import Foundation
     case .luggage32Regular: return ".luggage32Regular"
     case .luggage48Filled: return ".luggage48Filled"
     case .luggage48Regular: return ".luggage48Regular"
+    default: break }
+    switch self {
     case .mail12Filled: return ".mail12Filled"
     case .mail12Regular: return ".mail12Regular"
     case .mail16Color: return ".mail16Color"
@@ -52892,8 +53975,6 @@ import Foundation
     case .mailAllRead16Regular: return ".mailAllRead16Regular"
     case .mailAllRead20Filled: return ".mailAllRead20Filled"
     case .mailAllRead20Regular: return ".mailAllRead20Regular"
-    default: break }
-    switch self {
     case .mailAllRead24Filled: return ".mailAllRead24Filled"
     case .mailAllRead24Regular: return ".mailAllRead24Regular"
     case .mailAllRead28Filled: return ".mailAllRead28Filled"
@@ -52947,6 +54028,8 @@ import Foundation
     case .mailCheckmark20Filled: return ".mailCheckmark20Filled"
     case .mailCheckmark20Regular: return ".mailCheckmark20Regular"
     case .mailCheckmark24Filled: return ".mailCheckmark24Filled"
+    default: break }
+    switch self {
     case .mailCheckmark24Regular: return ".mailCheckmark24Regular"
     case .mailClock16Color: return ".mailClock16Color"
     case .mailClock16Filled: return ".mailClock16Filled"
@@ -52994,8 +54077,6 @@ import Foundation
     case .mailError20Regular: return ".mailError20Regular"
     case .mailError24Filled: return ".mailError24Filled"
     case .mailError24Regular: return ".mailError24Regular"
-    default: break }
-    switch self {
     case .mailFishHook16Filled: return ".mailFishHook16Filled"
     case .mailFishHook16Regular: return ".mailFishHook16Regular"
     case .mailFishHook20Filled: return ".mailFishHook20Filled"
@@ -53013,6 +54094,7 @@ import Foundation
     case .mailInbox20Filled: return ".mailInbox20Filled"
     case .mailInbox20Regular: return ".mailInbox20Regular"
     case .mailInbox24Filled: return ".mailInbox24Filled"
+    case .mailInbox24Light: return ".mailInbox24Light"
     case .mailInbox24Regular: return ".mailInbox24Regular"
     case .mailInbox28Filled: return ".mailInbox28Filled"
     case .mailInbox28Regular: return ".mailInbox28Regular"
@@ -53048,6 +54130,8 @@ import Foundation
     case .mailInboxCheckmark16Regular: return ".mailInboxCheckmark16Regular"
     case .mailInboxCheckmark20Filled: return ".mailInboxCheckmark20Filled"
     case .mailInboxCheckmark20Regular: return ".mailInboxCheckmark20Regular"
+    default: break }
+    switch self {
     case .mailInboxCheckmark24Filled: return ".mailInboxCheckmark24Filled"
     case .mailInboxCheckmark24Regular: return ".mailInboxCheckmark24Regular"
     case .mailInboxCheckmark28Filled: return ".mailInboxCheckmark28Filled"
@@ -53096,8 +54180,6 @@ import Foundation
     case .mailMultiple28Filled: return ".mailMultiple28Filled"
     case .mailMultiple28Regular: return ".mailMultiple28Regular"
     case .mailMultiple32Color: return ".mailMultiple32Color"
-    default: break }
-    switch self {
     case .mailMultiple32Filled: return ".mailMultiple32Filled"
     case .mailMultiple32Light: return ".mailMultiple32Light"
     case .mailMultiple32Regular: return ".mailMultiple32Regular"
@@ -53113,6 +54195,11 @@ import Foundation
     case .mailOpenPerson20Regular: return ".mailOpenPerson20Regular"
     case .mailOpenPerson24Filled: return ".mailOpenPerson24Filled"
     case .mailOpenPerson24Regular: return ".mailOpenPerson24Regular"
+    case .mailOpenPerson28Filled: return ".mailOpenPerson28Filled"
+    case .mailOpenPerson28Regular: return ".mailOpenPerson28Regular"
+    case .mailOpenPerson32Filled: return ".mailOpenPerson32Filled"
+    case .mailOpenPerson32Light: return ".mailOpenPerson32Light"
+    case .mailOpenPerson32Regular: return ".mailOpenPerson32Regular"
     case .mailPause16Filled: return ".mailPause16Filled"
     case .mailPause16Regular: return ".mailPause16Regular"
     case .mailPause20Filled: return ".mailPause20Filled"
@@ -53145,6 +54232,8 @@ import Foundation
     case .mailReadBriefcase48Filled: return ".mailReadBriefcase48Filled"
     case .mailReadBriefcase48Regular: return ".mailReadBriefcase48Regular"
     case .mailReadMultiple16Filled: return ".mailReadMultiple16Filled"
+    default: break }
+    switch self {
     case .mailReadMultiple16Regular: return ".mailReadMultiple16Regular"
     case .mailReadMultiple20Filled: return ".mailReadMultiple20Filled"
     case .mailReadMultiple20Regular: return ".mailReadMultiple20Regular"
@@ -53166,6 +54255,8 @@ import Foundation
     case .mailSettings16Regular: return ".mailSettings16Regular"
     case .mailSettings20Filled: return ".mailSettings20Filled"
     case .mailSettings20Regular: return ".mailSettings20Regular"
+    case .mailSettings24Filled: return ".mailSettings24Filled"
+    case .mailSettings24Regular: return ".mailSettings24Regular"
     case .mailSettings28Filled: return ".mailSettings28Filled"
     case .mailSettings28Regular: return ".mailSettings28Regular"
     case .mailSettings32Filled: return ".mailSettings32Filled"
@@ -53198,8 +54289,6 @@ import Foundation
     case .mailUnread24Regular: return ".mailUnread24Regular"
     case .mailUnread28Filled: return ".mailUnread28Filled"
     case .mailUnread28Regular: return ".mailUnread28Regular"
-    default: break }
-    switch self {
     case .mailUnread32Filled: return ".mailUnread32Filled"
     case .mailUnread32Light: return ".mailUnread32Light"
     case .mailUnread32Regular: return ".mailUnread32Regular"
@@ -53245,6 +54334,8 @@ import Foundation
     case .matchAppLayout20Filled: return ".matchAppLayout20Filled"
     case .matchAppLayout20Regular: return ".matchAppLayout20Regular"
     case .matchAppLayout24Filled: return ".matchAppLayout24Filled"
+    default: break }
+    switch self {
     case .matchAppLayout24Regular: return ".matchAppLayout24Regular"
     case .mathFormatLinear20Filled: return ".mathFormatLinear20Filled"
     case .mathFormatLinear20Regular: return ".mathFormatLinear20Regular"
@@ -53300,8 +54391,6 @@ import Foundation
     case .meetNow16Regular: return ".meetNow16Regular"
     case .meetNow20Filled: return ".meetNow20Filled"
     case .meetNow20Regular: return ".meetNow20Regular"
-    default: break }
-    switch self {
     case .meetNow24Filled: return ".meetNow24Filled"
     case .meetNow24Regular: return ".meetNow24Regular"
     case .meetNow28Filled: return ".meetNow28Filled"
@@ -53347,6 +54436,8 @@ import Foundation
     case .megaphoneOff20Regular: return ".megaphoneOff20Regular"
     case .megaphoneOff24Filled: return ".megaphoneOff24Filled"
     case .megaphoneOff24Regular: return ".megaphoneOff24Regular"
+    default: break }
+    switch self {
     case .megaphoneOff28Filled: return ".megaphoneOff28Filled"
     case .megaphoneOff28Regular: return ".megaphoneOff28Regular"
     case .memory16Filled: return ".memory16Filled"
@@ -53402,8 +54493,6 @@ import Foundation
     case .micLink24Filled: return ".micLink24Filled"
     case .micLink24Regular: return ".micLink24Regular"
     case .micLink28Filled: return ".micLink28Filled"
-    default: break }
-    switch self {
     case .micLink28Regular: return ".micLink28Regular"
     case .micLink32Filled: return ".micLink32Filled"
     case .micLink32Regular: return ".micLink32Regular"
@@ -53449,6 +54538,8 @@ import Foundation
     case .micPulseOff16Regular: return ".micPulseOff16Regular"
     case .micPulseOff20Filled: return ".micPulseOff20Filled"
     case .micPulseOff20Regular: return ".micPulseOff20Regular"
+    default: break }
+    switch self {
     case .micPulseOff24Filled: return ".micPulseOff24Filled"
     case .micPulseOff24Regular: return ".micPulseOff24Regular"
     case .micPulseOff28Filled: return ".micPulseOff28Filled"
@@ -53504,8 +54595,6 @@ import Foundation
     case .microphoneChat32Filled: return ".microphoneChat32Filled"
     case .microphoneChat32Regular: return ".microphoneChat32Regular"
     case .microphoneChat48Filled: return ".microphoneChat48Filled"
-    default: break }
-    switch self {
     case .microphoneChat48Regular: return ".microphoneChat48Regular"
     case .microscope20Filled: return ".microscope20Filled"
     case .microscope20Regular: return ".microscope20Regular"
@@ -53551,6 +54640,8 @@ import Foundation
     case .molecule20Color: return ".molecule20Color"
     case .molecule20Filled: return ".molecule20Filled"
     case .molecule20Regular: return ".molecule20Regular"
+    default: break }
+    switch self {
     case .molecule24Color: return ".molecule24Color"
     case .molecule24Filled: return ".molecule24Filled"
     case .molecule24Regular: return ".molecule24Regular"
@@ -53606,8 +54697,6 @@ import Foundation
     case .moreCircle32Regular: return ".moreCircle32Regular"
     case .moreCircle48Filled: return ".moreCircle48Filled"
     case .moreCircle48Regular: return ".moreCircle48Regular"
-    default: break }
-    switch self {
     case .moreHorizontal16Filled: return ".moreHorizontal16Filled"
     case .moreHorizontal16Regular: return ".moreHorizontal16Regular"
     case .moreHorizontal20Filled: return ".moreHorizontal20Filled"
@@ -53653,6 +54742,8 @@ import Foundation
     case .moviesAndTv16Filled: return ".moviesAndTv16Filled"
     case .moviesAndTv16Regular: return ".moviesAndTv16Regular"
     case .moviesAndTv20Filled: return ".moviesAndTv20Filled"
+    default: break }
+    switch self {
     case .moviesAndTv20Regular: return ".moviesAndTv20Regular"
     case .moviesAndTv24Filled: return ".moviesAndTv24Filled"
     case .moviesAndTv24Regular: return ".moviesAndTv24Regular"
@@ -53708,8 +54799,6 @@ import Foundation
     case .multiplier2X48Regular: return ".multiplier2X48Regular"
     case .multiplier5X20Filled: return ".multiplier5X20Filled"
     case .multiplier5X20Regular: return ".multiplier5X20Regular"
-    default: break }
-    switch self {
     case .multiplier5X24Filled: return ".multiplier5X24Filled"
     case .multiplier5X24Regular: return ".multiplier5X24Regular"
     case .multiplier5X28Filled: return ".multiplier5X28Filled"
@@ -53755,6 +54844,8 @@ import Foundation
     case .myLocation24Filled: return ".myLocation24Filled"
     case .myLocation24Regular: return ".myLocation24Regular"
     case .navigation16Filled: return ".navigation16Filled"
+    default: break }
+    switch self {
     case .navigation16Regular: return ".navigation16Regular"
     case .navigation20Filled: return ".navigation20Filled"
     case .navigation20Regular: return ".navigation20Regular"
@@ -53810,8 +54901,6 @@ import Foundation
     case .news24Filled: return ".news24Filled"
     case .news24Regular: return ".news24Regular"
     case .news28Color: return ".news28Color"
-    default: break }
-    switch self {
     case .news28Filled: return ".news28Filled"
     case .news28Regular: return ".news28Regular"
     case .next16Filled: return ".next16Filled"
@@ -53855,6 +54944,12 @@ import Foundation
     case .noteEdit20Regular: return ".noteEdit20Regular"
     case .noteEdit24Filled: return ".noteEdit24Filled"
     case .noteEdit24Regular: return ".noteEdit24Regular"
+    case .notePeople16Filled: return ".notePeople16Filled"
+    case .notePeople16Regular: return ".notePeople16Regular"
+    default: break }
+    switch self {
+    case .notePeople20Filled: return ".notePeople20Filled"
+    case .notePeople20Regular: return ".notePeople20Regular"
     case .notePin16Filled: return ".notePin16Filled"
     case .notePin16Regular: return ".notePin16Regular"
     case .notePin20Filled: return ".notePin20Filled"
@@ -53887,6 +54982,10 @@ import Foundation
     case .notebookLightning20Regular: return ".notebookLightning20Regular"
     case .notebookLightning24Filled: return ".notebookLightning24Filled"
     case .notebookLightning24Regular: return ".notebookLightning24Regular"
+    case .notebookPeople16Filled: return ".notebookPeople16Filled"
+    case .notebookPeople16Regular: return ".notebookPeople16Regular"
+    case .notebookPeople20Filled: return ".notebookPeople20Filled"
+    case .notebookPeople20Regular: return ".notebookPeople20Regular"
     case .notebookQuestionMark20Color: return ".notebookQuestionMark20Color"
     case .notebookQuestionMark20Filled: return ".notebookQuestionMark20Filled"
     case .notebookQuestionMark20Regular: return ".notebookQuestionMark20Regular"
@@ -53912,8 +55011,6 @@ import Foundation
     case .notepad12Filled: return ".notepad12Filled"
     case .notepad12Regular: return ".notepad12Regular"
     case .notepad16Filled: return ".notepad16Filled"
-    default: break }
-    switch self {
     case .notepad16Regular: return ".notepad16Regular"
     case .notepad20Filled: return ".notepad20Filled"
     case .notepad20Regular: return ".notepad20Regular"
@@ -53951,6 +55048,8 @@ import Foundation
     case .notepadPersonOff28Regular: return ".notepadPersonOff28Regular"
     case .notepadPersonOff32Filled: return ".notepadPersonOff32Filled"
     case .notepadPersonOff32Regular: return ".notepadPersonOff32Regular"
+    default: break }
+    switch self {
     case .notepadPersonOff48Filled: return ".notepadPersonOff48Filled"
     case .notepadPersonOff48Regular: return ".notepadPersonOff48Regular"
     case .notepadSparkle16Filled: return ".notepadSparkle16Filled"
@@ -54014,8 +55113,6 @@ import Foundation
     case .numberCircle416Filled: return ".numberCircle416Filled"
     case .numberCircle416Regular: return ".numberCircle416Regular"
     case .numberCircle420Filled: return ".numberCircle420Filled"
-    default: break }
-    switch self {
     case .numberCircle420Regular: return ".numberCircle420Regular"
     case .numberCircle424Filled: return ".numberCircle424Filled"
     case .numberCircle424Regular: return ".numberCircle424Regular"
@@ -54053,6 +55150,8 @@ import Foundation
     case .numberCircle716Regular: return ".numberCircle716Regular"
     case .numberCircle720Filled: return ".numberCircle720Filled"
     case .numberCircle720Regular: return ".numberCircle720Regular"
+    default: break }
+    switch self {
     case .numberCircle724Filled: return ".numberCircle724Filled"
     case .numberCircle724Regular: return ".numberCircle724Regular"
     case .numberCircle728Filled: return ".numberCircle728Filled"
@@ -54116,8 +55215,6 @@ import Foundation
     case .numberSymbolSquare32Color: return ".numberSymbolSquare32Color"
     case .numberSymbolSquare32Filled: return ".numberSymbolSquare32Filled"
     case .numberSymbolSquare32Regular: return ".numberSymbolSquare32Regular"
-    default: break }
-    switch self {
     case .omega16Filled: return ".omega16Filled"
     case .omega16Regular: return ".omega16Regular"
     case .omega20Filled: return ".omega20Filled"
@@ -54143,6 +55240,10 @@ import Foundation
     case .open32Regular: return ".open32Regular"
     case .open48Filled: return ".open48Filled"
     case .open48Regular: return ".open48Regular"
+    case .openDialog12Filled: return ".openDialog12Filled"
+    case .openDialog12Regular: return ".openDialog12Regular"
+    case .openDialog16Filled: return ".openDialog16Filled"
+    case .openDialog16Regular: return ".openDialog16Regular"
     case .openFolder16Filled: return ".openFolder16Filled"
     case .openFolder16Regular: return ".openFolder16Regular"
     case .openFolder20Filled: return ".openFolder20Filled"
@@ -54151,6 +55252,8 @@ import Foundation
     case .openFolder24Regular: return ".openFolder24Regular"
     case .openFolder28Filled: return ".openFolder28Filled"
     case .openFolder28Regular: return ".openFolder28Regular"
+    default: break }
+    switch self {
     case .openFolder48Filled: return ".openFolder48Filled"
     case .openFolder48Regular: return ".openFolder48Regular"
     case .openOff16Filled: return ".openOff16Filled"
@@ -54218,8 +55321,6 @@ import Foundation
     case .organizationAdd24Regular: return ".organizationAdd24Regular"
     case .organizationHorizontal16Filled: return ".organizationHorizontal16Filled"
     case .organizationHorizontal16Regular: return ".organizationHorizontal16Regular"
-    default: break }
-    switch self {
     case .organizationHorizontal20Filled: return ".organizationHorizontal20Filled"
     case .organizationHorizontal20Regular: return ".organizationHorizontal20Regular"
     case .organizationHorizontal24Filled: return ".organizationHorizontal24Filled"
@@ -54253,6 +55354,8 @@ import Foundation
     case .oven48Filled: return ".oven48Filled"
     case .oven48Regular: return ".oven48Regular"
     case .paddingDown20Filled: return ".paddingDown20Filled"
+    default: break }
+    switch self {
     case .paddingDown20Regular: return ".paddingDown20Regular"
     case .paddingDown24Filled: return ".paddingDown24Filled"
     case .paddingDown24Regular: return ".paddingDown24Regular"
@@ -54320,8 +55423,6 @@ import Foundation
     case .paintBucket20Regular: return ".paintBucket20Regular"
     case .paintBucket24Filled: return ".paintBucket24Filled"
     case .paintBucket24Regular: return ".paintBucket24Regular"
-    default: break }
-    switch self {
     case .paintBucketBrush16Filled: return ".paintBucketBrush16Filled"
     case .paintBucketBrush16Regular: return ".paintBucketBrush16Regular"
     case .paintBucketBrush20Filled: return ".paintBucketBrush20Filled"
@@ -54355,6 +55456,8 @@ import Foundation
     case .panelLeft48Filled: return ".panelLeft48Filled"
     case .panelLeft48Regular: return ".panelLeft48Regular"
     case .panelLeftAdd16Filled: return ".panelLeftAdd16Filled"
+    default: break }
+    switch self {
     case .panelLeftAdd16Regular: return ".panelLeftAdd16Regular"
     case .panelLeftAdd20Filled: return ".panelLeftAdd20Filled"
     case .panelLeftAdd20Regular: return ".panelLeftAdd20Regular"
@@ -54422,8 +55525,6 @@ import Foundation
     case .panelLeftHeaderKey24Filled: return ".panelLeftHeaderKey24Filled"
     case .panelLeftHeaderKey24Regular: return ".panelLeftHeaderKey24Regular"
     case .panelLeftKey16Filled: return ".panelLeftKey16Filled"
-    default: break }
-    switch self {
     case .panelLeftKey16Regular: return ".panelLeftKey16Regular"
     case .panelLeftKey20Filled: return ".panelLeftKey20Filled"
     case .panelLeftKey20Regular: return ".panelLeftKey20Regular"
@@ -54457,6 +55558,8 @@ import Foundation
     case .panelLeftTextAdd48Regular: return ".panelLeftTextAdd48Regular"
     case .panelLeftTextDismiss16Filled: return ".panelLeftTextDismiss16Filled"
     case .panelLeftTextDismiss16Regular: return ".panelLeftTextDismiss16Regular"
+    default: break }
+    switch self {
     case .panelLeftTextDismiss20Filled: return ".panelLeftTextDismiss20Filled"
     case .panelLeftTextDismiss20Regular: return ".panelLeftTextDismiss20Regular"
     case .panelLeftTextDismiss24Filled: return ".panelLeftTextDismiss24Filled"
@@ -54511,6 +55614,12 @@ import Foundation
     case .panelRightGallery28Regular: return ".panelRightGallery28Regular"
     case .panelSeparateWindow20Filled: return ".panelSeparateWindow20Filled"
     case .panelSeparateWindow20Regular: return ".panelSeparateWindow20Regular"
+    case .panelSquareRightText16Filled: return ".panelSquareRightText16Filled"
+    case .panelSquareRightText16Regular: return ".panelSquareRightText16Regular"
+    case .panelSquareRightText20Filled: return ".panelSquareRightText20Filled"
+    case .panelSquareRightText20Regular: return ".panelSquareRightText20Regular"
+    case .panelSquareRightText24Filled: return ".panelSquareRightText24Filled"
+    case .panelSquareRightText24Regular: return ".panelSquareRightText24Regular"
     case .panelTopContract20Filled: return ".panelTopContract20Filled"
     case .panelTopContract20Regular: return ".panelTopContract20Regular"
     case .panelTopExpand20Filled: return ".panelTopExpand20Filled"
@@ -54524,8 +55633,6 @@ import Foundation
     case .panelTopGallery28Filled: return ".panelTopGallery28Filled"
     case .panelTopGallery28Regular: return ".panelTopGallery28Regular"
     case .password16Filled: return ".password16Filled"
-    default: break }
-    switch self {
     case .password16Regular: return ".password16Regular"
     case .password20Filled: return ".password20Filled"
     case .password20Regular: return ".password20Regular"
@@ -54553,6 +55660,8 @@ import Foundation
     case .patient20Filled: return ".patient20Filled"
     case .patient20Regular: return ".patient20Regular"
     case .patient24Color: return ".patient24Color"
+    default: break }
+    switch self {
     case .patient24Filled: return ".patient24Filled"
     case .patient24Regular: return ".patient24Regular"
     case .patient32Color: return ".patient32Color"
@@ -54626,8 +55735,6 @@ import Foundation
     case .pen16Regular: return ".pen16Regular"
     case .pen20Filled: return ".pen20Filled"
     case .pen20Regular: return ".pen20Regular"
-    default: break }
-    switch self {
     case .pen24Filled: return ".pen24Filled"
     case .pen24Regular: return ".pen24Regular"
     case .pen28Filled: return ".pen28Filled"
@@ -54655,6 +55762,8 @@ import Foundation
     case .penOff24Filled: return ".penOff24Filled"
     case .penOff24Regular: return ".penOff24Regular"
     case .penOff28Filled: return ".penOff28Filled"
+    default: break }
+    switch self {
     case .penOff28Regular: return ".penOff28Regular"
     case .penOff32Filled: return ".penOff32Filled"
     case .penOff32Regular: return ".penOff32Regular"
@@ -54728,8 +55837,6 @@ import Foundation
     case .peopleAdd16Regular: return ".peopleAdd16Regular"
     case .peopleAdd20Color: return ".peopleAdd20Color"
     case .peopleAdd20Filled: return ".peopleAdd20Filled"
-    default: break }
-    switch self {
     case .peopleAdd20Regular: return ".peopleAdd20Regular"
     case .peopleAdd24Color: return ".peopleAdd24Color"
     case .peopleAdd24Filled: return ".peopleAdd24Filled"
@@ -54757,6 +55864,8 @@ import Foundation
     case .peopleChat16Regular: return ".peopleChat16Regular"
     case .peopleChat20Color: return ".peopleChat20Color"
     case .peopleChat20Filled: return ".peopleChat20Filled"
+    default: break }
+    switch self {
     case .peopleChat20Regular: return ".peopleChat20Regular"
     case .peopleChat24Color: return ".peopleChat24Color"
     case .peopleChat24Filled: return ".peopleChat24Filled"
@@ -54830,8 +55939,6 @@ import Foundation
     case .peopleError16Filled: return ".peopleError16Filled"
     case .peopleError16Regular: return ".peopleError16Regular"
     case .peopleError20Filled: return ".peopleError20Filled"
-    default: break }
-    switch self {
     case .peopleError20Regular: return ".peopleError20Regular"
     case .peopleError24Filled: return ".peopleError24Filled"
     case .peopleError24Regular: return ".peopleError24Regular"
@@ -54859,6 +55966,8 @@ import Foundation
     case .peopleInterwoven28Color: return ".peopleInterwoven28Color"
     case .peopleInterwoven28Filled: return ".peopleInterwoven28Filled"
     case .peopleInterwoven28Regular: return ".peopleInterwoven28Regular"
+    default: break }
+    switch self {
     case .peopleInterwoven32Color: return ".peopleInterwoven32Color"
     case .peopleInterwoven32Filled: return ".peopleInterwoven32Filled"
     case .peopleInterwoven32Regular: return ".peopleInterwoven32Regular"
@@ -54932,8 +56041,6 @@ import Foundation
     case .peopleSearch24Regular: return ".peopleSearch24Regular"
     case .peopleSettings20Filled: return ".peopleSettings20Filled"
     case .peopleSettings20Regular: return ".peopleSettings20Regular"
-    default: break }
-    switch self {
     case .peopleSettings24Filled: return ".peopleSettings24Filled"
     case .peopleSettings24Regular: return ".peopleSettings24Regular"
     case .peopleSettings28Filled: return ".peopleSettings28Filled"
@@ -54961,6 +56068,8 @@ import Foundation
     case .peopleSubtract32Regular: return ".peopleSubtract32Regular"
     case .peopleSwap16Filled: return ".peopleSwap16Filled"
     case .peopleSwap16Regular: return ".peopleSwap16Regular"
+    default: break }
+    switch self {
     case .peopleSwap20Filled: return ".peopleSwap20Filled"
     case .peopleSwap20Regular: return ".peopleSwap20Regular"
     case .peopleSwap24Filled: return ".peopleSwap24Filled"
@@ -55034,8 +56143,6 @@ import Foundation
     case .person24Color: return ".person24Color"
     case .person24Filled: return ".person24Filled"
     case .person24Regular: return ".person24Regular"
-    default: break }
-    switch self {
     case .person28Color: return ".person28Color"
     case .person28Filled: return ".person28Filled"
     case .person28Regular: return ".person28Regular"
@@ -55063,6 +56170,8 @@ import Foundation
     case .personAdd16Filled: return ".personAdd16Filled"
     case .personAdd16Regular: return ".personAdd16Regular"
     case .personAdd20Color: return ".personAdd20Color"
+    default: break }
+    switch self {
     case .personAdd20Filled: return ".personAdd20Filled"
     case .personAdd20Regular: return ".personAdd20Regular"
     case .personAdd24Color: return ".personAdd24Color"
@@ -55136,8 +56245,6 @@ import Foundation
     case .personBoard20Regular: return ".personBoard20Regular"
     case .personBoard24Filled: return ".personBoard24Filled"
     case .personBoard24Regular: return ".personBoard24Regular"
-    default: break }
-    switch self {
     case .personBoard28Filled: return ".personBoard28Filled"
     case .personBoard28Regular: return ".personBoard28Regular"
     case .personBoard32Filled: return ".personBoard32Filled"
@@ -55165,6 +56272,8 @@ import Foundation
     case .personCall24Filled: return ".personCall24Filled"
     case .personCall24Regular: return ".personCall24Regular"
     case .personChat16Filled: return ".personChat16Filled"
+    default: break }
+    switch self {
     case .personChat16Regular: return ".personChat16Regular"
     case .personChat20Filled: return ".personChat20Filled"
     case .personChat20Regular: return ".personChat20Regular"
@@ -55238,8 +56347,6 @@ import Foundation
     case .personFeedback28Filled: return ".personFeedback28Filled"
     case .personFeedback28Regular: return ".personFeedback28Regular"
     case .personFeedback32Color: return ".personFeedback32Color"
-    default: break }
-    switch self {
     case .personFeedback32Filled: return ".personFeedback32Filled"
     case .personFeedback32Light: return ".personFeedback32Light"
     case .personFeedback32Regular: return ".personFeedback32Regular"
@@ -55267,6 +56374,8 @@ import Foundation
     case .personHeart28Color: return ".personHeart28Color"
     case .personHeart28Filled: return ".personHeart28Filled"
     case .personHeart28Regular: return ".personHeart28Regular"
+    default: break }
+    switch self {
     case .personHeart32Color: return ".personHeart32Color"
     case .personHeart32Filled: return ".personHeart32Filled"
     case .personHeart32Regular: return ".personHeart32Regular"
@@ -55340,8 +56449,6 @@ import Foundation
     case .personMail32Light: return ".personMail32Light"
     case .personMail32Regular: return ".personMail32Regular"
     case .personMail48Filled: return ".personMail48Filled"
-    default: break }
-    switch self {
     case .personMail48Regular: return ".personMail48Regular"
     case .personMoney20Filled: return ".personMoney20Filled"
     case .personMoney20Regular: return ".personMoney20Regular"
@@ -55369,6 +56476,8 @@ import Foundation
     case .personPhone24Regular: return ".personPhone24Regular"
     case .personPill20Filled: return ".personPill20Filled"
     case .personPill20Regular: return ".personPill20Regular"
+    default: break }
+    switch self {
     case .personPill24Filled: return ".personPill24Filled"
     case .personPill24Regular: return ".personPill24Regular"
     case .personProhibited16Filled: return ".personProhibited16Filled"
@@ -55442,8 +56551,6 @@ import Foundation
     case .personSquare32Regular: return ".personSquare32Regular"
     case .personSquareAdd16Filled: return ".personSquareAdd16Filled"
     case .personSquareAdd16Regular: return ".personSquareAdd16Regular"
-    default: break }
-    switch self {
     case .personSquareAdd20Filled: return ".personSquareAdd20Filled"
     case .personSquareAdd20Regular: return ".personSquareAdd20Regular"
     case .personSquareAdd24Filled: return ".personSquareAdd24Filled"
@@ -55471,6 +56578,8 @@ import Foundation
     case .personStar48Filled: return ".personStar48Filled"
     case .personStar48Regular: return ".personStar48Regular"
     case .personStarburst16Color: return ".personStarburst16Color"
+    default: break }
+    switch self {
     case .personStarburst16Filled: return ".personStarburst16Filled"
     case .personStarburst16Regular: return ".personStarburst16Regular"
     case .personStarburst20Color: return ".personStarburst20Color"
@@ -55544,8 +56653,6 @@ import Foundation
     case .personTentative24Regular: return ".personTentative24Regular"
     case .personTentative32Color: return ".personTentative32Color"
     case .personTentative32Filled: return ".personTentative32Filled"
-    default: break }
-    switch self {
     case .personTentative32Regular: return ".personTentative32Regular"
     case .personVoice16Filled: return ".personVoice16Filled"
     case .personVoice16Regular: return ".personVoice16Regular"
@@ -55573,6 +56680,8 @@ import Foundation
     case .personWarning24Filled: return ".personWarning24Filled"
     case .personWarning24Regular: return ".personWarning24Regular"
     case .personWarning28Color: return ".personWarning28Color"
+    default: break }
+    switch self {
     case .personWarning28Filled: return ".personWarning28Filled"
     case .personWarning28Regular: return ".personWarning28Regular"
     case .personWarning32Color: return ".personWarning32Color"
@@ -55646,8 +56755,6 @@ import Foundation
     case .phoneDismiss20Regular: return ".phoneDismiss20Regular"
     case .phoneDismiss24Filled: return ".phoneDismiss24Filled"
     case .phoneDismiss24Regular: return ".phoneDismiss24Regular"
-    default: break }
-    switch self {
     case .phoneEdit20Filled: return ".phoneEdit20Filled"
     case .phoneEdit20Regular: return ".phoneEdit20Regular"
     case .phoneEdit24Filled: return ".phoneEdit24Filled"
@@ -55675,6 +56782,8 @@ import Foundation
     case .phoneLaptop20Filled: return ".phoneLaptop20Filled"
     case .phoneLaptop20Regular: return ".phoneLaptop20Regular"
     case .phoneLaptop24Color: return ".phoneLaptop24Color"
+    default: break }
+    switch self {
     case .phoneLaptop24Filled: return ".phoneLaptop24Filled"
     case .phoneLaptop24Regular: return ".phoneLaptop24Regular"
     case .phoneLaptop32Color: return ".phoneLaptop32Color"
@@ -55748,8 +56857,6 @@ import Foundation
     case .phoneUpdateCheckmark20Regular: return ".phoneUpdateCheckmark20Regular"
     case .phoneUpdateCheckmark24Filled: return ".phoneUpdateCheckmark24Filled"
     case .phoneUpdateCheckmark24Regular: return ".phoneUpdateCheckmark24Regular"
-    default: break }
-    switch self {
     case .phoneVerticalScroll20Filled: return ".phoneVerticalScroll20Filled"
     case .phoneVerticalScroll20Regular: return ".phoneVerticalScroll20Regular"
     case .phoneVerticalScroll24Filled: return ".phoneVerticalScroll24Filled"
@@ -55777,6 +56884,8 @@ import Foundation
     case .pictureInPicture32Filled: return ".pictureInPicture32Filled"
     case .pictureInPicture32Light: return ".pictureInPicture32Light"
     case .pictureInPicture32Regular: return ".pictureInPicture32Regular"
+    default: break }
+    switch self {
     case .pictureInPictureEnter16Filled: return ".pictureInPictureEnter16Filled"
     case .pictureInPictureEnter16Regular: return ".pictureInPictureEnter16Regular"
     case .pictureInPictureEnter20Filled: return ".pictureInPictureEnter20Filled"
@@ -55850,8 +56959,6 @@ import Foundation
     case .pipelinePlay20Filled: return ".pipelinePlay20Filled"
     case .pipelinePlay20Regular: return ".pipelinePlay20Regular"
     case .pivot16Filled: return ".pivot16Filled"
-    default: break }
-    switch self {
     case .pivot16Regular: return ".pivot16Regular"
     case .pivot20Filled: return ".pivot20Filled"
     case .pivot20Regular: return ".pivot20Regular"
@@ -55879,6 +56986,8 @@ import Foundation
     case .plantGrass24Regular: return ".plantGrass24Regular"
     case .plantGrass28Filled: return ".plantGrass28Filled"
     case .plantGrass28Regular: return ".plantGrass28Regular"
+    default: break }
+    switch self {
     case .plantRagweed20Filled: return ".plantRagweed20Filled"
     case .plantRagweed20Regular: return ".plantRagweed20Regular"
     case .plantRagweed24Filled: return ".plantRagweed24Filled"
@@ -55952,8 +57061,6 @@ import Foundation
     case .plugConnectedSettings24Filled: return ".plugConnectedSettings24Filled"
     case .plugConnectedSettings24Regular: return ".plugConnectedSettings24Regular"
     case .plugDisconnected16Filled: return ".plugDisconnected16Filled"
-    default: break }
-    switch self {
     case .plugDisconnected16Regular: return ".plugDisconnected16Regular"
     case .plugDisconnected20Filled: return ".plugDisconnected20Filled"
     case .plugDisconnected20Regular: return ".plugDisconnected20Regular"
@@ -55981,6 +57088,8 @@ import Foundation
     case .poll20Color: return ".poll20Color"
     case .poll20Filled: return ".poll20Filled"
     case .poll20Regular: return ".poll20Regular"
+    default: break }
+    switch self {
     case .poll24Color: return ".poll24Color"
     case .poll24Filled: return ".poll24Filled"
     case .poll24Regular: return ".poll24Regular"
@@ -56054,8 +57163,6 @@ import Foundation
     case .premium20Color: return ".premium20Color"
     case .premium20Filled: return ".premium20Filled"
     case .premium20Regular: return ".premium20Regular"
-    default: break }
-    switch self {
     case .premium24Color: return ".premium24Color"
     case .premium24Filled: return ".premium24Filled"
     case .premium24Regular: return ".premium24Regular"
@@ -56083,6 +57190,8 @@ import Foundation
     case .presenceAvailable24Regular: return ".presenceAvailable24Regular"
     case .presenceAway10Filled: return ".presenceAway10Filled"
     case .presenceAway10Regular: return ".presenceAway10Regular"
+    default: break }
+    switch self {
     case .presenceAway12Filled: return ".presenceAway12Filled"
     case .presenceAway12Regular: return ".presenceAway12Regular"
     case .presenceAway16Filled: return ".presenceAway16Filled"
@@ -56156,8 +57265,6 @@ import Foundation
     case .previewLink24Regular: return ".previewLink24Regular"
     case .previewLink28Filled: return ".previewLink28Filled"
     case .previewLink28Regular: return ".previewLink28Regular"
-    default: break }
-    switch self {
     case .previewLink32Filled: return ".previewLink32Filled"
     case .previewLink32Light: return ".previewLink32Light"
     case .previewLink32Regular: return ".previewLink32Regular"
@@ -56185,6 +57292,8 @@ import Foundation
     case .print24Regular: return ".print24Regular"
     case .print28Filled: return ".print28Filled"
     case .print28Regular: return ".print28Regular"
+    default: break }
+    switch self {
     case .print32Filled: return ".print32Filled"
     case .print32Light: return ".print32Light"
     case .print32Regular: return ".print32Regular"
@@ -56258,8 +57367,6 @@ import Foundation
     case .projectionScreenTextSparkle20Regular: return ".projectionScreenTextSparkle20Regular"
     case .prompt16Filled: return ".prompt16Filled"
     case .prompt16Regular: return ".prompt16Regular"
-    default: break }
-    switch self {
     case .prompt20Filled: return ".prompt20Filled"
     case .prompt20Regular: return ".prompt20Regular"
     case .prompt24Filled: return ".prompt24Filled"
@@ -56287,6 +57394,8 @@ import Foundation
     case .pulseSquare20Filled: return ".pulseSquare20Filled"
     case .pulseSquare20Regular: return ".pulseSquare20Regular"
     case .pulseSquare24Filled: return ".pulseSquare24Filled"
+    default: break }
+    switch self {
     case .pulseSquare24Regular: return ".pulseSquare24Regular"
     case .puzzleCube16Filled: return ".puzzleCube16Filled"
     case .puzzleCube16Regular: return ".puzzleCube16Regular"
@@ -56360,8 +57469,6 @@ import Foundation
     case .questionCircle16Regular: return ".questionCircle16Regular"
     case .questionCircle20Color: return ".questionCircle20Color"
     case .questionCircle20Filled: return ".questionCircle20Filled"
-    default: break }
-    switch self {
     case .questionCircle20Regular: return ".questionCircle20Regular"
     case .questionCircle24Color: return ".questionCircle24Color"
     case .questionCircle24Filled: return ".questionCircle24Filled"
@@ -56389,6 +57496,8 @@ import Foundation
     case .quizNew24Regular: return ".quizNew24Regular"
     case .quizNew28Filled: return ".quizNew28Filled"
     case .quizNew28Regular: return ".quizNew28Regular"
+    default: break }
+    switch self {
     case .quizNew48Filled: return ".quizNew48Filled"
     case .quizNew48Regular: return ".quizNew48Regular"
     case .radar20Filled: return ".radar20Filled"
@@ -56462,8 +57571,6 @@ import Foundation
     case .readingList28Regular: return ".readingList28Regular"
     case .readingListAdd16Filled: return ".readingListAdd16Filled"
     case .readingListAdd16Regular: return ".readingListAdd16Regular"
-    default: break }
-    switch self {
     case .readingListAdd20Filled: return ".readingListAdd20Filled"
     case .readingListAdd20Regular: return ".readingListAdd20Regular"
     case .readingListAdd24Filled: return ".readingListAdd24Filled"
@@ -56491,6 +57598,8 @@ import Foundation
     case .receipt28Filled: return ".receipt28Filled"
     case .receipt28Regular: return ".receipt28Regular"
     case .receipt32Color: return ".receipt32Color"
+    default: break }
+    switch self {
     case .receipt32Filled: return ".receipt32Filled"
     case .receipt32Regular: return ".receipt32Regular"
     case .receipt48Filled: return ".receipt48Filled"
@@ -56564,8 +57673,6 @@ import Foundation
     case .rectangleLandscape28Filled: return ".rectangleLandscape28Filled"
     case .rectangleLandscape28Regular: return ".rectangleLandscape28Regular"
     case .rectangleLandscape32Filled: return ".rectangleLandscape32Filled"
-    default: break }
-    switch self {
     case .rectangleLandscape32Light: return ".rectangleLandscape32Light"
     case .rectangleLandscape32Regular: return ".rectangleLandscape32Regular"
     case .rectangleLandscape48Filled: return ".rectangleLandscape48Filled"
@@ -56593,6 +57700,8 @@ import Foundation
     case .rectangleLandscapeSparkle32Filled: return ".rectangleLandscapeSparkle32Filled"
     case .rectangleLandscapeSparkle32Regular: return ".rectangleLandscapeSparkle32Regular"
     case .rectangleLandscapeSparkle48Filled: return ".rectangleLandscapeSparkle48Filled"
+    default: break }
+    switch self {
     case .rectangleLandscapeSparkle48Regular: return ".rectangleLandscapeSparkle48Regular"
     case .rectangleLandscapeSync16Filled: return ".rectangleLandscapeSync16Filled"
     case .rectangleLandscapeSync16Regular: return ".rectangleLandscapeSync16Regular"
@@ -56626,6 +57735,20 @@ import Foundation
     case .rectanglePortrait48Regular: return ".rectanglePortrait48Regular"
     case .rectanglePortraitLocationTarget20Filled: return ".rectanglePortraitLocationTarget20Filled"
     case .rectanglePortraitLocationTarget20Regular: return ".rectanglePortraitLocationTarget20Regular"
+    case .rectanglePortraitSlash16Filled: return ".rectanglePortraitSlash16Filled"
+    case .rectanglePortraitSlash16Regular: return ".rectanglePortraitSlash16Regular"
+    case .rectanglePortraitSlash20Filled: return ".rectanglePortraitSlash20Filled"
+    case .rectanglePortraitSlash20Regular: return ".rectanglePortraitSlash20Regular"
+    case .rectanglePortraitSlash24Filled: return ".rectanglePortraitSlash24Filled"
+    case .rectanglePortraitSlash24Light: return ".rectanglePortraitSlash24Light"
+    case .rectanglePortraitSlash24Regular: return ".rectanglePortraitSlash24Regular"
+    case .rectanglePortraitSlashMultiple16Filled: return ".rectanglePortraitSlashMultiple16Filled"
+    case .rectanglePortraitSlashMultiple16Regular: return ".rectanglePortraitSlashMultiple16Regular"
+    case .rectanglePortraitSlashMultiple20Filled: return ".rectanglePortraitSlashMultiple20Filled"
+    case .rectanglePortraitSlashMultiple20Regular: return ".rectanglePortraitSlashMultiple20Regular"
+    case .rectanglePortraitSlashMultiple24Filled: return ".rectanglePortraitSlashMultiple24Filled"
+    case .rectanglePortraitSlashMultiple24Light: return ".rectanglePortraitSlashMultiple24Light"
+    case .rectanglePortraitSlashMultiple24Regular: return ".rectanglePortraitSlashMultiple24Regular"
     case .recycle20Filled: return ".recycle20Filled"
     case .recycle20Regular: return ".recycle20Regular"
     case .recycle32Filled: return ".recycle32Filled"
@@ -56666,8 +57789,6 @@ import Foundation
     case .reorder20Regular: return ".reorder20Regular"
     case .replay16Filled: return ".replay16Filled"
     case .replay16Regular: return ".replay16Regular"
-    default: break }
-    switch self {
     case .replay20Filled: return ".replay20Filled"
     case .replay20Regular: return ".replay20Regular"
     case .replay24Filled: return ".replay24Filled"
@@ -56681,6 +57802,8 @@ import Foundation
     case .resize20Filled: return ".resize20Filled"
     case .resize20Regular: return ".resize20Regular"
     case .resize24Filled: return ".resize24Filled"
+    default: break }
+    switch self {
     case .resize24Regular: return ".resize24Regular"
     case .resize28Filled: return ".resize28Filled"
     case .resize28Regular: return ".resize28Regular"
@@ -56768,8 +57891,6 @@ import Foundation
     case .ribbonAdd24Filled: return ".ribbonAdd24Filled"
     case .ribbonAdd24Regular: return ".ribbonAdd24Regular"
     case .ribbonOff12Filled: return ".ribbonOff12Filled"
-    default: break }
-    switch self {
     case .ribbonOff12Regular: return ".ribbonOff12Regular"
     case .ribbonOff16Filled: return ".ribbonOff16Filled"
     case .ribbonOff16Regular: return ".ribbonOff16Regular"
@@ -56783,6 +57904,8 @@ import Foundation
     case .ribbonOff32Regular: return ".ribbonOff32Regular"
     case .ribbonStar20Color: return ".ribbonStar20Color"
     case .ribbonStar20Filled: return ".ribbonStar20Filled"
+    default: break }
+    switch self {
     case .ribbonStar20Regular: return ".ribbonStar20Regular"
     case .ribbonStar24Color: return ".ribbonStar24Color"
     case .ribbonStar24Filled: return ".ribbonStar24Filled"
@@ -56845,6 +57968,20 @@ import Foundation
     case .rowChild28Regular: return ".rowChild28Regular"
     case .rowChild32Filled: return ".rowChild32Filled"
     case .rowChild32Regular: return ".rowChild32Regular"
+    case .rowThreeFocusBottomPerson16Filled: return ".rowThreeFocusBottomPerson16Filled"
+    case .rowThreeFocusBottomPerson16Regular: return ".rowThreeFocusBottomPerson16Regular"
+    case .rowThreeFocusBottomPerson20Filled: return ".rowThreeFocusBottomPerson20Filled"
+    case .rowThreeFocusBottomPerson20Regular: return ".rowThreeFocusBottomPerson20Regular"
+    case .rowThreeFocusBottomPerson24Filled: return ".rowThreeFocusBottomPerson24Filled"
+    case .rowThreeFocusBottomPerson24Light: return ".rowThreeFocusBottomPerson24Light"
+    case .rowThreeFocusBottomPerson24Regular: return ".rowThreeFocusBottomPerson24Regular"
+    case .rowThreeFocusTopPerson16Filled: return ".rowThreeFocusTopPerson16Filled"
+    case .rowThreeFocusTopPerson16Regular: return ".rowThreeFocusTopPerson16Regular"
+    case .rowThreeFocusTopPerson20Filled: return ".rowThreeFocusTopPerson20Filled"
+    case .rowThreeFocusTopPerson20Regular: return ".rowThreeFocusTopPerson20Regular"
+    case .rowThreeFocusTopPerson24Filled: return ".rowThreeFocusTopPerson24Filled"
+    case .rowThreeFocusTopPerson24Light: return ".rowThreeFocusTopPerson24Light"
+    case .rowThreeFocusTopPerson24Regular: return ".rowThreeFocusTopPerson24Regular"
     case .rowTriple20Filled: return ".rowTriple20Filled"
     case .rowTriple20Regular: return ".rowTriple20Regular"
     case .rowTriple24Filled: return ".rowTriple24Filled"
@@ -56869,9 +58006,9 @@ import Foundation
     case .ruler32Regular: return ".ruler32Regular"
     case .ruler48Filled: return ".ruler48Filled"
     case .ruler48Regular: return ".ruler48Regular"
-    case .run16Filled: return ".run16Filled"
     default: break }
     switch self {
+    case .run16Filled: return ".run16Filled"
     case .run16Regular: return ".run16Regular"
     case .run20Filled: return ".run20Filled"
     case .run20Regular: return ".run20Regular"
@@ -56910,6 +58047,11 @@ import Foundation
     case .saveEdit20Regular: return ".saveEdit20Regular"
     case .saveEdit24Filled: return ".saveEdit24Filled"
     case .saveEdit24Regular: return ".saveEdit24Regular"
+    case .saveEdit28Filled: return ".saveEdit28Filled"
+    case .saveEdit28Regular: return ".saveEdit28Regular"
+    case .saveEdit32Filled: return ".saveEdit32Filled"
+    case .saveEdit32Light: return ".saveEdit32Light"
+    case .saveEdit32Regular: return ".saveEdit32Regular"
     case .saveImage20Filled: return ".saveImage20Filled"
     case .saveImage20Regular: return ".saveImage20Regular"
     case .saveMultiple16Filled: return ".saveMultiple16Filled"
@@ -56966,14 +58108,14 @@ import Foundation
     case .scan24Regular: return ".scan24Regular"
     case .scanCamera16Filled: return ".scanCamera16Filled"
     case .scanCamera16Regular: return ".scanCamera16Regular"
+    default: break }
+    switch self {
     case .scanCamera20Filled: return ".scanCamera20Filled"
     case .scanCamera20Regular: return ".scanCamera20Regular"
     case .scanCamera24Filled: return ".scanCamera24Filled"
     case .scanCamera24Regular: return ".scanCamera24Regular"
     case .scanCamera28Filled: return ".scanCamera28Filled"
     case .scanCamera28Regular: return ".scanCamera28Regular"
-    default: break }
-    switch self {
     case .scanCamera48Filled: return ".scanCamera48Filled"
     case .scanCamera48Regular: return ".scanCamera48Regular"
     case .scanDash12Filled: return ".scanDash12Filled"
@@ -57068,14 +58210,14 @@ import Foundation
     case .screenCut20Filled: return ".screenCut20Filled"
     case .screenCut20Regular: return ".screenCut20Regular"
     case .screenPerson20Filled: return ".screenPerson20Filled"
+    default: break }
+    switch self {
     case .screenPerson20Regular: return ".screenPerson20Regular"
     case .screenSearch20Filled: return ".screenSearch20Filled"
     case .screenSearch20Regular: return ".screenSearch20Regular"
     case .screenSearch24Filled: return ".screenSearch24Filled"
     case .screenSearch24Regular: return ".screenSearch24Regular"
     case .screenshot16Filled: return ".screenshot16Filled"
-    default: break }
-    switch self {
     case .screenshot16Regular: return ".screenshot16Regular"
     case .screenshot20Filled: return ".screenshot20Filled"
     case .screenshot20Regular: return ".screenshot20Regular"
@@ -57156,6 +58298,12 @@ import Foundation
     case .searchVisual24Color: return ".searchVisual24Color"
     case .searchVisual24Filled: return ".searchVisual24Filled"
     case .searchVisual24Regular: return ".searchVisual24Regular"
+    case .searchVisual28Filled: return ".searchVisual28Filled"
+    case .searchVisual28Regular: return ".searchVisual28Regular"
+    case .searchVisual32Filled: return ".searchVisual32Filled"
+    case .searchVisual32Regular: return ".searchVisual32Regular"
+    case .searchVisual48Filled: return ".searchVisual48Filled"
+    case .searchVisual48Regular: return ".searchVisual48Regular"
     case .seat16Filled: return ".seat16Filled"
     case .seat16Regular: return ".seat16Regular"
     case .seat20Filled: return ".seat20Filled"
@@ -57164,6 +58312,8 @@ import Foundation
     case .seat24Regular: return ".seat24Regular"
     case .seatAdd16Filled: return ".seatAdd16Filled"
     case .seatAdd16Regular: return ".seatAdd16Regular"
+    default: break }
+    switch self {
     case .seatAdd20Filled: return ".seatAdd20Filled"
     case .seatAdd20Regular: return ".seatAdd20Regular"
     case .seatAdd24Filled: return ".seatAdd24Filled"
@@ -57176,8 +58326,6 @@ import Foundation
     case .selectAllOff16Regular: return ".selectAllOff16Regular"
     case .selectAllOff20Filled: return ".selectAllOff20Filled"
     case .selectAllOff20Regular: return ".selectAllOff20Regular"
-    default: break }
-    switch self {
     case .selectAllOff24Filled: return ".selectAllOff24Filled"
     case .selectAllOff24Regular: return ".selectAllOff24Regular"
     case .selectAllOn16Filled: return ".selectAllOn16Filled"
@@ -57266,6 +58414,8 @@ import Foundation
     case .serialPort24Regular: return ".serialPort24Regular"
     case .serialPortOff16Filled: return ".serialPortOff16Filled"
     case .serialPortOff16Regular: return ".serialPortOff16Regular"
+    default: break }
+    switch self {
     case .serialPortOff20Filled: return ".serialPortOff20Filled"
     case .serialPortOff20Regular: return ".serialPortOff20Regular"
     case .serialPortOff24Filled: return ".serialPortOff24Filled"
@@ -57278,8 +58428,6 @@ import Foundation
     case .server20Regular: return ".server20Regular"
     case .server24Filled: return ".server24Filled"
     case .server24Regular: return ".server24Regular"
-    default: break }
-    switch self {
     case .serverLink16Filled: return ".serverLink16Filled"
     case .serverLink16Regular: return ".serverLink16Regular"
     case .serverLink20Filled: return ".serverLink20Filled"
@@ -57368,6 +58516,8 @@ import Foundation
     case .shapeUnion24Filled: return ".shapeUnion24Filled"
     case .shapeUnion24Regular: return ".shapeUnion24Regular"
     case .shapes16Filled: return ".shapes16Filled"
+    default: break }
+    switch self {
     case .shapes16Regular: return ".shapes16Regular"
     case .shapes20Filled: return ".shapes20Filled"
     case .shapes20Regular: return ".shapes20Regular"
@@ -57379,9 +58529,16 @@ import Foundation
     case .shapes32Regular: return ".shapes32Regular"
     case .shapes48Filled: return ".shapes48Filled"
     case .shapes48Regular: return ".shapes48Regular"
+    case .shapesBrush16Filled: return ".shapesBrush16Filled"
+    case .shapesBrush16Regular: return ".shapesBrush16Regular"
+    case .shapesBrush20Filled: return ".shapesBrush20Filled"
+    case .shapesBrush20Regular: return ".shapesBrush20Regular"
+    case .shapesBrush24Filled: return ".shapesBrush24Filled"
+    case .shapesBrush24Light: return ".shapesBrush24Light"
+    case .shapesBrush24Regular: return ".shapesBrush24Regular"
+    case .share12Filled: return ".share12Filled"
+    case .share12Regular: return ".share12Regular"
     case .share16Filled: return ".share16Filled"
-    default: break }
-    switch self {
     case .share16Regular: return ".share16Regular"
     case .share20Filled: return ".share20Filled"
     case .share20Regular: return ".share20Regular"
@@ -57461,6 +58618,8 @@ import Foundation
     case .shareScreenPersonP20Regular: return ".shareScreenPersonP20Regular"
     case .shareScreenPersonP24Filled: return ".shareScreenPersonP24Filled"
     case .shareScreenPersonP24Regular: return ".shareScreenPersonP24Regular"
+    default: break }
+    switch self {
     case .shareScreenPersonP28Filled: return ".shareScreenPersonP28Filled"
     case .shareScreenPersonP28Regular: return ".shareScreenPersonP28Regular"
     case .shareScreenStart16Filled: return ".shareScreenStart16Filled"
@@ -57482,8 +58641,6 @@ import Foundation
     case .shareScreenStop28Filled: return ".shareScreenStop28Filled"
     case .shareScreenStop28Regular: return ".shareScreenStop28Regular"
     case .shareScreenStop48Filled: return ".shareScreenStop48Filled"
-    default: break }
-    switch self {
     case .shareScreenStop48Regular: return ".shareScreenStop48Regular"
     case .shield12Filled: return ".shield12Filled"
     case .shield12Regular: return ".shield12Regular"
@@ -57501,6 +58658,7 @@ import Foundation
     case .shield28Regular: return ".shield28Regular"
     case .shield32Color: return ".shield32Color"
     case .shield32Filled: return ".shield32Filled"
+    case .shield32Light: return ".shield32Light"
     case .shield32Regular: return ".shield32Regular"
     case .shield48Color: return ".shield48Color"
     case .shield48Filled: return ".shield48Filled"
@@ -57562,6 +58720,8 @@ import Foundation
     case .shieldDismissShield20Regular: return ".shieldDismissShield20Regular"
     case .shieldError16Filled: return ".shieldError16Filled"
     case .shieldError16Regular: return ".shieldError16Regular"
+    default: break }
+    switch self {
     case .shieldError20Filled: return ".shieldError20Filled"
     case .shieldError20Regular: return ".shieldError20Regular"
     case .shieldError24Filled: return ".shieldError24Filled"
@@ -57584,8 +58744,6 @@ import Foundation
     case .shieldKeyhole20Filled: return ".shieldKeyhole20Filled"
     case .shieldKeyhole20Regular: return ".shieldKeyhole20Regular"
     case .shieldKeyhole24Filled: return ".shieldKeyhole24Filled"
-    default: break }
-    switch self {
     case .shieldKeyhole24Regular: return ".shieldKeyhole24Regular"
     case .shieldLock16Filled: return ".shieldLock16Filled"
     case .shieldLock16Regular: return ".shieldLock16Regular"
@@ -57621,6 +58779,8 @@ import Foundation
     case .shieldSettings24Regular: return ".shieldSettings24Regular"
     case .shieldSettings28Filled: return ".shieldSettings28Filled"
     case .shieldSettings28Regular: return ".shieldSettings28Regular"
+    case .shieldTask12Filled: return ".shieldTask12Filled"
+    case .shieldTask12Regular: return ".shieldTask12Regular"
     case .shieldTask16Filled: return ".shieldTask16Filled"
     case .shieldTask16Regular: return ".shieldTask16Regular"
     case .shieldTask20Filled: return ".shieldTask20Filled"
@@ -57662,6 +58822,8 @@ import Foundation
     case .shiftsAdd20Regular: return ".shiftsAdd20Regular"
     case .shiftsAdd24Filled: return ".shiftsAdd24Filled"
     case .shiftsAdd24Regular: return ".shiftsAdd24Regular"
+    default: break }
+    switch self {
     case .shiftsAvailability20Filled: return ".shiftsAvailability20Filled"
     case .shiftsAvailability20Regular: return ".shiftsAvailability20Regular"
     case .shiftsAvailability24Filled: return ".shiftsAvailability24Filled"
@@ -57686,8 +58848,6 @@ import Foundation
     case .shiftsQuestionMark20Regular: return ".shiftsQuestionMark20Regular"
     case .shiftsQuestionMark24Filled: return ".shiftsQuestionMark24Filled"
     case .shiftsQuestionMark24Regular: return ".shiftsQuestionMark24Regular"
-    default: break }
-    switch self {
     case .shiftsTeam20Filled: return ".shiftsTeam20Filled"
     case .shiftsTeam20Regular: return ".shiftsTeam20Regular"
     case .shiftsTeam24Filled: return ".shiftsTeam24Filled"
@@ -57764,6 +58924,8 @@ import Foundation
     case .showerhead20Regular: return ".showerhead20Regular"
     case .showerhead24Filled: return ".showerhead24Filled"
     case .showerhead24Regular: return ".showerhead24Regular"
+    default: break }
+    switch self {
     case .showerhead32Filled: return ".showerhead32Filled"
     case .showerhead32Regular: return ".showerhead32Regular"
     case .sidebarSearch20Filled: return ".sidebarSearch20Filled"
@@ -57788,8 +58950,6 @@ import Foundation
     case .sim20Filled: return ".sim20Filled"
     case .sim20Regular: return ".sim20Regular"
     case .sim24Filled: return ".sim24Filled"
-    default: break }
-    switch self {
     case .sim24Regular: return ".sim24Regular"
     case .sineWaveDots16Filled: return ".sineWaveDots16Filled"
     case .sineWaveDots16Regular: return ".sineWaveDots16Regular"
@@ -57866,6 +59026,8 @@ import Foundation
     case .slashForward24Filled: return ".slashForward24Filled"
     case .slashForward24Regular: return ".slashForward24Regular"
     case .sleep20Filled: return ".sleep20Filled"
+    default: break }
+    switch self {
     case .sleep20Regular: return ".sleep20Regular"
     case .sleep24Filled: return ".sleep24Filled"
     case .sleep24Regular: return ".sleep24Regular"
@@ -57890,8 +59052,6 @@ import Foundation
     case .slideArrowRight24Filled: return ".slideArrowRight24Filled"
     case .slideArrowRight24Regular: return ".slideArrowRight24Regular"
     case .slideContent20Filled: return ".slideContent20Filled"
-    default: break }
-    switch self {
     case .slideContent20Regular: return ".slideContent20Regular"
     case .slideContent24Filled: return ".slideContent24Filled"
     case .slideContent24Regular: return ".slideContent24Regular"
@@ -57958,6 +59118,7 @@ import Foundation
     case .slideSearch20Filled: return ".slideSearch20Filled"
     case .slideSearch20Regular: return ".slideSearch20Regular"
     case .slideSearch24Filled: return ".slideSearch24Filled"
+    case .slideSearch24Light: return ".slideSearch24Light"
     case .slideSearch24Regular: return ".slideSearch24Regular"
     case .slideSearch28Filled: return ".slideSearch28Filled"
     case .slideSearch28Regular: return ".slideSearch28Regular"
@@ -57967,6 +59128,8 @@ import Foundation
     case .slideSettings20Regular: return ".slideSettings20Regular"
     case .slideSettings24Filled: return ".slideSettings24Filled"
     case .slideSettings24Regular: return ".slideSettings24Regular"
+    default: break }
+    switch self {
     case .slideSize20Filled: return ".slideSize20Filled"
     case .slideSize20Regular: return ".slideSize20Regular"
     case .slideSize24Filled: return ".slideSize24Filled"
@@ -57992,8 +59155,6 @@ import Foundation
     case .slideTextCall28Filled: return ".slideTextCall28Filled"
     case .slideTextCall28Regular: return ".slideTextCall28Regular"
     case .slideTextCall48Filled: return ".slideTextCall48Filled"
-    default: break }
-    switch self {
     case .slideTextCall48Regular: return ".slideTextCall48Regular"
     case .slideTextCursor20Filled: return ".slideTextCursor20Filled"
     case .slideTextCursor20Regular: return ".slideTextCursor20Regular"
@@ -58069,6 +59230,8 @@ import Foundation
     case .slideTextTitleEdit20Regular: return ".slideTextTitleEdit20Regular"
     case .slideTextTitleEdit24Filled: return ".slideTextTitleEdit24Filled"
     case .slideTextTitleEdit24Regular: return ".slideTextTitleEdit24Regular"
+    default: break }
+    switch self {
     case .slideTopicAdd16Filled: return ".slideTopicAdd16Filled"
     case .slideTopicAdd16Regular: return ".slideTopicAdd16Regular"
     case .slideTopicAdd20Filled: return ".slideTopicAdd20Filled"
@@ -58094,8 +59257,6 @@ import Foundation
     case .snooze24Filled: return ".snooze24Filled"
     case .snooze24Regular: return ".snooze24Regular"
     case .soundSource20Filled: return ".soundSource20Filled"
-    default: break }
-    switch self {
     case .soundSource20Regular: return ".soundSource20Regular"
     case .soundSource24Filled: return ".soundSource24Filled"
     case .soundSource24Regular: return ".soundSource24Regular"
@@ -58171,6 +59332,8 @@ import Foundation
     case .sparkle24Regular: return ".sparkle24Regular"
     case .sparkle28Filled: return ".sparkle28Filled"
     case .sparkle28Regular: return ".sparkle28Regular"
+    default: break }
+    switch self {
     case .sparkle32Filled: return ".sparkle32Filled"
     case .sparkle32Regular: return ".sparkle32Regular"
     case .sparkle48Filled: return ".sparkle48Filled"
@@ -58196,8 +59359,6 @@ import Foundation
     case .sparkleCircleOff16Filled: return ".sparkleCircleOff16Filled"
     case .sparkleCircleOff16Regular: return ".sparkleCircleOff16Regular"
     case .sparkleCircleOff20Filled: return ".sparkleCircleOff20Filled"
-    default: break }
-    switch self {
     case .sparkleCircleOff20Regular: return ".sparkleCircleOff20Regular"
     case .sparkleCircleOff24Filled: return ".sparkleCircleOff24Filled"
     case .sparkleCircleOff24Regular: return ".sparkleCircleOff24Regular"
@@ -58273,6 +59434,8 @@ import Foundation
     case .speakerBluetooth20Regular: return ".speakerBluetooth20Regular"
     case .speakerBluetooth24Filled: return ".speakerBluetooth24Filled"
     case .speakerBluetooth24Regular: return ".speakerBluetooth24Regular"
+    default: break }
+    switch self {
     case .speakerBluetooth28Filled: return ".speakerBluetooth28Filled"
     case .speakerBluetooth28Regular: return ".speakerBluetooth28Regular"
     case .speakerBox16Filled: return ".speakerBox16Filled"
@@ -58298,8 +59461,6 @@ import Foundation
     case .speakerMute28Filled: return ".speakerMute28Filled"
     case .speakerMute28Regular: return ".speakerMute28Regular"
     case .speakerMute32Filled: return ".speakerMute32Filled"
-    default: break }
-    switch self {
     case .speakerMute32Light: return ".speakerMute32Light"
     case .speakerMute32Regular: return ".speakerMute32Regular"
     case .speakerMute48Filled: return ".speakerMute48Filled"
@@ -58375,6 +59536,8 @@ import Foundation
     case .sportAmericanFootball24Regular: return ".sportAmericanFootball24Regular"
     case .sportBaseball20Filled: return ".sportBaseball20Filled"
     case .sportBaseball20Regular: return ".sportBaseball20Regular"
+    default: break }
+    switch self {
     case .sportBaseball24Filled: return ".sportBaseball24Filled"
     case .sportBaseball24Regular: return ".sportBaseball24Regular"
     case .sportBasketball20Filled: return ".sportBasketball20Filled"
@@ -58400,8 +59563,6 @@ import Foundation
     case .sportSoccer16Filled: return ".sportSoccer16Filled"
     case .sportSoccer16Regular: return ".sportSoccer16Regular"
     case .sportSoccer20Filled: return ".sportSoccer20Filled"
-    default: break }
-    switch self {
     case .sportSoccer20Regular: return ".sportSoccer20Regular"
     case .sportSoccer24Filled: return ".sportSoccer24Filled"
     case .sportSoccer24Regular: return ".sportSoccer24Regular"
@@ -58477,6 +59638,8 @@ import Foundation
     case .squareHintArrowBack16Filled: return ".squareHintArrowBack16Filled"
     case .squareHintArrowBack16Regular: return ".squareHintArrowBack16Regular"
     case .squareHintArrowBack20Filled: return ".squareHintArrowBack20Filled"
+    default: break }
+    switch self {
     case .squareHintArrowBack20Regular: return ".squareHintArrowBack20Regular"
     case .squareHintHexagon12Filled: return ".squareHintHexagon12Filled"
     case .squareHintHexagon12Regular: return ".squareHintHexagon12Regular"
@@ -58502,8 +59665,6 @@ import Foundation
     case .squareHintSparkles28Regular: return ".squareHintSparkles28Regular"
     case .squareHintSparkles32Filled: return ".squareHintSparkles32Filled"
     case .squareHintSparkles32Regular: return ".squareHintSparkles32Regular"
-    default: break }
-    switch self {
     case .squareHintSparkles48Filled: return ".squareHintSparkles48Filled"
     case .squareHintSparkles48Regular: return ".squareHintSparkles48Regular"
     case .squareMultiple16Filled: return ".squareMultiple16Filled"
@@ -58534,6 +59695,13 @@ import Foundation
     case .squareTextArrowRepeatAll24Regular: return ".squareTextArrowRepeatAll24Regular"
     case .squareTextArrowRepeatAll32Filled: return ".squareTextArrowRepeatAll32Filled"
     case .squareTextArrowRepeatAll32Regular: return ".squareTextArrowRepeatAll32Regular"
+    case .squareWidthHeight16Filled: return ".squareWidthHeight16Filled"
+    case .squareWidthHeight16Regular: return ".squareWidthHeight16Regular"
+    case .squareWidthHeight20Filled: return ".squareWidthHeight20Filled"
+    case .squareWidthHeight20Regular: return ".squareWidthHeight20Regular"
+    case .squareWidthHeight24Filled: return ".squareWidthHeight24Filled"
+    case .squareWidthHeight24Light: return ".squareWidthHeight24Light"
+    case .squareWidthHeight24Regular: return ".squareWidthHeight24Regular"
     case .squaresNested20Filled: return ".squaresNested20Filled"
     case .squaresNested20Regular: return ".squaresNested20Regular"
     case .stack16Filled: return ".stack16Filled"
@@ -58572,6 +59740,8 @@ import Foundation
     case .stackStar16Regular: return ".stackStar16Regular"
     case .stackStar20Filled: return ".stackStar20Filled"
     case .stackStar20Regular: return ".stackStar20Regular"
+    default: break }
+    switch self {
     case .stackStar24Filled: return ".stackStar24Filled"
     case .stackStar24Regular: return ".stackStar24Regular"
     case .stackVertical16Filled: return ".stackVertical16Filled"
@@ -58604,8 +59774,6 @@ import Foundation
     case .star32Regular: return ".star32Regular"
     case .star48Color: return ".star48Color"
     case .star48Filled: return ".star48Filled"
-    default: break }
-    switch self {
     case .star48Regular: return ".star48Regular"
     case .starAdd16Filled: return ".starAdd16Filled"
     case .starAdd16Regular: return ".starAdd16Regular"
@@ -58674,6 +59842,8 @@ import Foundation
     case .starLineHorizontal316Filled: return ".starLineHorizontal316Filled"
     case .starLineHorizontal316Regular: return ".starLineHorizontal316Regular"
     case .starLineHorizontal320Filled: return ".starLineHorizontal320Filled"
+    default: break }
+    switch self {
     case .starLineHorizontal320Regular: return ".starLineHorizontal320Regular"
     case .starLineHorizontal324Filled: return ".starLineHorizontal324Filled"
     case .starLineHorizontal324Regular: return ".starLineHorizontal324Regular"
@@ -58706,8 +59876,6 @@ import Foundation
     case .starSettings20Color: return ".starSettings20Color"
     case .starSettings20Filled: return ".starSettings20Filled"
     case .starSettings20Regular: return ".starSettings20Regular"
-    default: break }
-    switch self {
     case .starSettings24Color: return ".starSettings24Color"
     case .starSettings24Filled: return ".starSettings24Filled"
     case .starSettings24Regular: return ".starSettings24Regular"
@@ -58776,6 +59944,8 @@ import Foundation
     case .stop20Filled: return ".stop20Filled"
     case .stop20Regular: return ".stop20Regular"
     case .stop24Filled: return ".stop24Filled"
+    default: break }
+    switch self {
     case .stop24Regular: return ".stop24Regular"
     case .storage16Filled: return ".storage16Filled"
     case .storage16Regular: return ".storage16Regular"
@@ -58808,8 +59978,6 @@ import Foundation
     case .stream48Filled: return ".stream48Filled"
     case .stream48Regular: return ".stream48Regular"
     case .streamInput20Filled: return ".streamInput20Filled"
-    default: break }
-    switch self {
     case .streamInput20Regular: return ".streamInput20Regular"
     case .streamInputOutput20Filled: return ".streamInputOutput20Filled"
     case .streamInputOutput20Regular: return ".streamInputOutput20Regular"
@@ -58878,6 +60046,8 @@ import Foundation
     case .subtractParentheses28Filled: return ".subtractParentheses28Filled"
     case .subtractParentheses28Regular: return ".subtractParentheses28Regular"
     case .subtractParentheses32Filled: return ".subtractParentheses32Filled"
+    default: break }
+    switch self {
     case .subtractParentheses32Regular: return ".subtractParentheses32Regular"
     case .subtractParentheses48Filled: return ".subtractParentheses48Filled"
     case .subtractParentheses48Regular: return ".subtractParentheses48Regular"
@@ -58910,8 +60080,6 @@ import Foundation
     case .swipeDown20Filled: return ".swipeDown20Filled"
     case .swipeDown20Regular: return ".swipeDown20Regular"
     case .swipeDown24Filled: return ".swipeDown24Filled"
-    default: break }
-    switch self {
     case .swipeDown24Regular: return ".swipeDown24Regular"
     case .swipeRight20Filled: return ".swipeRight20Filled"
     case .swipeRight20Regular: return ".swipeRight20Regular"
@@ -58980,6 +60148,8 @@ import Foundation
     case .tabDesktopBottom24Regular: return ".tabDesktopBottom24Regular"
     case .tabDesktopBottom28Filled: return ".tabDesktopBottom28Filled"
     case .tabDesktopBottom28Regular: return ".tabDesktopBottom28Regular"
+    default: break }
+    switch self {
     case .tabDesktopClock20Filled: return ".tabDesktopClock20Filled"
     case .tabDesktopClock20Regular: return ".tabDesktopClock20Regular"
     case .tabDesktopCopy20Filled: return ".tabDesktopCopy20Filled"
@@ -59012,8 +60182,6 @@ import Foundation
     case .tabDesktopMultipleBottom20Regular: return ".tabDesktopMultipleBottom20Regular"
     case .tabDesktopMultipleBottom24Filled: return ".tabDesktopMultipleBottom24Filled"
     case .tabDesktopMultipleBottom24Regular: return ".tabDesktopMultipleBottom24Regular"
-    default: break }
-    switch self {
     case .tabDesktopMultipleBottom28Filled: return ".tabDesktopMultipleBottom28Filled"
     case .tabDesktopMultipleBottom28Regular: return ".tabDesktopMultipleBottom28Regular"
     case .tabDesktopMultipleSparkle16Filled: return ".tabDesktopMultipleSparkle16Filled"
@@ -59082,6 +60250,8 @@ import Foundation
     case .tableAdd24Filled: return ".tableAdd24Filled"
     case .tableAdd24Regular: return ".tableAdd24Regular"
     case .tableAdd28Filled: return ".tableAdd28Filled"
+    default: break }
+    switch self {
     case .tableAdd28Regular: return ".tableAdd28Regular"
     case .tableAltText20Filled: return ".tableAltText20Filled"
     case .tableAltText20Regular: return ".tableAltText20Regular"
@@ -59114,8 +60284,6 @@ import Foundation
     case .tableBottomRow48Regular: return ".tableBottomRow48Regular"
     case .tableCalculator16Filled: return ".tableCalculator16Filled"
     case .tableCalculator16Regular: return ".tableCalculator16Regular"
-    default: break }
-    switch self {
     case .tableCalculator20Filled: return ".tableCalculator20Filled"
     case .tableCalculator20Regular: return ".tableCalculator20Regular"
     case .tableCellAdd16Filled: return ".tableCellAdd16Filled"
@@ -59184,6 +60352,8 @@ import Foundation
     case .tableCellsMerge20Regular: return ".tableCellsMerge20Regular"
     case .tableCellsMerge24Filled: return ".tableCellsMerge24Filled"
     case .tableCellsMerge24Regular: return ".tableCellsMerge24Regular"
+    default: break }
+    switch self {
     case .tableCellsMerge28Filled: return ".tableCellsMerge28Filled"
     case .tableCellsMerge28Regular: return ".tableCellsMerge28Regular"
     case .tableCellsMerge32Light: return ".tableCellsMerge32Light"
@@ -59198,6 +60368,13 @@ import Foundation
     case .tableCellsSplit32Light: return ".tableCellsSplit32Light"
     case .tableChecker20Filled: return ".tableChecker20Filled"
     case .tableChecker20Regular: return ".tableChecker20Regular"
+    case .tableColumnAdd16Filled: return ".tableColumnAdd16Filled"
+    case .tableColumnAdd16Regular: return ".tableColumnAdd16Regular"
+    case .tableColumnAdd20Filled: return ".tableColumnAdd20Filled"
+    case .tableColumnAdd20Regular: return ".tableColumnAdd20Regular"
+    case .tableColumnAdd24Filled: return ".tableColumnAdd24Filled"
+    case .tableColumnAdd24Light: return ".tableColumnAdd24Light"
+    case .tableColumnAdd24Regular: return ".tableColumnAdd24Regular"
     case .tableColumnTopBottom16Filled: return ".tableColumnTopBottom16Filled"
     case .tableColumnTopBottom16Regular: return ".tableColumnTopBottom16Regular"
     case .tableColumnTopBottom20Filled: return ".tableColumnTopBottom20Filled"
@@ -59216,8 +60393,6 @@ import Foundation
     case .tableColumnTopBottomEdit16Regular: return ".tableColumnTopBottomEdit16Regular"
     case .tableColumnTopBottomEdit20Filled: return ".tableColumnTopBottomEdit20Filled"
     case .tableColumnTopBottomEdit20Regular: return ".tableColumnTopBottomEdit20Regular"
-    default: break }
-    switch self {
     case .tableColumnTopBottomEdit24Filled: return ".tableColumnTopBottomEdit24Filled"
     case .tableColumnTopBottomEdit24Regular: return ".tableColumnTopBottomEdit24Regular"
     case .tableColumnTopBottomEdit28Filled: return ".tableColumnTopBottomEdit28Filled"
@@ -59279,6 +60454,8 @@ import Foundation
     case .tableEdit28Regular: return ".tableEdit28Regular"
     case .tableFreezeColumn16Filled: return ".tableFreezeColumn16Filled"
     case .tableFreezeColumn16Regular: return ".tableFreezeColumn16Regular"
+    default: break }
+    switch self {
     case .tableFreezeColumn20Filled: return ".tableFreezeColumn20Filled"
     case .tableFreezeColumn20Regular: return ".tableFreezeColumn20Regular"
     case .tableFreezeColumn24Filled: return ".tableFreezeColumn24Filled"
@@ -59318,8 +60495,6 @@ import Foundation
     case .tableInsertColumn16Filled: return ".tableInsertColumn16Filled"
     case .tableInsertColumn16Regular: return ".tableInsertColumn16Regular"
     case .tableInsertColumn20Filled: return ".tableInsertColumn20Filled"
-    default: break }
-    switch self {
     case .tableInsertColumn20Regular: return ".tableInsertColumn20Regular"
     case .tableInsertColumn24Filled: return ".tableInsertColumn24Filled"
     case .tableInsertColumn24Regular: return ".tableInsertColumn24Regular"
@@ -59381,6 +60556,8 @@ import Foundation
     case .tableMoveBelow32Light: return ".tableMoveBelow32Light"
     case .tableMoveLeft16Filled: return ".tableMoveLeft16Filled"
     case .tableMoveLeft16Regular: return ".tableMoveLeft16Regular"
+    default: break }
+    switch self {
     case .tableMoveLeft20Filled: return ".tableMoveLeft20Filled"
     case .tableMoveLeft20Regular: return ".tableMoveLeft20Regular"
     case .tableMoveLeft24Filled: return ".tableMoveLeft24Filled"
@@ -59409,9 +60586,12 @@ import Foundation
     case .tableMultiple32Regular: return ".tableMultiple32Regular"
     case .tableMultiple48Filled: return ".tableMultiple48Filled"
     case .tableMultiple48Regular: return ".tableMultiple48Regular"
+    case .tableOffset16Filled: return ".tableOffset16Filled"
+    case .tableOffset16Regular: return ".tableOffset16Regular"
     case .tableOffset20Filled: return ".tableOffset20Filled"
     case .tableOffset20Regular: return ".tableOffset20Regular"
     case .tableOffset24Filled: return ".tableOffset24Filled"
+    case .tableOffset24Light: return ".tableOffset24Light"
     case .tableOffset24Regular: return ".tableOffset24Regular"
     case .tableOffsetAdd20Filled: return ".tableOffsetAdd20Filled"
     case .tableOffsetAdd20Regular: return ".tableOffsetAdd20Regular"
@@ -59420,8 +60600,6 @@ import Foundation
     case .tableOffsetLessThanOrEqualTo20Filled: return ".tableOffsetLessThanOrEqualTo20Filled"
     case .tableOffsetLessThanOrEqualTo20Regular: return ".tableOffsetLessThanOrEqualTo20Regular"
     case .tableOffsetLessThanOrEqualTo24Filled: return ".tableOffsetLessThanOrEqualTo24Filled"
-    default: break }
-    switch self {
     case .tableOffsetLessThanOrEqualTo24Regular: return ".tableOffsetLessThanOrEqualTo24Regular"
     case .tableOffsetSettings20Filled: return ".tableOffsetSettings20Filled"
     case .tableOffsetSettings20Regular: return ".tableOffsetSettings20Regular"
@@ -59480,6 +60658,8 @@ import Foundation
     case .tableSimple32Light: return ".tableSimple32Light"
     case .tableSimple32Regular: return ".tableSimple32Regular"
     case .tableSimple48Filled: return ".tableSimple48Filled"
+    default: break }
+    switch self {
     case .tableSimple48Regular: return ".tableSimple48Regular"
     case .tableSimpleCheckmark16Filled: return ".tableSimpleCheckmark16Filled"
     case .tableSimpleCheckmark16Regular: return ".tableSimpleCheckmark16Regular"
@@ -59522,8 +60702,6 @@ import Foundation
     case .tableSimpleMultiple24Filled: return ".tableSimpleMultiple24Filled"
     case .tableSimpleMultiple24Regular: return ".tableSimpleMultiple24Regular"
     case .tableSparkle20Filled: return ".tableSparkle20Filled"
-    default: break }
-    switch self {
     case .tableSparkle20Regular: return ".tableSparkle20Regular"
     case .tableSparkle24Filled: return ".tableSparkle24Filled"
     case .tableSparkle24Regular: return ".tableSparkle24Regular"
@@ -59582,6 +60760,8 @@ import Foundation
     case .tablet48Filled: return ".tablet48Filled"
     case .tablet48Regular: return ".tablet48Regular"
     case .tabletLaptop20Filled: return ".tabletLaptop20Filled"
+    default: break }
+    switch self {
     case .tabletLaptop20Regular: return ".tabletLaptop20Regular"
     case .tabletLaptop24Filled: return ".tabletLaptop24Filled"
     case .tabletLaptop24Regular: return ".tabletLaptop24Regular"
@@ -59624,8 +60804,6 @@ import Foundation
     case .tagAdd48Regular: return ".tagAdd48Regular"
     case .tagCircle20Filled: return ".tagCircle20Filled"
     case .tagCircle20Regular: return ".tagCircle20Regular"
-    default: break }
-    switch self {
     case .tagDismiss16Filled: return ".tagDismiss16Filled"
     case .tagDismiss16Regular: return ".tagDismiss16Regular"
     case .tagDismiss20Filled: return ".tagDismiss20Filled"
@@ -59684,6 +60862,8 @@ import Foundation
     case .tagPercent28Regular: return ".tagPercent28Regular"
     case .tagPercent32Filled: return ".tagPercent32Filled"
     case .tagPercent32Regular: return ".tagPercent32Regular"
+    default: break }
+    switch self {
     case .tagPercent48Filled: return ".tagPercent48Filled"
     case .tagPercent48Regular: return ".tagPercent48Regular"
     case .tagQuestionMark16Filled: return ".tagQuestionMark16Filled"
@@ -59726,8 +60906,6 @@ import Foundation
     case .target24Regular: return ".target24Regular"
     case .target32Filled: return ".target32Filled"
     case .target32Regular: return ".target32Regular"
-    default: break }
-    switch self {
     case .targetAdd20Filled: return ".targetAdd20Filled"
     case .targetAdd20Regular: return ".targetAdd20Regular"
     case .targetAdd24Filled: return ".targetAdd24Filled"
@@ -59786,6 +60964,8 @@ import Foundation
     case .taskListSquarePerson48Regular: return ".taskListSquarePerson48Regular"
     case .taskListSquareSettings20Filled: return ".taskListSquareSettings20Filled"
     case .taskListSquareSettings20Regular: return ".taskListSquareSettings20Regular"
+    default: break }
+    switch self {
     case .taskListSquareSparkle16Filled: return ".taskListSquareSparkle16Filled"
     case .taskListSquareSparkle16Regular: return ".taskListSquareSparkle16Regular"
     case .taskListSquareSparkle20Filled: return ".taskListSquareSparkle20Filled"
@@ -59828,8 +61008,6 @@ import Foundation
     case .teddy24Regular: return ".teddy24Regular"
     case .temperature16Filled: return ".temperature16Filled"
     case .temperature16Regular: return ".temperature16Regular"
-    default: break }
-    switch self {
     case .temperature20Filled: return ".temperature20Filled"
     case .temperature20Regular: return ".temperature20Regular"
     case .temperature24Filled: return ".temperature24Filled"
@@ -59888,6 +61066,8 @@ import Foundation
     case .tetrisApp48Regular: return ".tetrisApp48Regular"
     case .text12Filled: return ".text12Filled"
     case .text12Regular: return ".text12Regular"
+    default: break }
+    switch self {
     case .text16Filled: return ".text16Filled"
     case .text16Regular: return ".text16Regular"
     case .text32Filled: return ".text32Filled"
@@ -59897,9 +61077,12 @@ import Foundation
     case .textAbcUnderlineDouble32Regular: return ".textAbcUnderlineDouble32Regular"
     case .textAdd20Filled: return ".textAdd20Filled"
     case .textAdd20Regular: return ".textAdd20Regular"
+    case .textAddSpaceAfter16Filled: return ".textAddSpaceAfter16Filled"
+    case .textAddSpaceAfter16Regular: return ".textAddSpaceAfter16Regular"
     case .textAddSpaceAfter20Filled: return ".textAddSpaceAfter20Filled"
     case .textAddSpaceAfter20Regular: return ".textAddSpaceAfter20Regular"
     case .textAddSpaceAfter24Filled: return ".textAddSpaceAfter24Filled"
+    case .textAddSpaceAfter24Light: return ".textAddSpaceAfter24Light"
     case .textAddSpaceAfter24Regular: return ".textAddSpaceAfter24Regular"
     case .textAddSpaceBefore20Filled: return ".textAddSpaceBefore20Filled"
     case .textAddSpaceBefore20Regular: return ".textAddSpaceBefore20Regular"
@@ -59930,8 +61113,6 @@ import Foundation
     case .textAlignCenterRotate9016Regular: return ".textAlignCenterRotate9016Regular"
     case .textAlignCenterRotate9020Filled: return ".textAlignCenterRotate9020Filled"
     case .textAlignCenterRotate9020Regular: return ".textAlignCenterRotate9020Regular"
-    default: break }
-    switch self {
     case .textAlignCenterRotate9024Filled: return ".textAlignCenterRotate9024Filled"
     case .textAlignCenterRotate9024Regular: return ".textAlignCenterRotate9024Regular"
     case .textAlignDistributed20Filled: return ".textAlignDistributed20Filled"
@@ -59987,6 +61168,8 @@ import Foundation
     case .textAlignLeftRotate27024Filled: return ".textAlignLeftRotate27024Filled"
     case .textAlignLeftRotate27024Regular: return ".textAlignLeftRotate27024Regular"
     case .textAlignLeftRotate9016Filled: return ".textAlignLeftRotate9016Filled"
+    default: break }
+    switch self {
     case .textAlignLeftRotate9016Regular: return ".textAlignLeftRotate9016Regular"
     case .textAlignLeftRotate9020Filled: return ".textAlignLeftRotate9020Filled"
     case .textAlignLeftRotate9020Regular: return ".textAlignLeftRotate9020Regular"
@@ -60032,8 +61215,6 @@ import Foundation
     case .textBold16Regular: return ".textBold16Regular"
     case .textBold20Filled: return ".textBold20Filled"
     case .textBold20Regular: return ".textBold20Regular"
-    default: break }
-    switch self {
     case .textBold24Filled: return ".textBold24Filled"
     case .textBold24Regular: return ".textBold24Regular"
     case .textBold28Filled: return ".textBold28Filled"
@@ -60089,6 +61270,8 @@ import Foundation
     case .textBulletListSquareClock24Filled: return ".textBulletListSquareClock24Filled"
     case .textBulletListSquareClock24Regular: return ".textBulletListSquareClock24Regular"
     case .textBulletListSquareClock28Filled: return ".textBulletListSquareClock28Filled"
+    default: break }
+    switch self {
     case .textBulletListSquareClock28Regular: return ".textBulletListSquareClock28Regular"
     case .textBulletListSquareEdit20Filled: return ".textBulletListSquareEdit20Filled"
     case .textBulletListSquareEdit20Regular: return ".textBulletListSquareEdit20Regular"
@@ -60134,8 +61317,6 @@ import Foundation
     case .textBulletListTree24Regular: return ".textBulletListTree24Regular"
     case .textCaseLowercase16Filled: return ".textCaseLowercase16Filled"
     case .textCaseLowercase16Regular: return ".textCaseLowercase16Regular"
-    default: break }
-    switch self {
     case .textCaseLowercase20Filled: return ".textCaseLowercase20Filled"
     case .textCaseLowercase20Regular: return ".textCaseLowercase20Regular"
     case .textCaseLowercase24Filled: return ".textCaseLowercase24Filled"
@@ -60191,6 +61372,8 @@ import Foundation
     case .textColumnOne20Regular: return ".textColumnOne20Regular"
     case .textColumnOne24Filled: return ".textColumnOne24Filled"
     case .textColumnOne24Regular: return ".textColumnOne24Regular"
+    default: break }
+    switch self {
     case .textColumnOneNarrow20Filled: return ".textColumnOneNarrow20Filled"
     case .textColumnOneNarrow20Regular: return ".textColumnOneNarrow20Regular"
     case .textColumnOneNarrow24Filled: return ".textColumnOneNarrow24Filled"
@@ -60236,8 +61419,6 @@ import Foundation
     case .textDensity16Filled: return ".textDensity16Filled"
     case .textDensity16Regular: return ".textDensity16Regular"
     case .textDensity20Filled: return ".textDensity20Filled"
-    default: break }
-    switch self {
     case .textDensity20Regular: return ".textDensity20Regular"
     case .textDensity24Filled: return ".textDensity24Filled"
     case .textDensity24Regular: return ".textDensity24Regular"
@@ -60293,6 +61474,8 @@ import Foundation
     case .textDirectionRotate90Left24Filled: return ".textDirectionRotate90Left24Filled"
     case .textDirectionRotate90Left24Regular: return ".textDirectionRotate90Left24Regular"
     case .textDirectionRotate90Right16Filled: return ".textDirectionRotate90Right16Filled"
+    default: break }
+    switch self {
     case .textDirectionRotate90Right16Regular: return ".textDirectionRotate90Right16Regular"
     case .textDirectionRotate90Right20Filled: return ".textDirectionRotate90Right20Filled"
     case .textDirectionRotate90Right20Regular: return ".textDirectionRotate90Right20Regular"
@@ -60304,6 +61487,13 @@ import Foundation
     case .textDirectionVertical20Regular: return ".textDirectionVertical20Regular"
     case .textDirectionVertical24Filled: return ".textDirectionVertical24Filled"
     case .textDirectionVertical24Regular: return ".textDirectionVertical24Regular"
+    case .textDropCap16Filled: return ".textDropCap16Filled"
+    case .textDropCap16Regular: return ".textDropCap16Regular"
+    case .textDropCap20Filled: return ".textDropCap20Filled"
+    case .textDropCap20Regular: return ".textDropCap20Regular"
+    case .textDropCap24Filled: return ".textDropCap24Filled"
+    case .textDropCap24Light: return ".textDropCap24Light"
+    case .textDropCap24Regular: return ".textDropCap24Regular"
     case .textEditStyle16Color: return ".textEditStyle16Color"
     case .textEditStyle16Filled: return ".textEditStyle16Filled"
     case .textEditStyle16Regular: return ".textEditStyle16Regular"
@@ -60338,8 +61528,6 @@ import Foundation
     case .textExpand20Filled: return ".textExpand20Filled"
     case .textExpand20Regular: return ".textExpand20Regular"
     case .textExpand24Filled: return ".textExpand24Filled"
-    default: break }
-    switch self {
     case .textExpand24Regular: return ".textExpand24Regular"
     case .textExpand28Filled: return ".textExpand28Filled"
     case .textExpand28Regular: return ".textExpand28Regular"
@@ -60388,6 +61576,8 @@ import Foundation
     case .textGrammarArrowLeft20Regular: return ".textGrammarArrowLeft20Regular"
     case .textGrammarArrowLeft24Filled: return ".textGrammarArrowLeft24Filled"
     case .textGrammarArrowLeft24Regular: return ".textGrammarArrowLeft24Regular"
+    default: break }
+    switch self {
     case .textGrammarArrowRight20Filled: return ".textGrammarArrowRight20Filled"
     case .textGrammarArrowRight20Regular: return ".textGrammarArrowRight20Regular"
     case .textGrammarArrowRight24Filled: return ".textGrammarArrowRight24Filled"
@@ -60440,8 +61630,6 @@ import Foundation
     case .textHeader1LinesCaret16Regular: return ".textHeader1LinesCaret16Regular"
     case .textHeader1LinesCaret20Filled: return ".textHeader1LinesCaret20Filled"
     case .textHeader1LinesCaret20Regular: return ".textHeader1LinesCaret20Regular"
-    default: break }
-    switch self {
     case .textHeader1LinesCaret24Filled: return ".textHeader1LinesCaret24Filled"
     case .textHeader1LinesCaret24Regular: return ".textHeader1LinesCaret24Regular"
     case .textHeader220Filled: return ".textHeader220Filled"
@@ -60490,6 +61678,8 @@ import Foundation
     case .textHeader520Regular: return ".textHeader520Regular"
     case .textHeader524Filled: return ".textHeader524Filled"
     case .textHeader524Regular: return ".textHeader524Regular"
+    default: break }
+    switch self {
     case .textHeader620Filled: return ".textHeader620Filled"
     case .textHeader620Regular: return ".textHeader620Regular"
     case .textHeader624Filled: return ".textHeader624Filled"
@@ -60542,8 +61732,6 @@ import Foundation
     case .textListRomanNumeralLowercase20Regular: return ".textListRomanNumeralLowercase20Regular"
     case .textListRomanNumeralLowercase24Filled: return ".textListRomanNumeralLowercase24Filled"
     case .textListRomanNumeralLowercase24Regular: return ".textListRomanNumeralLowercase24Regular"
-    default: break }
-    switch self {
     case .textListRomanNumeralUppercase20Filled: return ".textListRomanNumeralUppercase20Filled"
     case .textListRomanNumeralUppercase20Regular: return ".textListRomanNumeralUppercase20Regular"
     case .textListRomanNumeralUppercase24Filled: return ".textListRomanNumeralUppercase24Filled"
@@ -60592,6 +61780,8 @@ import Foundation
     case .textParagraphDirectionRight20Regular: return ".textParagraphDirectionRight20Regular"
     case .textParagraphDirectionRight24Filled: return ".textParagraphDirectionRight24Filled"
     case .textParagraphDirectionRight24Regular: return ".textParagraphDirectionRight24Regular"
+    default: break }
+    switch self {
     case .textPercent16Filled: return ".textPercent16Filled"
     case .textPercent16Regular: return ".textPercent16Regular"
     case .textPercent20Filled: return ".textPercent20Filled"
@@ -60606,6 +61796,13 @@ import Foundation
     case .textPercent48Regular: return ".textPercent48Regular"
     case .textPeriodAsterisk20Filled: return ".textPeriodAsterisk20Filled"
     case .textPeriodAsterisk20Regular: return ".textPeriodAsterisk20Regular"
+    case .textPlain16Filled: return ".textPlain16Filled"
+    case .textPlain16Regular: return ".textPlain16Regular"
+    case .textPlain20Filled: return ".textPlain20Filled"
+    case .textPlain20Regular: return ".textPlain20Regular"
+    case .textPlain24Filled: return ".textPlain24Filled"
+    case .textPlain24Light: return ".textPlain24Light"
+    case .textPlain24Regular: return ".textPlain24Regular"
     case .textPositionBehind20Filled: return ".textPositionBehind20Filled"
     case .textPositionBehind20Regular: return ".textPositionBehind20Regular"
     case .textPositionBehind24Filled: return ".textPositionBehind24Filled"
@@ -60644,8 +61841,6 @@ import Foundation
     case .textPositionTight24Regular: return ".textPositionTight24Regular"
     case .textPositionTopBottom20Filled: return ".textPositionTopBottom20Filled"
     case .textPositionTopBottom20Regular: return ".textPositionTopBottom20Regular"
-    default: break }
-    switch self {
     case .textPositionTopBottom24Filled: return ".textPositionTopBottom24Filled"
     case .textPositionTopBottom24Regular: return ".textPositionTopBottom24Regular"
     case .textProofingTools20Filled: return ".textProofingTools20Filled"
@@ -60678,6 +61873,22 @@ import Foundation
     case .textQuoteOpening28Regular: return ".textQuoteOpening28Regular"
     case .textQuoteOpening32Filled: return ".textQuoteOpening32Filled"
     case .textQuoteOpening32Regular: return ".textQuoteOpening32Regular"
+    case .textReplace16Filled: return ".textReplace16Filled"
+    case .textReplace16Regular: return ".textReplace16Regular"
+    case .textReplace20Filled: return ".textReplace20Filled"
+    case .textReplace20Regular: return ".textReplace20Regular"
+    case .textReplace24Filled: return ".textReplace24Filled"
+    case .textReplace24Light: return ".textReplace24Light"
+    case .textReplace24Regular: return ".textReplace24Regular"
+    case .textRich16Filled: return ".textRich16Filled"
+    case .textRich16Regular: return ".textRich16Regular"
+    default: break }
+    switch self {
+    case .textRich20Filled: return ".textRich20Filled"
+    case .textRich20Regular: return ".textRich20Regular"
+    case .textRich24Filled: return ".textRich24Filled"
+    case .textRich24Light: return ".textRich24Light"
+    case .textRich24Regular: return ".textRich24Regular"
     case .textSortAscending16Filled: return ".textSortAscending16Filled"
     case .textSortAscending16Regular: return ".textSortAscending16Regular"
     case .textSortAscending20Filled: return ".textSortAscending20Filled"
@@ -60746,8 +61957,6 @@ import Foundation
     case .textWholeWord16Regular: return ".textWholeWord16Regular"
     case .textWholeWord20Filled: return ".textWholeWord20Filled"
     case .textWholeWord20Regular: return ".textWholeWord20Regular"
-    default: break }
-    switch self {
     case .textWordCount20Filled: return ".textWordCount20Filled"
     case .textWordCount20Regular: return ".textWordCount20Regular"
     case .textWordCount24Filled: return ".textWordCount24Filled"
@@ -60775,6 +61984,8 @@ import Foundation
     case .textbox32Filled: return ".textbox32Filled"
     case .textbox32Regular: return ".textbox32Regular"
     case .textbox48Filled: return ".textbox48Filled"
+    default: break }
+    switch self {
     case .textbox48Regular: return ".textbox48Regular"
     case .textboxAlignBottom20Filled: return ".textboxAlignBottom20Filled"
     case .textboxAlignBottom20Regular: return ".textboxAlignBottom20Regular"
@@ -60848,8 +62059,6 @@ import Foundation
     case .textboxAlignTopLeft20Regular: return ".textboxAlignTopLeft20Regular"
     case .textboxAlignTopLeft24Filled: return ".textboxAlignTopLeft24Filled"
     case .textboxAlignTopLeft24Regular: return ".textboxAlignTopLeft24Regular"
-    default: break }
-    switch self {
     case .textboxAlignTopLeft32Light: return ".textboxAlignTopLeft32Light"
     case .textboxAlignTopRight16Filled: return ".textboxAlignTopRight16Filled"
     case .textboxAlignTopRight16Regular: return ".textboxAlignTopRight16Regular"
@@ -60877,6 +62086,8 @@ import Foundation
     case .textboxMore20Regular: return ".textboxMore20Regular"
     case .textboxMore24Filled: return ".textboxMore24Filled"
     case .textboxMore24Regular: return ".textboxMore24Regular"
+    default: break }
+    switch self {
     case .textboxRotate9020Filled: return ".textboxRotate9020Filled"
     case .textboxRotate9020Regular: return ".textboxRotate9020Regular"
     case .textboxRotate9024Filled: return ".textboxRotate9024Filled"
@@ -60889,12 +62100,28 @@ import Foundation
     case .thinking20Regular: return ".thinking20Regular"
     case .thinking24Filled: return ".thinking24Filled"
     case .thinking24Regular: return ".thinking24Regular"
+    case .threatActor16Filled: return ".threatActor16Filled"
+    case .threatActor16Regular: return ".threatActor16Regular"
+    case .threatActor20Filled: return ".threatActor20Filled"
+    case .threatActor20Regular: return ".threatActor20Regular"
+    case .threatActor24Filled: return ".threatActor24Filled"
+    case .threatActor24Regular: return ".threatActor24Regular"
+    case .threatActor28Filled: return ".threatActor28Filled"
+    case .threatActor28Regular: return ".threatActor28Regular"
+    case .thumbDislike12Filled: return ".thumbDislike12Filled"
+    case .thumbDislike12Regular: return ".thumbDislike12Regular"
     case .thumbDislike16Filled: return ".thumbDislike16Filled"
     case .thumbDislike16Regular: return ".thumbDislike16Regular"
     case .thumbDislike20Filled: return ".thumbDislike20Filled"
     case .thumbDislike20Regular: return ".thumbDislike20Regular"
     case .thumbDislike24Filled: return ".thumbDislike24Filled"
     case .thumbDislike24Regular: return ".thumbDislike24Regular"
+    case .thumbDislike28Filled: return ".thumbDislike28Filled"
+    case .thumbDislike28Regular: return ".thumbDislike28Regular"
+    case .thumbDislike48Filled: return ".thumbDislike48Filled"
+    case .thumbDislike48Regular: return ".thumbDislike48Regular"
+    case .thumbLike12Filled: return ".thumbLike12Filled"
+    case .thumbLike12Regular: return ".thumbLike12Regular"
     case .thumbLike16Filled: return ".thumbLike16Filled"
     case .thumbLike16Regular: return ".thumbLike16Regular"
     case .thumbLike20Filled: return ".thumbLike20Filled"
@@ -60950,8 +62177,6 @@ import Foundation
     case .timer16Regular: return ".timer16Regular"
     case .timer20Filled: return ".timer20Filled"
     case .timer20Regular: return ".timer20Regular"
-    default: break }
-    switch self {
     case .timer24Filled: return ".timer24Filled"
     case .timer24Regular: return ".timer24Regular"
     case .timer28Filled: return ".timer28Filled"
@@ -60963,6 +62188,8 @@ import Foundation
     case .timer32Filled: return ".timer32Filled"
     case .timer32Regular: return ".timer32Regular"
     case .timer320Filled: return ".timer320Filled"
+    default: break }
+    switch self {
     case .timer320Regular: return ".timer320Regular"
     case .timer324Filled: return ".timer324Filled"
     case .timer324Regular: return ".timer324Regular"
@@ -61052,8 +62279,6 @@ import Foundation
     case .topSpeed20Filled: return ".topSpeed20Filled"
     case .topSpeed20Regular: return ".topSpeed20Regular"
     case .topSpeed24Filled: return ".topSpeed24Filled"
-    default: break }
-    switch self {
     case .topSpeed24Regular: return ".topSpeed24Regular"
     case .translate16Filled: return ".translate16Filled"
     case .translate16Regular: return ".translate16Regular"
@@ -61065,6 +62290,8 @@ import Foundation
     case .translate28Regular: return ".translate28Regular"
     case .translate32Filled: return ".translate32Filled"
     case .translate32Light: return ".translate32Light"
+    default: break }
+    switch self {
     case .translate32Regular: return ".translate32Regular"
     case .translate48Filled: return ".translate48Filled"
     case .translate48Regular: return ".translate48Regular"
@@ -61154,8 +62381,6 @@ import Foundation
     case .triangleRight48Regular: return ".triangleRight48Regular"
     case .triangleUp20Filled: return ".triangleUp20Filled"
     case .triangleUp20Regular: return ".triangleUp20Regular"
-    default: break }
-    switch self {
     case .trophy16Color: return ".trophy16Color"
     case .trophy16Filled: return ".trophy16Filled"
     case .trophy16Regular: return ".trophy16Regular"
@@ -61167,6 +62392,8 @@ import Foundation
     case .trophy24Regular: return ".trophy24Regular"
     case .trophy28Color: return ".trophy28Color"
     case .trophy28Filled: return ".trophy28Filled"
+    default: break }
+    switch self {
     case .trophy28Regular: return ".trophy28Regular"
     case .trophy32Color: return ".trophy32Color"
     case .trophy32Filled: return ".trophy32Filled"
@@ -61256,8 +62483,6 @@ import Foundation
     case .vault20Regular: return ".vault20Regular"
     case .vault24Color: return ".vault24Color"
     case .vault24Filled: return ".vault24Filled"
-    default: break }
-    switch self {
     case .vault24Regular: return ".vault24Regular"
     case .vehicleBicycle16Filled: return ".vehicleBicycle16Filled"
     case .vehicleBicycle16Regular: return ".vehicleBicycle16Regular"
@@ -61269,6 +62494,8 @@ import Foundation
     case .vehicleBus16Regular: return ".vehicleBus16Regular"
     case .vehicleBus20Filled: return ".vehicleBus20Filled"
     case .vehicleBus20Regular: return ".vehicleBus20Regular"
+    default: break }
+    switch self {
     case .vehicleBus24Filled: return ".vehicleBus24Filled"
     case .vehicleBus24Regular: return ".vehicleBus24Regular"
     case .vehicleCab16Filled: return ".vehicleCab16Filled"
@@ -61358,8 +62585,6 @@ import Foundation
     case .vehicleSubwayClock20Filled: return ".vehicleSubwayClock20Filled"
     case .vehicleSubwayClock20Regular: return ".vehicleSubwayClock20Regular"
     case .vehicleSubwayClock24Filled: return ".vehicleSubwayClock24Filled"
-    default: break }
-    switch self {
     case .vehicleSubwayClock24Regular: return ".vehicleSubwayClock24Regular"
     case .vehicleTractor20Filled: return ".vehicleTractor20Filled"
     case .vehicleTractor20Regular: return ".vehicleTractor20Regular"
@@ -61371,6 +62596,8 @@ import Foundation
     case .vehicleTrailer20Regular: return ".vehicleTrailer20Regular"
     case .vehicleTrailerArrowDown16Filled: return ".vehicleTrailerArrowDown16Filled"
     case .vehicleTrailerArrowDown16Regular: return ".vehicleTrailerArrowDown16Regular"
+    default: break }
+    switch self {
     case .vehicleTrailerArrowDown20Filled: return ".vehicleTrailerArrowDown20Filled"
     case .vehicleTrailerArrowDown20Regular: return ".vehicleTrailerArrowDown20Regular"
     case .vehicleTruck16Filled: return ".vehicleTruck16Filled"
@@ -61460,8 +62687,6 @@ import Foundation
     case .videoBackgroundEffectHorizontal24Regular: return ".videoBackgroundEffectHorizontal24Regular"
     case .videoBackgroundEffectHorizontal28Filled: return ".videoBackgroundEffectHorizontal28Filled"
     case .videoBackgroundEffectHorizontal28Regular: return ".videoBackgroundEffectHorizontal28Regular"
-    default: break }
-    switch self {
     case .videoBackgroundEffectHorizontal32Filled: return ".videoBackgroundEffectHorizontal32Filled"
     case .videoBackgroundEffectHorizontal32Regular: return ".videoBackgroundEffectHorizontal32Regular"
     case .videoBackgroundEffectHorizontal48Filled: return ".videoBackgroundEffectHorizontal48Filled"
@@ -61473,6 +62698,8 @@ import Foundation
     case .videoBluetooth24Filled: return ".videoBluetooth24Filled"
     case .videoBluetooth24Regular: return ".videoBluetooth24Regular"
     case .videoBluetooth28Filled: return ".videoBluetooth28Filled"
+    default: break }
+    switch self {
     case .videoBluetooth28Regular: return ".videoBluetooth28Regular"
     case .videoBluetooth32Filled: return ".videoBluetooth32Filled"
     case .videoBluetooth32Regular: return ".videoBluetooth32Regular"
@@ -61490,6 +62717,10 @@ import Foundation
     case .videoChat32Regular: return ".videoChat32Regular"
     case .videoChat48Filled: return ".videoChat48Filled"
     case .videoChat48Regular: return ".videoChat48Regular"
+    case .videoChevronDown20Filled: return ".videoChevronDown20Filled"
+    case .videoChevronDown20Regular: return ".videoChevronDown20Regular"
+    case .videoChevronDown24Filled: return ".videoChevronDown24Filled"
+    case .videoChevronDown24Regular: return ".videoChevronDown24Regular"
     case .videoClip16Filled: return ".videoClip16Filled"
     case .videoClip16Regular: return ".videoClip16Regular"
     case .videoClip20Filled: return ".videoClip20Filled"
@@ -61562,8 +62793,6 @@ import Foundation
     case .videoPerson12Filled: return ".videoPerson12Filled"
     case .videoPerson12Regular: return ".videoPerson12Regular"
     case .videoPerson16Filled: return ".videoPerson16Filled"
-    default: break }
-    switch self {
     case .videoPerson16Regular: return ".videoPerson16Regular"
     case .videoPerson20Filled: return ".videoPerson20Filled"
     case .videoPerson20Regular: return ".videoPerson20Regular"
@@ -61571,6 +62800,8 @@ import Foundation
     case .videoPerson24Regular: return ".videoPerson24Regular"
     case .videoPerson28Filled: return ".videoPerson28Filled"
     case .videoPerson28Regular: return ".videoPerson28Regular"
+    default: break }
+    switch self {
     case .videoPerson32Filled: return ".videoPerson32Filled"
     case .videoPerson32Regular: return ".videoPerson32Regular"
     case .videoPerson48Filled: return ".videoPerson48Filled"
@@ -61664,8 +62895,6 @@ import Foundation
     case .videoShort20Filled: return ".videoShort20Filled"
     case .videoShort20Regular: return ".videoShort20Regular"
     case .videoShort24Filled: return ".videoShort24Filled"
-    default: break }
-    switch self {
     case .videoShort24Regular: return ".videoShort24Regular"
     case .videoShort28Filled: return ".videoShort28Filled"
     case .videoShort28Regular: return ".videoShort28Regular"
@@ -61673,6 +62902,8 @@ import Foundation
     case .videoShort32Regular: return ".videoShort32Regular"
     case .videoShort48Filled: return ".videoShort48Filled"
     case .videoShort48Regular: return ".videoShort48Regular"
+    default: break }
+    switch self {
     case .videoShortMultiple16Filled: return ".videoShortMultiple16Filled"
     case .videoShortMultiple16Regular: return ".videoShortMultiple16Regular"
     case .videoShortMultiple20Filled: return ".videoShortMultiple20Filled"
@@ -61766,8 +62997,6 @@ import Foundation
     case .voicemailSubtract16Regular: return ".voicemailSubtract16Regular"
     case .voicemailSubtract20Filled: return ".voicemailSubtract20Filled"
     case .voicemailSubtract20Regular: return ".voicemailSubtract20Regular"
-    default: break }
-    switch self {
     case .vote16Filled: return ".vote16Filled"
     case .vote16Regular: return ".vote16Regular"
     case .vote20Filled: return ".vote20Filled"
@@ -61775,6 +63004,8 @@ import Foundation
     case .vote24Filled: return ".vote24Filled"
     case .vote24Regular: return ".vote24Regular"
     case .walkieTalkie20Filled: return ".walkieTalkie20Filled"
+    default: break }
+    switch self {
     case .walkieTalkie20Regular: return ".walkieTalkie20Regular"
     case .walkieTalkie24Filled: return ".walkieTalkie24Filled"
     case .walkieTalkie24Regular: return ".walkieTalkie24Regular"
@@ -61868,8 +63099,6 @@ import Foundation
     case .weatherBlowingSnow20Regular: return ".weatherBlowingSnow20Regular"
     case .weatherBlowingSnow24Filled: return ".weatherBlowingSnow24Filled"
     case .weatherBlowingSnow24Regular: return ".weatherBlowingSnow24Regular"
-    default: break }
-    switch self {
     case .weatherBlowingSnow48Filled: return ".weatherBlowingSnow48Filled"
     case .weatherBlowingSnow48Regular: return ".weatherBlowingSnow48Regular"
     case .weatherCloudy20Filled: return ".weatherCloudy20Filled"
@@ -61877,6 +63106,8 @@ import Foundation
     case .weatherCloudy24Filled: return ".weatherCloudy24Filled"
     case .weatherCloudy24Regular: return ".weatherCloudy24Regular"
     case .weatherCloudy48Filled: return ".weatherCloudy48Filled"
+    default: break }
+    switch self {
     case .weatherCloudy48Regular: return ".weatherCloudy48Regular"
     case .weatherDrizzle20Filled: return ".weatherDrizzle20Filled"
     case .weatherDrizzle20Regular: return ".weatherDrizzle20Regular"
@@ -61953,6 +63184,8 @@ import Foundation
     case .weatherMoonOff28Regular: return ".weatherMoonOff28Regular"
     case .weatherMoonOff48Filled: return ".weatherMoonOff48Filled"
     case .weatherMoonOff48Regular: return ".weatherMoonOff48Regular"
+    case .weatherPartlyCloudyDay12Filled: return ".weatherPartlyCloudyDay12Filled"
+    case .weatherPartlyCloudyDay12Regular: return ".weatherPartlyCloudyDay12Regular"
     case .weatherPartlyCloudyDay16Filled: return ".weatherPartlyCloudyDay16Filled"
     case .weatherPartlyCloudyDay16Regular: return ".weatherPartlyCloudyDay16Regular"
     case .weatherPartlyCloudyDay20Filled: return ".weatherPartlyCloudyDay20Filled"
@@ -61970,13 +63203,13 @@ import Foundation
     case .weatherRain20Filled: return ".weatherRain20Filled"
     case .weatherRain20Regular: return ".weatherRain20Regular"
     case .weatherRain24Filled: return ".weatherRain24Filled"
-    default: break }
-    switch self {
     case .weatherRain24Regular: return ".weatherRain24Regular"
     case .weatherRain48Filled: return ".weatherRain48Filled"
     case .weatherRain48Regular: return ".weatherRain48Regular"
     case .weatherRainShowersDay20Filled: return ".weatherRainShowersDay20Filled"
     case .weatherRainShowersDay20Regular: return ".weatherRainShowersDay20Regular"
+    default: break }
+    switch self {
     case .weatherRainShowersDay24Filled: return ".weatherRainShowersDay24Filled"
     case .weatherRainShowersDay24Regular: return ".weatherRainShowersDay24Regular"
     case .weatherRainShowersDay48Filled: return ".weatherRainShowersDay48Filled"
@@ -62072,13 +63305,13 @@ import Foundation
     case .wheelchairAccess16Filled: return ".wheelchairAccess16Filled"
     case .wheelchairAccess16Regular: return ".wheelchairAccess16Regular"
     case .wheelchairAccess20Filled: return ".wheelchairAccess20Filled"
-    default: break }
-    switch self {
     case .wheelchairAccess20Regular: return ".wheelchairAccess20Regular"
     case .wheelchairAccess24Filled: return ".wheelchairAccess24Filled"
     case .wheelchairAccess24Regular: return ".wheelchairAccess24Regular"
     case .whiteboard16Filled: return ".whiteboard16Filled"
     case .whiteboard16Regular: return ".whiteboard16Regular"
+    default: break }
+    switch self {
     case .whiteboard20Filled: return ".whiteboard20Filled"
     case .whiteboard20Regular: return ".whiteboard20Regular"
     case .whiteboard24Filled: return ".whiteboard24Filled"
@@ -62168,14 +63401,21 @@ import Foundation
     case .windowArrowUp20Regular: return ".windowArrowUp20Regular"
     case .windowArrowUp24Filled: return ".windowArrowUp24Filled"
     case .windowArrowUp24Regular: return ".windowArrowUp24Regular"
+    case .windowArrowUpRight16Filled: return ".windowArrowUpRight16Filled"
+    case .windowArrowUpRight16Regular: return ".windowArrowUpRight16Regular"
+    case .windowArrowUpRight20Filled: return ".windowArrowUpRight20Filled"
+    case .windowArrowUpRight20Regular: return ".windowArrowUpRight20Regular"
+    case .windowArrowUpRight24Filled: return ".windowArrowUpRight24Filled"
+    case .windowArrowUpRight24Light: return ".windowArrowUpRight24Light"
+    case .windowArrowUpRight24Regular: return ".windowArrowUpRight24Regular"
     case .windowBrush20Filled: return ".windowBrush20Filled"
     case .windowBrush20Regular: return ".windowBrush20Regular"
     case .windowBrush24Filled: return ".windowBrush24Filled"
     case .windowBrush24Regular: return ".windowBrush24Regular"
-    case .windowBulletList20Filled: return ".windowBulletList20Filled"
-    case .windowBulletList20Regular: return ".windowBulletList20Regular"
     default: break }
     switch self {
+    case .windowBulletList20Filled: return ".windowBulletList20Filled"
+    case .windowBulletList20Regular: return ".windowBulletList20Regular"
     case .windowBulletListAdd20Filled: return ".windowBulletListAdd20Filled"
     case .windowBulletListAdd20Regular: return ".windowBulletListAdd20Regular"
     case .windowColumnOneFourthLeft20Filled: return ".windowColumnOneFourthLeft20Filled"
@@ -62268,6 +63508,15 @@ import Foundation
     case .windowNewRotate18048Regular: return ".windowNewRotate18048Regular"
     case .windowPlay20Filled: return ".windowPlay20Filled"
     case .windowPlay20Regular: return ".windowPlay20Regular"
+    case .windowRectanglePortrait16Filled: return ".windowRectanglePortrait16Filled"
+    case .windowRectanglePortrait16Regular: return ".windowRectanglePortrait16Regular"
+    case .windowRectanglePortrait20Filled: return ".windowRectanglePortrait20Filled"
+    case .windowRectanglePortrait20Regular: return ".windowRectanglePortrait20Regular"
+    case .windowRectanglePortrait24Filled: return ".windowRectanglePortrait24Filled"
+    case .windowRectanglePortrait24Light: return ".windowRectanglePortrait24Light"
+    default: break }
+    switch self {
+    case .windowRectanglePortrait24Regular: return ".windowRectanglePortrait24Regular"
     case .windowSettings20Filled: return ".windowSettings20Filled"
     case .windowSettings20Regular: return ".windowSettings20Regular"
     case .windowShield16Filled: return ".windowShield16Filled"
@@ -62276,8 +63525,6 @@ import Foundation
     case .windowShield20Regular: return ".windowShield20Regular"
     case .windowShield24Filled: return ".windowShield24Filled"
     case .windowShield24Regular: return ".windowShield24Regular"
-    default: break }
-    switch self {
     case .windowText16Filled: return ".windowText16Filled"
     case .windowText16Regular: return ".windowText16Regular"
     case .windowText20Filled: return ".windowText20Filled"
@@ -62341,6 +63588,8 @@ import Foundation
     case .xboxConsole20Regular: return ".xboxConsole20Regular"
     case .xboxConsole24Filled: return ".xboxConsole24Filled"
     case .xboxConsole24Regular: return ".xboxConsole24Regular"
+    case .xboxController12Filled: return ".xboxController12Filled"
+    case .xboxController12Regular: return ".xboxController12Regular"
     case .xboxController16Filled: return ".xboxController16Filled"
     case .xboxController16Regular: return ".xboxController16Regular"
     case .xboxController20Filled: return ".xboxController20Filled"
@@ -62367,6 +63616,8 @@ import Foundation
     case .xray20Regular: return ".xray20Regular"
     case .xray24Filled: return ".xray24Filled"
     case .xray24Regular: return ".xray24Regular"
+    default: break }
+    switch self {
     case .zoomFit16Filled: return ".zoomFit16Filled"
     case .zoomFit16Regular: return ".zoomFit16Regular"
     case .zoomFit20Filled: return ".zoomFit20Filled"
@@ -62378,8 +63629,6 @@ import Foundation
     case .zoomIn20Filled: return ".zoomIn20Filled"
     case .zoomIn20Regular: return ".zoomIn20Regular"
     case .zoomIn24Filled: return ".zoomIn24Filled"
-    default: break }
-    switch self {
     case .zoomIn24Regular: return ".zoomIn24Regular"
     case .zoomIn28Filled: return ".zoomIn28Filled"
     case .zoomIn28Regular: return ".zoomIn28Regular"
