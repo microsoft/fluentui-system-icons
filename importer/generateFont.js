@@ -4,10 +4,9 @@
 
 const fs = require("node:fs/promises");
 const path = require("node:path");
-const { promisify } = require('node:util');
 const process = require("node:process");
 
-const glob = promisify(require('glob'));
+const { glob } = require('glob');
 const yargs = require('yargs');
 
 // Note: fantasticon is patched via patch-package to use String.fromCodePoint instead of String.fromCharCode
