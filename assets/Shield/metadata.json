@@ -12,7 +12,8 @@
   "style": [
     "Regular",
     "Filled",
-    "Color"
+    "Color",
+    "Light"
   ],
   "keyword": "fluent-icon",
   "description": "Used to represent security, safety & protection.",

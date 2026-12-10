@@ -2,11 +2,13 @@
   "name": "Table Offset",
   "size": [
     24,
-    20
+    20,
+    16
   ],
   "style": [
     "Regular",
-    "Filled"
+    "Filled",
+    "Light"
   ],
   "keyword": "fluent-icon, excel",
   "description": "Used to represent a data table specifically around conditional formatting of the rows & columns.",

@@ -1,0 +1,3 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="20dp" android:height="20dp" android:viewportWidth="20" android:viewportHeight="20">
+    <path android:pathData="M14 2c1.657 0 3 1.343 3 3v10c0 1.657-1.343 3-3 3H8c-1.306 0-2.414-0.835-2.826-2H8c1.657 0 3-1.343 3-3V8c0-1.657-1.343-3-3-3H5c0-1.657 1.343-3 3-3h6zm-4 11c0 1.105-0.895 2-2 2H3c-1.105 0-2-0.895-2-2V9.5h9V13zM8 6c1.105 0 2 0.895 2 2v0.5H1V8c0-1.105 0.895-2 2-2h5z" android:fillColor="@color/fluent_default_icon_tint"/>
+</vector>

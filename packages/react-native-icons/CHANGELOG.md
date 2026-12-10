@@ -1,3 +1,7 @@
+## 2.0.348 (2026-12-09)
+
+This release contains icon updates
+
 ## 2.0.347 (2026-11-18)
 
 ### 🚀 Features

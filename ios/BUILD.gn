@@ -1943,6 +1943,62 @@ bundle_data_xcassets("ic_fluent_alert_on_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_alert_settings_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_16_filled.imageset/ic_fluent_alert_settings_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_16_regular.imageset/ic_fluent_alert_settings_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_20_filled.imageset/ic_fluent_alert_settings_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_20_regular.imageset/ic_fluent_alert_settings_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_filled.imageset/ic_fluent_alert_settings_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_light.imageset/ic_fluent_alert_settings_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_alert_settings_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_alert_settings_24_regular.imageset/ic_fluent_alert_settings_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_alert_snooze_12_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -11215,6 +11271,14 @@ bundle_data_xcassets("ic_fluent_arrow_sort_down_lines_24_filled") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_arrow_sort_down_lines_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sort_down_lines_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sort_down_lines_24_light.imageset/ic_fluent_arrow_sort_down_lines_24_light.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_arrow_sort_down_lines_24_regular") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -12319,6 +12383,62 @@ bundle_data_xcassets("ic_fluent_arrow_sync_dismiss_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_16_filled.imageset/ic_fluent_arrow_sync_horizontal_dismiss_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_16_regular.imageset/ic_fluent_arrow_sync_horizontal_dismiss_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_20_filled.imageset/ic_fluent_arrow_sync_horizontal_dismiss_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_20_regular.imageset/ic_fluent_arrow_sync_horizontal_dismiss_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_filled.imageset/ic_fluent_arrow_sync_horizontal_dismiss_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_light.imageset/ic_fluent_arrow_sync_horizontal_dismiss_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_sync_horizontal_dismiss_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_sync_horizontal_dismiss_24_regular.imageset/ic_fluent_arrow_sync_horizontal_dismiss_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_arrow_sync_off_12_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -12508,6 +12628,38 @@ bundle_data_xcassets("ic_fluent_arrow_trending_down_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_down_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_down_24_regular.imageset/ic_fluent_arrow_trending_down_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_trending_lines_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_12_filled.imageset/ic_fluent_arrow_trending_lines_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_trending_lines_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_12_regular.imageset/ic_fluent_arrow_trending_lines_12_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_trending_lines_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_16_filled.imageset/ic_fluent_arrow_trending_lines_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_arrow_trending_lines_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_arrow_trending_lines_16_regular.imageset/ic_fluent_arrow_trending_lines_16_regular.svg",
   ]
 }
 
@@ -17903,6 +18055,94 @@ bundle_data_xcassets("ic_fluent_book_contacts_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_16_filled.imageset/ic_fluent_book_contacts_arrow_down_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_16_regular.imageset/ic_fluent_book_contacts_arrow_down_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_20_filled.imageset/ic_fluent_book_contacts_arrow_down_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_20_regular.imageset/ic_fluent_book_contacts_arrow_down_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_filled.imageset/ic_fluent_book_contacts_arrow_down_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_light.imageset/ic_fluent_book_contacts_arrow_down_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_arrow_down_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_arrow_down_24_regular.imageset/ic_fluent_book_contacts_arrow_down_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_16_filled.imageset/ic_fluent_book_contacts_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_16_regular.imageset/ic_fluent_book_contacts_people_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_20_filled.imageset/ic_fluent_book_contacts_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_contacts_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_contacts_people_20_regular.imageset/ic_fluent_book_contacts_people_20_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_book_database_16_color") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -18604,6 +18844,62 @@ bundle_data_xcassets("ic_fluent_book_open_microphone_48_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_microphone_48_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_microphone_48_regular.imageset/ic_fluent_book_open_microphone_48_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_16_filled.imageset/ic_fluent_book_open_text_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_16_regular.imageset/ic_fluent_book_open_text_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_20_filled.imageset/ic_fluent_book_open_text_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_20_regular.imageset/ic_fluent_book_open_text_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_filled.imageset/ic_fluent_book_open_text_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_light.imageset/ic_fluent_book_open_text_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_book_open_text_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_book_open_text_24_regular.imageset/ic_fluent_book_open_text_24_regular.svg",
   ]
 }
 
@@ -26671,6 +26967,30 @@ bundle_data_xcassets("ic_fluent_calendar_pattern_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_calendar_pattern_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_filled.imageset/ic_fluent_calendar_pattern_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_pattern_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_light.imageset/ic_fluent_calendar_pattern_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_pattern_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_pattern_24_regular.imageset/ic_fluent_calendar_pattern_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_calendar_pattern_32_light") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -26679,11 +26999,59 @@ bundle_data_xcassets("ic_fluent_calendar_pattern_32_light") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_calendar_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_16_filled.imageset/ic_fluent_calendar_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_16_regular.imageset/ic_fluent_calendar_people_16_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_calendar_people_20_color") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_color.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_color.imageset/ic_fluent_calendar_people_20_color.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_filled.imageset/ic_fluent_calendar_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_20_regular.imageset/ic_fluent_calendar_people_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_people_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_24_filled.imageset/ic_fluent_calendar_people_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_people_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_people_24_regular.imageset/ic_fluent_calendar_people_24_regular.svg",
   ]
 }
 
@@ -27063,6 +27431,54 @@ bundle_data_xcassets("ic_fluent_calendar_reply_32_light") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_calendar_schedule_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_16_filled.imageset/ic_fluent_calendar_schedule_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_schedule_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_16_regular.imageset/ic_fluent_calendar_schedule_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_schedule_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_20_filled.imageset/ic_fluent_calendar_schedule_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_schedule_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_20_regular.imageset/ic_fluent_calendar_schedule_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_schedule_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_24_filled.imageset/ic_fluent_calendar_schedule_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_schedule_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_schedule_24_regular.imageset/ic_fluent_calendar_schedule_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_calendar_search_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -27092,6 +27508,30 @@ bundle_data_xcassets("ic_fluent_calendar_search_20_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_20_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_20_regular.imageset/ic_fluent_calendar_search_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_search_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_filled.imageset/ic_fluent_calendar_search_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_search_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_light.imageset/ic_fluent_calendar_search_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_search_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_search_24_regular.imageset/ic_fluent_calendar_search_24_regular.svg",
   ]
 }
 
@@ -27663,6 +28103,62 @@ bundle_data_xcassets("ic_fluent_calendar_toolbox_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_calendar_two_dots_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_16_filled.imageset/ic_fluent_calendar_two_dots_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_16_regular.imageset/ic_fluent_calendar_two_dots_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_20_filled.imageset/ic_fluent_calendar_two_dots_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_20_regular.imageset/ic_fluent_calendar_two_dots_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_filled.imageset/ic_fluent_calendar_two_dots_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_light.imageset/ic_fluent_calendar_two_dots_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_two_dots_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_two_dots_24_regular.imageset/ic_fluent_calendar_two_dots_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_calendar_video_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -27708,6 +28204,54 @@ bundle_data_xcassets("ic_fluent_calendar_video_28_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_video_28_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_video_28_regular.imageset/ic_fluent_calendar_video_28_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_16_filled.imageset/ic_fluent_calendar_week_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_16_regular.imageset/ic_fluent_calendar_week_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_20_filled.imageset/ic_fluent_calendar_week_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_20_regular.imageset/ic_fluent_calendar_week_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_24_filled.imageset/ic_fluent_calendar_week_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_calendar_week_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_calendar_week_24_regular.imageset/ic_fluent_calendar_week_24_regular.svg",
   ]
 }
 
@@ -28164,6 +28708,38 @@ bundle_data_xcassets("ic_fluent_call_chevron_down_48_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_48_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_48_regular.imageset/ic_fluent_call_chevron_down_48_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_call_chevron_down_circle_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_20_filled.imageset/ic_fluent_call_chevron_down_circle_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_call_chevron_down_circle_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_20_regular.imageset/ic_fluent_call_chevron_down_circle_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_call_chevron_down_circle_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_24_filled.imageset/ic_fluent_call_chevron_down_circle_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_call_chevron_down_circle_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_call_chevron_down_circle_24_regular.imageset/ic_fluent_call_chevron_down_circle_24_regular.svg",
   ]
 }
 
@@ -34727,6 +35303,62 @@ bundle_data_xcassets("ic_fluent_checkmark_starburst_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_16_filled.imageset/ic_fluent_checkmark_text_bullet_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_16_regular.imageset/ic_fluent_checkmark_text_bullet_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_20_filled.imageset/ic_fluent_checkmark_text_bullet_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_20_regular.imageset/ic_fluent_checkmark_text_bullet_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_filled.imageset/ic_fluent_checkmark_text_bullet_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_light.imageset/ic_fluent_checkmark_text_bullet_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_checkmark_text_bullet_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_checkmark_text_bullet_24_regular.imageset/ic_fluent_checkmark_text_bullet_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_checkmark_underline_circle_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -36644,6 +37276,22 @@ bundle_data_xcassets("ic_fluent_circle_multiple_concentric_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_24_regular.imageset/ic_fluent_circle_multiple_concentric_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_circle_multiple_concentric_dashes_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_dashes_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_dashes_12_filled.imageset/ic_fluent_circle_multiple_concentric_dashes_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_circle_multiple_concentric_dashes_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_dashes_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_circle_multiple_concentric_dashes_12_regular.imageset/ic_fluent_circle_multiple_concentric_dashes_12_regular.svg",
   ]
 }
 
@@ -38748,6 +39396,38 @@ bundle_data_xcassets("ic_fluent_clipboard_paste_32_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_paste_32_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_paste_32_regular.imageset/ic_fluent_clipboard_paste_32_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_clipboard_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_16_filled.imageset/ic_fluent_clipboard_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_clipboard_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_16_regular.imageset/ic_fluent_clipboard_people_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_clipboard_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_20_filled.imageset/ic_fluent_clipboard_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_clipboard_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_clipboard_people_20_regular.imageset/ic_fluent_clipboard_people_20_regular.svg",
   ]
 }
 
@@ -52939,6 +53619,38 @@ bundle_data_xcassets("ic_fluent_device_eq_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_device_eq_chevron_down_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_20_filled.imageset/ic_fluent_device_eq_chevron_down_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_device_eq_chevron_down_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_20_regular.imageset/ic_fluent_device_eq_chevron_down_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_device_eq_chevron_down_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_24_filled.imageset/ic_fluent_device_eq_chevron_down_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_device_eq_chevron_down_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_device_eq_chevron_down_24_regular.imageset/ic_fluent_device_eq_chevron_down_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_device_meeting_room_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -54571,6 +55283,62 @@ bundle_data_xcassets("ic_fluent_diversity_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_16_filled.imageset/ic_fluent_divider_horizontal_text_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_16_regular.imageset/ic_fluent_divider_horizontal_text_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_20_filled.imageset/ic_fluent_divider_horizontal_text_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_20_regular.imageset/ic_fluent_divider_horizontal_text_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_filled.imageset/ic_fluent_divider_horizontal_text_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_light.imageset/ic_fluent_divider_horizontal_text_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_divider_horizontal_text_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_divider_horizontal_text_24_regular.imageset/ic_fluent_divider_horizontal_text_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_divider_short_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -55984,6 +56752,38 @@ bundle_data_xcassets("ic_fluent_document_code_16_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_16_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_16_regular.imageset/ic_fluent_document_code_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_code_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_20_filled.imageset/ic_fluent_document_code_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_code_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_20_regular.imageset/ic_fluent_document_code_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_code_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_24_filled.imageset/ic_fluent_document_code_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_code_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_code_24_regular.imageset/ic_fluent_document_code_24_regular.svg",
   ]
 }
 
@@ -57963,6 +58763,22 @@ bundle_data_xcassets("ic_fluent_document_markdown_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_document_markdown_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_markdown_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_markdown_24_filled.imageset/ic_fluent_document_markdown_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_markdown_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_markdown_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_markdown_24_regular.imageset/ic_fluent_document_markdown_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_document_mention_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -58328,6 +59144,62 @@ bundle_data_xcassets("ic_fluent_document_one_page_add_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_add_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_add_24_regular.imageset/ic_fluent_document_one_page_add_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_16_filled.imageset/ic_fluent_document_one_page_arrow_down_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_16_regular.imageset/ic_fluent_document_one_page_arrow_down_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_20_filled.imageset/ic_fluent_document_one_page_arrow_down_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_20_regular.imageset/ic_fluent_document_one_page_arrow_down_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_filled.imageset/ic_fluent_document_one_page_arrow_down_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_light.imageset/ic_fluent_document_one_page_arrow_down_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_one_page_arrow_down_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_one_page_arrow_down_24_regular.imageset/ic_fluent_document_one_page_arrow_down_24_regular.svg",
   ]
 }
 
@@ -59651,6 +60523,14 @@ bundle_data_xcassets("ic_fluent_document_search_24_filled") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_document_search_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_search_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_search_24_light.imageset/ic_fluent_document_search_24_light.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_document_search_24_regular") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -60803,6 +61683,62 @@ bundle_data_xcassets("ic_fluent_document_text_toolbox_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_document_theme_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_16_filled.imageset/ic_fluent_document_theme_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_16_regular.imageset/ic_fluent_document_theme_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_20_filled.imageset/ic_fluent_document_theme_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_20_regular.imageset/ic_fluent_document_theme_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_filled.imageset/ic_fluent_document_theme_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_light.imageset/ic_fluent_document_theme_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_theme_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_theme_24_regular.imageset/ic_fluent_document_theme_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_document_toolbox_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -60848,6 +61784,38 @@ bundle_data_xcassets("ic_fluent_document_ts_16_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_16_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_16_regular.imageset/ic_fluent_document_ts_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_ts_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_20_filled.imageset/ic_fluent_document_ts_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_ts_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_20_regular.imageset/ic_fluent_document_ts_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_ts_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_24_filled.imageset/ic_fluent_document_ts_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_document_ts_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_document_ts_24_regular.imageset/ic_fluent_document_ts_24_regular.svg",
   ]
 }
 
@@ -61275,6 +62243,62 @@ bundle_data_xcassets("ic_fluent_door_arrow_right_32_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_door_search_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_16_filled.imageset/ic_fluent_door_search_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_16_regular.imageset/ic_fluent_door_search_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_20_filled.imageset/ic_fluent_door_search_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_20_regular.imageset/ic_fluent_door_search_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_filled.imageset/ic_fluent_door_search_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_light.imageset/ic_fluent_door_search_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_door_search_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_door_search_24_regular.imageset/ic_fluent_door_search_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_door_tag_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -61619,6 +62643,22 @@ bundle_data_xcassets("ic_fluent_draw_image_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_draw_shape_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_16_filled.imageset/ic_fluent_draw_shape_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_draw_shape_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_16_regular.imageset/ic_fluent_draw_shape_16_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_draw_shape_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -61640,6 +62680,14 @@ bundle_data_xcassets("ic_fluent_draw_shape_24_filled") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_24_filled.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_24_filled.imageset/ic_fluent_draw_shape_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_draw_shape_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_draw_shape_24_light.imageset/ic_fluent_draw_shape_24_light.svg",
   ]
 }
 
@@ -69947,6 +70995,62 @@ bundle_data_xcassets("ic_fluent_folder_multiple_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_16_filled.imageset/ic_fluent_folder_multiple_checkmark_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_16_regular.imageset/ic_fluent_folder_multiple_checkmark_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_20_filled.imageset/ic_fluent_folder_multiple_checkmark_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_20_regular.imageset/ic_fluent_folder_multiple_checkmark_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_filled.imageset/ic_fluent_folder_multiple_checkmark_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_light.imageset/ic_fluent_folder_multiple_checkmark_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_multiple_checkmark_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_multiple_checkmark_24_regular.imageset/ic_fluent_folder_multiple_checkmark_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_folder_open_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -70011,6 +71115,62 @@ bundle_data_xcassets("ic_fluent_folder_open_28_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_16_filled.imageset/ic_fluent_folder_open_arrow_right_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_16_regular.imageset/ic_fluent_folder_open_arrow_right_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_20_filled.imageset/ic_fluent_folder_open_arrow_right_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_20_regular.imageset/ic_fluent_folder_open_arrow_right_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_filled.imageset/ic_fluent_folder_open_arrow_right_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_light.imageset/ic_fluent_folder_open_arrow_right_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_arrow_right_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_arrow_right_24_regular.imageset/ic_fluent_folder_open_arrow_right_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_folder_open_down_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -70072,6 +71232,38 @@ bundle_data_xcassets("ic_fluent_folder_open_down_28_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_down_28_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_down_28_regular.imageset/ic_fluent_folder_open_down_28_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_16_filled.imageset/ic_fluent_folder_open_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_16_regular.imageset/ic_fluent_folder_open_people_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_20_filled.imageset/ic_fluent_folder_open_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_open_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_open_people_20_regular.imageset/ic_fluent_folder_open_people_20_regular.svg",
   ]
 }
 
@@ -70488,6 +71680,38 @@ bundle_data_xcassets("ic_fluent_folder_sync_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_sync_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_sync_24_regular.imageset/ic_fluent_folder_sync_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_warning_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_16_filled.imageset/ic_fluent_folder_warning_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_warning_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_16_regular.imageset/ic_fluent_folder_warning_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_warning_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_20_filled.imageset/ic_fluent_folder_warning_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_folder_warning_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_folder_warning_20_regular.imageset/ic_fluent_folder_warning_20_regular.svg",
   ]
 }
 
@@ -80048,6 +81272,62 @@ bundle_data_xcassets("ic_fluent_image_copy_32_light") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_copy_32_light.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_copy_32_light.imageset/ic_fluent_image_copy_32_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_16_filled.imageset/ic_fluent_image_desktop_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_16_regular.imageset/ic_fluent_image_desktop_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_20_filled.imageset/ic_fluent_image_desktop_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_20_regular.imageset/ic_fluent_image_desktop_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_filled.imageset/ic_fluent_image_desktop_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_light.imageset/ic_fluent_image_desktop_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_image_desktop_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_image_desktop_24_regular.imageset/ic_fluent_image_desktop_24_regular.svg",
   ]
 }
 
@@ -91267,6 +92547,14 @@ bundle_data_xcassets("ic_fluent_mail_inbox_24_filled") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_mail_inbox_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_inbox_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_inbox_24_light.imageset/ic_fluent_mail_inbox_24_light.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_mail_inbox_24_regular") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -92512,6 +93800,22 @@ bundle_data_xcassets("ic_fluent_mail_settings_20_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_20_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_20_regular.imageset/ic_fluent_mail_settings_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_mail_settings_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_24_filled.imageset/ic_fluent_mail_settings_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_mail_settings_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_mail_settings_24_regular.imageset/ic_fluent_mail_settings_24_regular.svg",
   ]
 }
 
@@ -97921,6 +99225,38 @@ bundle_data_xcassets("ic_fluent_note_edit_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_note_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_16_filled.imageset/ic_fluent_note_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_note_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_16_regular.imageset/ic_fluent_note_people_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_note_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_20_filled.imageset/ic_fluent_note_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_note_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_note_people_20_regular.imageset/ic_fluent_note_people_20_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_note_pin_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -98174,6 +99510,38 @@ bundle_data_xcassets("ic_fluent_notebook_lightning_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_lightning_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_lightning_24_regular.imageset/ic_fluent_notebook_lightning_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_notebook_people_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_16_filled.imageset/ic_fluent_notebook_people_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_notebook_people_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_16_regular.imageset/ic_fluent_notebook_people_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_notebook_people_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_20_filled.imageset/ic_fluent_notebook_people_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_notebook_people_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_notebook_people_20_regular.imageset/ic_fluent_notebook_people_20_regular.svg",
   ]
 }
 
@@ -100174,6 +101542,38 @@ bundle_data_xcassets("ic_fluent_open_48_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_48_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_48_regular.imageset/ic_fluent_open_48_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_open_dialog_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_12_filled.imageset/ic_fluent_open_dialog_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_open_dialog_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_12_regular.imageset/ic_fluent_open_dialog_12_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_open_dialog_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_16_filled.imageset/ic_fluent_open_dialog_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_open_dialog_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_open_dialog_16_regular.imageset/ic_fluent_open_dialog_16_regular.svg",
   ]
 }
 
@@ -103070,6 +104470,54 @@ bundle_data_xcassets("ic_fluent_panel_separate_window_20_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_separate_window_20_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_separate_window_20_regular.imageset/ic_fluent_panel_separate_window_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_16_filled.imageset/ic_fluent_panel_square_right_text_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_16_regular.imageset/ic_fluent_panel_square_right_text_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_20_filled.imageset/ic_fluent_panel_square_right_text_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_20_regular.imageset/ic_fluent_panel_square_right_text_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_24_filled.imageset/ic_fluent_panel_square_right_text_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_panel_square_right_text_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_panel_square_right_text_24_regular.imageset/ic_fluent_panel_square_right_text_24_regular.svg",
   ]
 }
 
@@ -119657,6 +121105,118 @@ bundle_data_xcassets("ic_fluent_rectangle_portrait_location_target_20_regular") 
   ]
 }
 
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_16_filled.imageset/ic_fluent_rectangle_portrait_slash_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_16_regular.imageset/ic_fluent_rectangle_portrait_slash_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_20_filled.imageset/ic_fluent_rectangle_portrait_slash_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_20_regular.imageset/ic_fluent_rectangle_portrait_slash_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_filled.imageset/ic_fluent_rectangle_portrait_slash_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_light.imageset/ic_fluent_rectangle_portrait_slash_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_24_regular.imageset/ic_fluent_rectangle_portrait_slash_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_16_filled.imageset/ic_fluent_rectangle_portrait_slash_multiple_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_16_regular.imageset/ic_fluent_rectangle_portrait_slash_multiple_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_20_filled.imageset/ic_fluent_rectangle_portrait_slash_multiple_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_20_regular.imageset/ic_fluent_rectangle_portrait_slash_multiple_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_filled.imageset/ic_fluent_rectangle_portrait_slash_multiple_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_light.imageset/ic_fluent_rectangle_portrait_slash_multiple_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_rectangle_portrait_slash_multiple_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_rectangle_portrait_slash_multiple_24_regular.imageset/ic_fluent_rectangle_portrait_slash_multiple_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_recycle_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -121374,6 +122934,118 @@ bundle_data_xcassets("ic_fluent_row_child_32_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_child_32_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_child_32_regular.imageset/ic_fluent_row_child_32_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_16_filled.imageset/ic_fluent_row_three_focus_bottom_person_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_16_regular.imageset/ic_fluent_row_three_focus_bottom_person_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_20_filled.imageset/ic_fluent_row_three_focus_bottom_person_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_20_regular.imageset/ic_fluent_row_three_focus_bottom_person_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_filled.imageset/ic_fluent_row_three_focus_bottom_person_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_light.imageset/ic_fluent_row_three_focus_bottom_person_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_bottom_person_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_bottom_person_24_regular.imageset/ic_fluent_row_three_focus_bottom_person_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_16_filled.imageset/ic_fluent_row_three_focus_top_person_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_16_regular.imageset/ic_fluent_row_three_focus_top_person_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_20_filled.imageset/ic_fluent_row_three_focus_top_person_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_20_regular.imageset/ic_fluent_row_three_focus_top_person_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_filled.imageset/ic_fluent_row_three_focus_top_person_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_light.imageset/ic_fluent_row_three_focus_top_person_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_row_three_focus_top_person_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_row_three_focus_top_person_24_regular.imageset/ic_fluent_row_three_focus_top_person_24_regular.svg",
   ]
 }
 
@@ -125657,6 +127329,78 @@ bundle_data_xcassets("ic_fluent_shapes_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_shapes_brush_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_16_filled.imageset/ic_fluent_shapes_brush_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_16_regular.imageset/ic_fluent_shapes_brush_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_20_filled.imageset/ic_fluent_shapes_brush_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_20_regular.imageset/ic_fluent_shapes_brush_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_filled.imageset/ic_fluent_shapes_brush_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_light.imageset/ic_fluent_shapes_brush_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shapes_brush_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shapes_brush_24_regular.imageset/ic_fluent_shapes_brush_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_share_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_share_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_share_12_filled.imageset/ic_fluent_share_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_share_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_share_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_share_12_regular.imageset/ic_fluent_share_12_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_share_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -126601,6 +128345,14 @@ bundle_data_xcassets("ic_fluent_shield_32_filled") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_shield_32_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_32_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_32_light.imageset/ic_fluent_shield_32_light.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_shield_32_regular") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -127542,6 +129294,22 @@ bundle_data_xcassets("ic_fluent_shield_settings_28_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_settings_28_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_settings_28_regular.imageset/ic_fluent_shield_settings_28_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shield_task_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_task_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_task_12_filled.imageset/ic_fluent_shield_task_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_shield_task_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_task_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_shield_task_12_regular.imageset/ic_fluent_shield_task_12_regular.svg",
   ]
 }
 
@@ -130192,6 +131960,14 @@ bundle_data_xcassets("ic_fluent_slide_search_24_filled") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_slide_search_24_filled.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_slide_search_24_filled.imageset/ic_fluent_slide_search_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_slide_search_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_slide_search_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_slide_search_24_light.imageset/ic_fluent_slide_search_24_light.svg",
   ]
 }
 
@@ -134704,6 +136480,62 @@ bundle_data_xcassets("ic_fluent_square_text_arrow_repeat_all_32_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_text_arrow_repeat_all_32_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_text_arrow_repeat_all_32_regular.imageset/ic_fluent_square_text_arrow_repeat_all_32_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_16_filled.imageset/ic_fluent_square_width_height_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_16_regular.imageset/ic_fluent_square_width_height_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_20_filled.imageset/ic_fluent_square_width_height_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_20_regular.imageset/ic_fluent_square_width_height_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_filled.imageset/ic_fluent_square_width_height_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_light.imageset/ic_fluent_square_width_height_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_square_width_height_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_square_width_height_24_regular.imageset/ic_fluent_square_width_height_24_regular.svg",
   ]
 }
 
@@ -139923,6 +141755,62 @@ bundle_data_xcassets("ic_fluent_table_checker_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_table_column_add_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_16_filled.imageset/ic_fluent_table_column_add_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_16_regular.imageset/ic_fluent_table_column_add_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_20_filled.imageset/ic_fluent_table_column_add_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_20_regular.imageset/ic_fluent_table_column_add_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_filled.imageset/ic_fluent_table_column_add_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_light.imageset/ic_fluent_table_column_add_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_column_add_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_column_add_24_regular.imageset/ic_fluent_table_column_add_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_table_column_top_bottom_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -141579,6 +143467,22 @@ bundle_data_xcassets("ic_fluent_table_multiple_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_table_offset_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_16_filled.imageset/ic_fluent_table_offset_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_offset_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_16_regular.imageset/ic_fluent_table_offset_16_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_table_offset_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -141600,6 +143504,14 @@ bundle_data_xcassets("ic_fluent_table_offset_24_filled") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_24_filled.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_24_filled.imageset/ic_fluent_table_offset_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_table_offset_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_table_offset_24_light.imageset/ic_fluent_table_offset_24_light.svg",
   ]
 }
 
@@ -145413,6 +147325,22 @@ bundle_data_xcassets("ic_fluent_text_add_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_text_add_space_after_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_16_filled.imageset/ic_fluent_text_add_space_after_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_add_space_after_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_16_regular.imageset/ic_fluent_text_add_space_after_16_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_text_add_space_after_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -145434,6 +147362,14 @@ bundle_data_xcassets("ic_fluent_text_add_space_after_24_filled") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_24_filled.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_24_filled.imageset/ic_fluent_text_add_space_after_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_add_space_after_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_add_space_after_24_light.imageset/ic_fluent_text_add_space_after_24_light.svg",
   ]
 }
 
@@ -148887,6 +150823,62 @@ bundle_data_xcassets("ic_fluent_text_direction_vertical_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_text_drop_cap_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_16_filled.imageset/ic_fluent_text_drop_cap_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_16_regular.imageset/ic_fluent_text_drop_cap_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_20_filled.imageset/ic_fluent_text_drop_cap_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_20_regular.imageset/ic_fluent_text_drop_cap_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_filled.imageset/ic_fluent_text_drop_cap_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_light.imageset/ic_fluent_text_drop_cap_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_drop_cap_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_drop_cap_24_regular.imageset/ic_fluent_text_drop_cap_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_text_edit_style_16_color") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -151512,6 +153504,62 @@ bundle_data_xcassets("ic_fluent_text_period_asterisk_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_text_plain_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_16_filled.imageset/ic_fluent_text_plain_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_16_regular.imageset/ic_fluent_text_plain_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_20_filled.imageset/ic_fluent_text_plain_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_20_regular.imageset/ic_fluent_text_plain_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_filled.imageset/ic_fluent_text_plain_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_light.imageset/ic_fluent_text_plain_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_plain_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_plain_24_regular.imageset/ic_fluent_text_plain_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_text_position_behind_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -152081,6 +154129,118 @@ bundle_data_xcassets("ic_fluent_text_quote_opening_32_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_quote_opening_32_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_quote_opening_32_regular.imageset/ic_fluent_text_quote_opening_32_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_16_filled.imageset/ic_fluent_text_replace_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_16_regular.imageset/ic_fluent_text_replace_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_20_filled.imageset/ic_fluent_text_replace_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_20_regular.imageset/ic_fluent_text_replace_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_filled.imageset/ic_fluent_text_replace_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_light.imageset/ic_fluent_text_replace_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_replace_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_replace_24_regular.imageset/ic_fluent_text_replace_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_16_filled.imageset/ic_fluent_text_rich_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_16_regular.imageset/ic_fluent_text_rich_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_20_filled.imageset/ic_fluent_text_rich_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_20_regular.imageset/ic_fluent_text_rich_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_filled.imageset/ic_fluent_text_rich_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_light.imageset/ic_fluent_text_rich_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_text_rich_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_text_rich_24_regular.imageset/ic_fluent_text_rich_24_regular.svg",
   ]
 }
 
@@ -154107,6 +156267,22 @@ bundle_data_xcassets("ic_fluent_threat_actor_28_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_thumb_dislike_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_12_filled.imageset/ic_fluent_thumb_dislike_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_thumb_dislike_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_12_regular.imageset/ic_fluent_thumb_dislike_12_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_thumb_dislike_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -154184,6 +156360,22 @@ bundle_data_xcassets("ic_fluent_thumb_dislike_48_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_48_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_dislike_48_regular.imageset/ic_fluent_thumb_dislike_48_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_thumb_like_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_like_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_like_12_filled.imageset/ic_fluent_thumb_like_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_thumb_like_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_like_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_thumb_like_12_regular.imageset/ic_fluent_thumb_like_12_regular.svg",
   ]
 }
 
@@ -158851,6 +161043,38 @@ bundle_data_xcassets("ic_fluent_video_chat_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_video_chevron_down_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_20_filled.imageset/ic_fluent_video_chevron_down_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_video_chevron_down_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_20_regular.imageset/ic_fluent_video_chevron_down_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_video_chevron_down_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_24_filled.imageset/ic_fluent_video_chevron_down_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_video_chevron_down_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_video_chevron_down_24_regular.imageset/ic_fluent_video_chevron_down_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_video_clip_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -162491,6 +164715,22 @@ bundle_data_xcassets("ic_fluent_weather_moon_off_48_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_weather_partly_cloudy_day_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_weather_partly_cloudy_day_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_weather_partly_cloudy_day_12_filled.imageset/ic_fluent_weather_partly_cloudy_day_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_weather_partly_cloudy_day_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_weather_partly_cloudy_day_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_weather_partly_cloudy_day_12_regular.imageset/ic_fluent_weather_partly_cloudy_day_12_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_weather_partly_cloudy_day_16_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -164179,6 +166419,62 @@ bundle_data_xcassets("ic_fluent_window_arrow_up_24_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_16_filled.imageset/ic_fluent_window_arrow_up_right_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_16_regular.imageset/ic_fluent_window_arrow_up_right_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_20_filled.imageset/ic_fluent_window_arrow_up_right_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_20_regular.imageset/ic_fluent_window_arrow_up_right_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_filled.imageset/ic_fluent_window_arrow_up_right_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_light.imageset/ic_fluent_window_arrow_up_right_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_arrow_up_right_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_arrow_up_right_24_regular.imageset/ic_fluent_window_arrow_up_right_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_window_brush_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -164963,6 +167259,62 @@ bundle_data_xcassets("ic_fluent_window_play_20_regular") {
   ]
 }
 
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_16_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_16_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_16_filled.imageset/ic_fluent_window_rectangle_portrait_16_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_16_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_16_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_16_regular.imageset/ic_fluent_window_rectangle_portrait_16_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_20_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_20_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_20_filled.imageset/ic_fluent_window_rectangle_portrait_20_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_20_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_20_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_20_regular.imageset/ic_fluent_window_rectangle_portrait_20_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_24_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_filled.imageset/ic_fluent_window_rectangle_portrait_24_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_24_light") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_light.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_light.imageset/ic_fluent_window_rectangle_portrait_24_light.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_window_rectangle_portrait_24_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_window_rectangle_portrait_24_regular.imageset/ic_fluent_window_rectangle_portrait_24_regular.svg",
+  ]
+}
+
 bundle_data_xcassets("ic_fluent_window_settings_20_filled") {
   catalog = "FluentIcons/Assets/IconAssets.xcassets"
   sources = [
@@ -165528,6 +167880,22 @@ bundle_data_xcassets("ic_fluent_xbox_console_24_regular") {
   sources = [
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_console_24_regular.imageset/Contents.json",
     "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_console_24_regular.imageset/ic_fluent_xbox_console_24_regular.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_xbox_controller_12_filled") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_controller_12_filled.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_controller_12_filled.imageset/ic_fluent_xbox_controller_12_filled.svg",
+  ]
+}
+
+bundle_data_xcassets("ic_fluent_xbox_controller_12_regular") {
+  catalog = "FluentIcons/Assets/IconAssets.xcassets"
+  sources = [
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_controller_12_regular.imageset/Contents.json",
+    "FluentIcons/Assets/IconAssets.xcassets/ic_fluent_xbox_controller_12_regular.imageset/ic_fluent_xbox_controller_12_regular.svg",
   ]
 }
 
