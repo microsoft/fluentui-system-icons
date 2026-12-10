@@ -70,7 +70,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "fantasticon": "patch:fantasticon@npm%3A4.1.0#~/.yarn/patches/fantasticon-npm-4.1.0-3af043d076.patch",
     "fontkit": "^2.0.4",
-    "glob": "^8.0.1",
+    "glob": "^14.0.6",
     "html-webpack-plugin": "^5.6.3",
     "husky": "9.1.7",
     "jest-diff": "^30.5.2",
