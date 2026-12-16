@@ -46,7 +46,6 @@ The bundled icon accepts a `filled` prop (boolean) to control which variant is d
 
 ```tsx
 import * as React from 'react';
-import * as ReactDOM from 'react-dom';
 
 import {
   AccessTimeFilled,
@@ -55,6 +54,7 @@ import {
   iconFilledClassName,
   iconRegularClassName,
 } from '@fluentui/react-icons';
+import type { FluentIconsProps } from '@fluentui/react-icons';
 import { makeStyles } from '@griffel/react';
 
 // Define props to customize the icon's appearance
@@ -66,33 +66,34 @@ const iconStyleProps: FluentIconsProps = {
 };
 
 // Create styles using Griffel's makeStyles
-// This example toggles between Filled and Regular variants on hover
+// This example switches from the Regular to the Filled variant on hover
 const useIconStyles = makeStyles({
   icon: {
     ':hover': {
-      // Hide the filled variant on hover
+      // Show the filled variant on hover
       [`& .${iconFilledClassName}`]: {
-        display: 'none',
-      },
-      // Show the regular variant on hover
-      [`& .${iconRegularClassName}`]: {
         display: 'inline',
+      },
+      // Hide the regular variant on hover
+      [`& .${iconRegularClassName}`]: {
+        display: 'none',
       },
     },
   },
 });
 
 // Bundle both icon variants into a single component
-// By default, displays the Filled variant; use filled={false} prop to show Regular variant
+// By default, displays the Regular variant; use the filled prop to show the Filled variant
 const AccessTime = bundleIcon(AccessTimeFilled, AccessTimeRegular);
-const rootElement = document.getElementById('root');
-const styles = useIconStyles();
-ReactDOM.render(
-  <div className={styles.icon}>
-    <AccessTime aria-label="AccessTime" {...iconStyleProps} />
-  </div>,
-  rootElement,
-);
+
+export function App() {
+  const styles = useIconStyles();
+  return (
+    <div className={styles.icon}>
+      <AccessTime aria-label="AccessTime" {...iconStyleProps} />
+    </div>
+  );
+}
 ```
 
 ### Localized and directional icons
