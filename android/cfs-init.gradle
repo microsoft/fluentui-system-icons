@@ -1,0 +1,61 @@
+/*
+ * Copyright (c) Microsoft Corporation. All rights reserved.
+ * Licensed under the MIT License.
+ */
+
+// Gradle init script for internal Azure Pipelines builds. Pass it with --init-script, together with
+// -PcfsFeedUrl=<url> and -PcfsFeedToken=<token>.
+// 1ES Network Isolation (SFI ES4.2.4, CFSClean/CFSClean2) proxies or forbids direct access to public
+// package registries (repo.maven.apache.org, plugins.gradle.org), which causes PKIX trust errors and
+// CFS policy violations. This script replaces every remote Maven repository with a CFS-compliant
+// Azure Artifacts feed while leaving local file:// publishing repositories untouched.
+
+import java.net.http.HttpClient
+import java.net.http.HttpRequest
+import java.net.http.HttpResponse
+import java.time.Duration
+
+def cfsFeedName = 'CfsArtifactFeed'
+def cfsFeedUrl = gradle.startParameter.projectProperties['cfsFeedUrl'] ?:
+        'https://pkgs.dev.azure.com/office/OC/_packaging/OC_PublicPackages/maven/v1'
+def cfsToken = gradle.startParameter.projectProperties['cfsFeedToken']
+if (!cfsToken) {
+    throw new GradleException('cfs-init.gradle: pass the feed token as -PcfsFeedToken=<token> to authenticate to ' + cfsFeedUrl)
+}
+
+def probe = HttpClient.newBuilder().version(HttpClient.Version.HTTP_1_1).connectTimeout(Duration.ofSeconds(30)).build().send(
+        HttpRequest.newBuilder(URI.create(cfsFeedUrl + '/junit/junit/4.12/junit-4.12.pom'))
+                .header('Authorization', 'Basic ' + ('AzureDevOps:' + cfsToken).bytes.encodeBase64().toString())
+                .timeout(Duration.ofSeconds(30))
+                .build(),
+        HttpResponse.BodyHandlers.ofString())
+if (probe.statusCode() in [401, 403]) {
+    def reason = probe.headers().firstValue('X-TFS-ServiceError').orElse(null)
+    reason = reason ? URLDecoder.decode(reason, 'UTF-8') : (probe.body()?.take(300) ?: 'no reason given')
+    throw new GradleException("cfs-init.gradle: ${cfsFeedUrl} rejected the token (HTTP ${probe.statusCode()}: ${reason}). " +
+            'Verify the pipeline build identity has Feed and Upstream Reader (Collaborator) access.')
+}
+
+def useCfsFeed = { RepositoryHandler repositories ->
+    repositories.all { ArtifactRepository repo ->
+        if (repo instanceof MavenArtifactRepository && repo.name != cfsFeedName && repo.url.scheme in ['http', 'https']) {
+            logger.info("cfs-init.gradle: replacing repository ${repo.name} (${repo.url}) with ${cfsFeedUrl}")
+            repositories.remove(repo)
+            if (repositories.findByName(cfsFeedName) == null) {
+                repositories.maven {
+                    name = cfsFeedName
+                    url = cfsFeedUrl
+                    credentials {
+                        username = 'AzureDevOps'
+                        password = cfsToken
+                    }
+                }
+            }
+        }
+    }
+}
+
+allprojects {
+    useCfsFeed(buildscript.repositories)
+    useCfsFeed(repositories)
+}
