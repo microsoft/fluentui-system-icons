@@ -1,19 +1,26 @@
 // @ts-check
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
-import { describe, it, expect, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 
 import { normalizeBaseName, writePerIconFiles, groupItemsByBase } from './per-icon.writer';
 
 describe('writePerIconFiles', () => {
-  const tmpDest = path.join(__dirname, 'tmp-writer-dest');
+  let tmpDest = '';
+
+  beforeEach(() => {
+    tmpDest = fs.mkdtempSync(path.join(os.tmpdir(), 'fluent-per-icon-writer-'));
+  });
 
   afterEach(() => {
-    if (fs.existsSync(tmpDest)) fs.rmSync(tmpDest, { recursive: true, force: true });
+    if (tmpDest) {
+      fs.rmSync(tmpDest, { recursive: true, force: true });
+      tmpDest = '';
+    }
   });
 
   it('groups and orders items and writes a file', async () => {
-    fs.mkdirSync(tmpDest, { recursive: true });
     const items = [
       { exportName: 'Test20Filled', exportCode: 'export const Test20Filled = 1;', fileName: 'test-20-filled.tsx' },
       { exportName: 'Test16Regular', exportCode: 'export const Test16Regular = 2;', fileName: 'test-16-regular.tsx' },
@@ -38,15 +45,14 @@ describe('writePerIconFiles', () => {
   });
 
   it('throws on duplicate export names', async () => {
-    fs.mkdirSync(tmpDest, { recursive: true });
     const items = [
       { exportName: 'Dup20Filled', exportCode: 'export const Dup20Filled = 1;', fileName: 'dup-20-filled.tsx' },
       { exportName: 'Dup20Filled', exportCode: 'export const Dup20Filled = 2;', fileName: 'dup-22-filled.tsx' },
     ];
-    await expect(
-      writePerIconFiles(tmpDest, items, [], { groupByBase: true }),
-    ).rejects.toThrowErrorMatchingInlineSnapshot(
-      `[Error: Duplicate export name(s) detected in group 'dup' while generating to '${tmpDest}': exportName='Dup20Filled' -> files=[dup-20-filled.tsx, dup-22-filled.tsx]. This indicates multiple source inputs generated the same export name and should be fixed.]`,
+    await expect(writePerIconFiles(tmpDest, items, [], { groupByBase: true })).rejects.toThrowError(
+      new Error(
+        `Duplicate export name(s) detected in group 'dup' while generating to '${tmpDest}': exportName='Dup20Filled' -> files=[dup-20-filled.tsx, dup-22-filled.tsx]. This indicates multiple source inputs generated the same export name and should be fixed.`,
+      ),
     );
   });
 });

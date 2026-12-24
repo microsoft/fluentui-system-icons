@@ -1,19 +1,21 @@
 // @ts-check
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { handleDeprecatedColorAtoms, handleDeprecatedTextColorAtoms } from './deprecated-atoms';
 
 describe(`deprecated-atoms`, () => {
-  const tmpDest = path.join(__dirname, 'tmp-deprecated-atoms-test');
+  let tmpDest = '';
 
   beforeEach(() => {
-    fs.mkdirSync(tmpDest, { recursive: true });
+    tmpDest = fs.mkdtempSync(path.join(os.tmpdir(), 'fluent-deprecated-atoms-'));
   });
 
   afterEach(() => {
-    if (fs.existsSync(tmpDest)) {
+    if (tmpDest) {
       fs.rmSync(tmpDest, { recursive: true, force: true });
+      tmpDest = '';
     }
   });
 
